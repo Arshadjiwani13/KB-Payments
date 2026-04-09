@@ -1,0 +1,127 @@
+group: G06
+group_title: "Trade Finance Payments"
+folder: G06-trade-finance
+
+documents:
+
+  # ── Tier 0 — Global Trade Finance Concepts ────────────────────────────
+
+  - id: g06-G1
+    label: "Wikipedia — Letter of Credit"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Letter_of_credit"
+    type: html
+    notes: "Letter of credit overview — documentary credit concept, UCP 600 context"
+
+  - id: g06-G2
+    label: "Wikipedia — Trade Finance"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Trade_finance"
+    type: html
+    notes: "Trade finance instruments overview — LC, guarantees, collections, SCF"
+
+  - id: g06-G3
+    label: "WTO — Trade Finance and SMEs"
+    source: "World Trade Organization"
+    tier: "0"
+    url: "https://www.wto.org/english/thewto_e/coher_e/tr_finance_e.htm"
+    type: html
+    notes: "WTO overview of trade finance, SME access and gap analysis"
+
+  # ── Tier 1A — ICC Rules ────────────────────────────────────────────────
+
+  - id: g06-D1
+    label: "ICC — UCP 600: Uniform Customs and Practice for Documentary Credits"
+    source: "International Chamber of Commerce"
+    tier: "1A"
+    url: "https://iccwbo.org/news-publications/rules-and-guidelines/ucp-600/"
+    type: html
+    notes: "ICC UCP 600 rules governing documentary letters of credit — in force 2007"
+
+  - id: g06-D2
+    label: "ICC — URDG 758: Uniform Rules for Demand Guarantees"
+    source: "International Chamber of Commerce"
+    tier: "1A"
+    url: "https://iccwbo.org/news-publications/rules-and-guidelines/urdg-758/"
+    type: html
+    notes: "ICC URDG 758 rules for demand guarantees and standby letters of credit"
+
+  - id: g06-D3
+    label: "ICC — URC 522: Uniform Rules for Collections"
+    source: "International Chamber of Commerce"
+    tier: "1A"
+    url: "https://iccwbo.org/news-publications/rules-and-guidelines/urc-522/"
+    type: html
+    notes: "ICC URC 522 rules for documentary and clean collections"
+
+  - id: g06-D4
+    label: "ICC — Digital Trade Roadmap"
+    source: "International Chamber of Commerce"
+    tier: "1A"
+    url: "https://iccwbo.org/news-publications/icc-digital-trade-roadmap/"
+    type: html
+    notes: "ICC roadmap for digitising trade finance instruments — eBL, eUCP, MLETR"
+
+  # ── Tier 1B — ADB Trade Finance Gap Analysis ─────────────────────────
+
+  - id: g06-D5
+    label: "ADB — 2021 Trade Finance Gaps, Growth, and Jobs Survey"
+    source: "Asian Development Bank"
+    tier: "1B"
+    url: "https://www.adb.org/publications/2021-trade-finance-gaps-growth-and-jobs-survey"
+    type: html
+    notes: "ADB annual trade finance gap survey — $1.7 trillion gap, SME access analysis"
+
+  - id: g06-D6
+    label: "BIS — Trade Finance and the Business Cycle (Working Paper)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/publ/work823.pdf"
+    type: pdf
+    notes: "BIS working paper on trade finance dynamics during economic cycles"
+
+  - id: g06-D7
+    label: "World Bank — Trade Finance: Instruments, Products and Markets"
+    source: "World Bank"
+    tier: "1B"
+    url: "https://www.worldbank.org/en/topic/financialsector/brief/trade-finance"
+    type: html
+    notes: "World Bank trade finance overview — market structure, instruments, development role"
+
+  # ── Tier 1C — SWIFT Trade Finance Messaging ───────────────────────────
+
+  - id: g06-D8
+    label: "SWIFT — Trade Finance (MT 7xx Series) Overview"
+    source: "SWIFT"
+    tier: "1C"
+    url: "https://www.swift.com/our-solutions/trade/overview"
+    type: html
+    notes: "SWIFT trade finance messaging overview — MT 700/701/707/710/720/760/767/798 series"
+
+  - id: g06-D9
+    label: "ICC — Supply Chain Finance Definitions (Standard Definitions)"
+    source: "International Chamber of Commerce"
+    tier: "1C"
+    url: "https://iccwbo.org/publication/standard-definitions-for-techniques-of-supply-chain-finance/"
+    type: html
+    notes: "ICC/BAFT/EBA/FCI/ITFA standard definitions for SCF techniques — factoring, reverse factoring, etc."
+
+  # ── Tier 2 — Regulatory and Market Access References ─────────────────
+
+  - id: g06-D10
+    label: "IFC — Raising the Bar on Trade Finance: A Practical Guide for Emerging Markets"
+    source: "International Finance Corporation"
+    tier: "2"
+    url: "https://www.ifc.org/wps/wcm/connect/corp_ext_content/ifc_external_corporate_site/solutions/products+and+services/trade+finance/ifc+trade+finance"
+    type: html
+    notes: "IFC trade finance programme overview — emerging market bank support"
+
+  - id: g06-D11
+    label: "FATF — Trade-Based Money Laundering (Revised Guidance 2021)"
+    source: "Financial Action Task Force"
+    tier: "2"
+    url: "https://www.fatf-gafi.org/publications/methodsandtrends/documents/trade-based-money-laundering.html"
+    type: html
+    notes: "FATF guidance on TBML risk factors in trade finance — compliance reference"

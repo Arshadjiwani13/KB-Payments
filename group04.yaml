@@ -1,0 +1,143 @@
+group: G04
+group_title: "Card Payments"
+folder: G04-card-payments
+
+documents:
+
+  # ── Tier 0 — Global Card Concepts ──────────────────────────────────────
+
+  - id: g04-G1
+    label: "Wikipedia — ISO 8583 Payment Card Standard"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/ISO_8583"
+    type: html
+    notes: "ISO 8583 card messaging standard overview — public domain"
+
+  - id: g04-G2
+    label: "Wikipedia — EMV Chip Payment Standard"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/EMV"
+    type: html
+    notes: "EMV (Europay, Mastercard, Visa) chip card standard global overview"
+
+  - id: g04-G3
+    label: "BIS CPMI — Payment Card Security Framework"
+    source: "Bank for International Settlements"
+    tier: "0"
+    url: "https://www.bis.org/cpmi/publ/d40.pdf"
+    type: pdf
+    notes: "BIS CPMI d40 — retail payment clearing including card systems context"
+
+  # ── Tier 1A — EMV and Card Standards ──────────────────────────────────
+
+  - id: g04-D1
+    label: "EMVCo — EMV Chip Specifications Overview"
+    source: "EMVCo"
+    tier: "1A"
+    url: "https://www.emvco.com/emv-technologies/contact/"
+    type: html
+    notes: "EMVCo official EMV chip technology overview — contact card specs"
+
+  - id: g04-D2
+    label: "EMVCo — Contactless Specifications Overview"
+    source: "EMVCo"
+    tier: "1A"
+    url: "https://www.emvco.com/emv-technologies/contactless/"
+    type: html
+    notes: "EMVCo contactless (NFC) payment specification overview"
+
+  - id: g04-D3
+    label: "EMVCo — 3-D Secure (3DS) Specification Overview"
+    source: "EMVCo"
+    tier: "1A"
+    url: "https://www.emvco.com/emv-technologies/3d-secure/"
+    type: html
+    notes: "EMV 3-D Secure specification for CNP (card-not-present) authentication"
+
+  - id: g04-D4
+    label: "EMVCo — Payment Tokenisation Specification Overview"
+    source: "EMVCo"
+    tier: "1A"
+    url: "https://www.emvco.com/emv-technologies/payment-tokenisation/"
+    type: html
+    notes: "EMVCo network tokenisation specification — token service provider framework"
+
+  # ── Tier 1B — PCI Security Standards ──────────────────────────────────
+
+  - id: g04-D5
+    label: "PCI SSC — PCI DSS v4.0 Summary of Changes"
+    source: "PCI Security Standards Council"
+    tier: "1B"
+    url: "https://docs-prv.pcisecuritystandards.org/PCI%20DSS/Standard/PCI-DSS-v3-2-1-to-v4-0-Summary-of-Changes-r2.pdf"
+    type: pdf
+    notes: "PCI DSS v3.2.1 to v4.0 changes summary — key for compliance gap analysis"
+
+  - id: g04-D6
+    label: "PCI SSC — Document Library (PCI DSS, PA-DSS, P2PE)"
+    source: "PCI Security Standards Council"
+    tier: "1B"
+    url: "https://www.pcisecuritystandards.org/document_library/"
+    type: html
+    notes: "PCI SSC official document library — PCI DSS v4.0, PA-DSS, P2PE, PIN standards"
+
+  - id: g04-D7
+    label: "PCI SSC — Point-to-Point Encryption (P2PE) Standard v3.0"
+    source: "PCI Security Standards Council"
+    tier: "1B"
+    url: "https://www.pcisecuritystandards.org/document_library/?category=p2pe"
+    type: html
+    notes: "P2PE standard for encrypting card data from point of interaction"
+
+  # ── Tier 1C — Scheme Interchange and Operating Rules (Public Overviews) ─
+
+  - id: g04-D8
+    label: "Visa — Interchange Reimbursement Fees (US) Overview"
+    source: "Visa"
+    tier: "1C"
+    url: "https://usa.visa.com/support/consumer/visa-rules.html"
+    type: html
+    notes: "Visa public rules and interchange overview page — US market"
+
+  - id: g04-D9
+    label: "Mastercard — Interchange Rates Overview"
+    source: "Mastercard"
+    tier: "1C"
+    url: "https://www.mastercard.us/en-us/business/merchants/economics/interchange.html"
+    type: html
+    notes: "Mastercard public interchange rates overview — US merchant reference"
+
+  - id: g04-D10
+    label: "NPCI — RuPay Product Overview"
+    source: "National Payments Corporation of India"
+    tier: "1C"
+    url: "https://www.npci.org.in/what-we-do/rupay/product-overview"
+    type: html
+    notes: "NPCI RuPay domestic card scheme overview — India's national card network"
+
+  # ── Tier 2 — Research and Regulatory References ───────────────────────
+
+  - id: g04-D11
+    label: "Federal Reserve — 2024 Payments Study: Card Payment Data"
+    source: "Federal Reserve"
+    tier: "2"
+    url: "https://www.federalreserve.gov/paymentsystems/2024-November-The-Federal-Reserve-Payments-Study.htm"
+    type: html
+    notes: "2024 FRPS data covering debit and credit card volume and trends"
+
+  - id: g04-D12
+    label: "ECB — Card Payments in Europe (2022 Study)"
+    source: "European Central Bank"
+    tier: "2"
+    url: "https://www.ecb.europa.eu/pub/pdf/other/ecb.cardpaymentsineurope202207~581528e5f6.en.pdf"
+    type: pdf
+    notes: "ECB study on card payment adoption, usage patterns and fraud in Europe"
+
+  - id: g04-D13
+    label: "BIS — Cross-Border Card Payments and Interchange Fees"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/publ/work367.pdf"
+    type: pdf
+    notes: "BIS working paper on interchange fee economics and card network competition"

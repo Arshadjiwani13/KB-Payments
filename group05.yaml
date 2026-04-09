@@ -1,0 +1,143 @@
+group: G05
+group_title: "Cross-Border Payments"
+folder: G05-cross-border
+
+documents:
+
+  # ── Tier 0 — Global Cross-Border Concepts ──────────────────────────────
+
+  - id: g05-G1
+    label: "Wikipedia — Correspondent Banking"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Correspondent_account"
+    type: html
+    notes: "Correspondent banking and nostro/vostro account concept overview"
+
+  - id: g05-G2
+    label: "World Bank — Remittance Prices Worldwide Database"
+    source: "World Bank"
+    tier: "0"
+    url: "https://remittanceprices.worldbank.org/"
+    type: html
+    notes: "World Bank quarterly remittance price monitoring database — G20 5x5 target"
+
+  # ── Tier 1A — FSB G20 Cross-Border Roadmap ────────────────────────────
+
+  - id: g05-D1
+    label: "FSB — Enhancing Cross-Border Payments: Stage 3 Roadmap (Oct 2020)"
+    source: "Financial Stability Board"
+    tier: "1A"
+    url: "https://www.fsb.org/wp-content/uploads/P131020-1.pdf"
+    type: pdf
+    notes: "G20 endorsed FSB roadmap — 3-stage plan to improve speed, cost, transparency"
+
+  - id: g05-D2
+    label: "FSB — G20 Roadmap for Enhancing Cross-Border Payments: 2023 Progress Report"
+    source: "Financial Stability Board"
+    tier: "1A"
+    url: "https://www.fsb.org/2023/10/g20-roadmap-for-enhancing-cross-border-payments-consolidated-progress-report-for-2023/"
+    type: html
+    notes: "FSB annual consolidated progress report on G20 cross-border payment targets"
+
+  - id: g05-D3
+    label: "BIS CPMI — Improving Cross-Border Payments (d193)"
+    source: "Bank for International Settlements"
+    tier: "1A"
+    url: "https://www.bis.org/cpmi/publ/d193.pdf"
+    type: pdf
+    notes: "BIS CPMI report on frictions in cross-border payments — correspondent banking analysis"
+
+  # ── Tier 1B — SWIFT and Correspondent Banking ────────────────────────
+
+  - id: g05-D4
+    label: "SWIFT — SWIFT gpi Overview"
+    source: "SWIFT"
+    tier: "1B"
+    url: "https://www.swift.com/our-solutions/swift-gpi"
+    type: html
+    notes: "SWIFT global payments innovation (gpi) — speed, transparency, end-to-end tracking"
+
+  - id: g05-D5
+    label: "SWIFT — SWIFT gpi Rulebook and Standards"
+    source: "SWIFT"
+    tier: "1B"
+    url: "https://www.swift.com/our-solutions/swift-gpi/about-swift-gpi"
+    type: html
+    notes: "SWIFT gpi scheme rules, UETR, SLA targets and membership requirements"
+
+  - id: g05-D6
+    label: "BIS CPMI — Correspondent Banking (d147)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/cpmi/publ/d147.pdf"
+    type: pdf
+    notes: "BIS CPMI report on correspondent banking trends — de-risking, access, costs"
+
+  - id: g05-D7
+    label: "BIS CPMI — Interlinking Payment Systems and the Role of APIs (d223)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/cpmi/publ/d223.pdf"
+    type: pdf
+    notes: "CPMI report on FPS interlinking models — Nexus and bilateral approaches"
+
+  # ── Tier 1C — Multi-CBDC and Regional Initiatives ────────────────────
+
+  - id: g05-D8
+    label: "BIS Innovation Hub — Project mBridge: Multi-CBDC Platform"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/publ/othp50.pdf"
+    type: pdf
+    notes: "BIS mBridge multi-CBDC platform for cross-border payments — feasibility report"
+
+  - id: g05-D9
+    label: "BIS CPMI — Nexus: Interlinking Faster Payment Systems"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/publ/work768.pdf"
+    type: pdf
+    notes: "BIS Nexus blueprint for linking domestic fast payment systems across borders"
+
+  - id: g05-D10
+    label: "CLS Group — CLS Overview and Settlement Services"
+    source: "CLS Group"
+    tier: "1C"
+    url: "https://www.cls-group.com/products/settlement/"
+    type: html
+    notes: "CLS (Continuous Linked Settlement) FX settlement service overview — PvP settlement"
+
+  - id: g05-D11
+    label: "ASEAN — Regional Payment Connectivity (RPC) Overview"
+    source: "ASEAN"
+    tier: "1C"
+    url: "https://asean.org/asean-payment-connectivity/"
+    type: html
+    notes: "ASEAN regional payment connectivity initiative — bilateral FPS linkages"
+
+  # ── Tier 2 — Policy and Research References ───────────────────────────
+
+  - id: g05-D12
+    label: "FSB — 2022 Progress Report: Targets for Cross-Border Payments"
+    source: "Financial Stability Board"
+    tier: "2"
+    url: "https://www.fsb.org/2022/10/2022-progress-report-on-cross-border-payments/"
+    type: html
+    notes: "FSB progress against quantitative targets: speed, cost, transparency, access"
+
+  - id: g05-D13
+    label: "World Bank — The World Bank's Approach to Cross-Border Payments"
+    source: "World Bank"
+    tier: "2"
+    url: "https://www.worldbank.org/en/topic/financialsector/brief/remittances"
+    type: html
+    notes: "World Bank remittances and cross-border payment development overview"
+
+  - id: g05-D14
+    label: "FATF — Guidance on Payment Transparency (Travel Rule)"
+    source: "Financial Action Task Force"
+    tier: "2"
+    url: "https://www.fatf-gafi.org/publications/fatfrecommendations/documents/transparency-r16.html"
+    type: html
+    notes: "FATF Recommendation 16 — wire transfer transparency requirements"

@@ -1,0 +1,49 @@
+# Payments KB Builder — Configuration File
+# ============================================================
+# Edit this file before running main.py.
+# All paths can be absolute or relative to your home directory (~).
+# ============================================================
+
+# ── Paths ───────────────────────────────────────────────────
+kb_root: "~/Documents/payments-kb"      # Absolute or ~ path to KB root
+url_list_dir: "url-lists"               # Directory containing group YAML files
+                                        # (relative to this script, or absolute)
+
+# ── Download Settings ────────────────────────────────────────
+download:
+  retry_count: 3
+  retry_backoff_seconds: [5, 15, 45]    # Seconds between retries
+  timeout_seconds: 30                   # Per-request connection timeout
+  rate_limit_wait_seconds: 60           # Wait time on HTTP 429
+  user_agent: "PaymentsKB-Builder/1.0 (research; contact: payments-kb@example.com)"
+  respect_robots_txt: false              # Set to false for known-public regulatory domains
+
+# ── Conversion Settings ──────────────────────────────────────
+conversion:
+  chunk_size_pages: 80                  # PDFs > this page count are split into chunks
+  pdf_engine: "pdfminer"               # pdfminer | pymupdf
+  html_engine: "beautifulsoup"
+  preserve_tables: true                 # Extract and convert tables to GFM markdown
+  describe_visuals: true                # Generate diagram/architecture description blocks
+  strip_repeated_headers: true          # Remove repeating page headers/footers
+
+# ── Run Mode ─────────────────────────────────────────────────
+run_mode:
+  download_only: false    # true = download phase only, skip conversion
+  convert_only: false     # true = conversion phase only, skip download
+  incremental: false      # true = skip already-downloaded files
+  groups: ["ALL"]         # Groups to process when no --group flag given; use ["ALL"] for all
+
+# ── Auto-Discovery Settings ──────────────────────────────────
+# Used when running with --auto-discover or --rediscover flags.
+discovery:
+  max_results_per_query: 8             # DuckDuckGo results fetched per search query
+  min_score: 1                         # Minimum relevance score to show in review table
+                                        # (0 = show everything, 3 = trusted domains only)
+  delay_seconds: 1.5                   # Pause between queries (polite rate limiting)
+
+# ── Logging ──────────────────────────────────────────────────
+logging:
+  log_dir: "_logs"                      # Relative to kb_root
+  log_level: "INFO"                     # DEBUG | INFO | WARNING | ERROR
+  print_summary: true                   # Print per-group summary tables to console

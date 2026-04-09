@@ -1,0 +1,111 @@
+group: G14
+group_title: "Payment Operations"
+folder: G14-payment-operations
+
+documents:
+
+  # ── Tier 0 — Operational Concepts ─────────────────────────────────────
+
+  - id: g14-G1
+    label: "Wikipedia — Straight-Through Processing (STP)"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Straight-through_processing"
+    type: html
+    notes: "STP overview — automated payment enrichment, validation, routing without manual intervention"
+
+  - id: g14-G2
+    label: "Wikipedia — SWIFT UETR (Unique End-to-End Transaction Reference)"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/SWIFT_transaction_identifier"
+    type: html
+    notes: "UETR overview — RFC 4122 UUID format, end-to-end payment tracking identifier"
+
+  # ── Tier 1A — SWIFT gpi and Transaction Tracking ──────────────────────
+
+  - id: g14-D1
+    label: "SWIFT — SWIFT gpi: Overview and Features"
+    source: "SWIFT"
+    tier: "1A"
+    url: "https://www.swift.com/our-solutions/swift-gpi/about-swift-gpi"
+    type: html
+    notes: "SWIFT gpi overview — UETR, Tracker, Universal Confirmations, gCCT, gCOV, gFIT"
+
+  - id: g14-D2
+    label: "SWIFT — SWIFT gpi Universal Confirmations"
+    source: "SWIFT"
+    tier: "1A"
+    url: "https://www.swift.com/our-solutions/swift-gpi/about-swift-gpi/swift-gpi-universal-confirmations"
+    type: html
+    notes: "SWIFT gpi Universal Confirmations mandate — all banks must confirm same-day settlement"
+
+  - id: g14-D3
+    label: "SWIFT — Case Resolution (SWIFT gpi Stop and Recall)"
+    source: "SWIFT"
+    tier: "1A"
+    url: "https://www.swift.com/our-solutions/swift-gpi/about-swift-gpi/case-resolution"
+    type: html
+    notes: "SWIFT gpi case resolution — stop-and-recall, camt.056/029, investigation SLAs"
+
+  # ── Tier 1B — ISO 20022 Investigation Messages ────────────────────────
+
+  - id: g14-D4
+    label: "BIS CPMI — Harmonised ISO 20022 Data Requirements (d187)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/cpmi/publ/d187.pdf"
+    type: pdf
+    notes: "CPMI ISO 20022 harmonisation — camt.110/111 investigation messages, enrichment fields"
+
+  - id: g14-D5
+    label: "SWIFT — Standards — ISO 20022 Message Definitions"
+    source: "SWIFT"
+    tier: "1B"
+    url: "https://www.swift.com/standards/iso-20022"
+    type: html
+    notes: "SWIFT ISO 20022 standards hub — pacs.008/004/002, camt.053/052/054/056/029 definitions"
+
+  # ── Tier 1C — Correspondent Banking and Nostro Reconciliation ────────
+
+  - id: g14-D6
+    label: "BIS CPMI — Correspondent Banking (d147)"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/cpmi/publ/d147.pdf"
+    type: pdf
+    notes: "BIS CPMI report on correspondent banking — nostro management, cut-off times, de-risking"
+
+  - id: g14-D7
+    label: "FSB — Removing Obstacles to Correspondent Banking (2021)"
+    source: "Financial Stability Board"
+    tier: "1C"
+    url: "https://www.fsb.org/2021/11/fsb-correspondent-banking-data-report-2021/"
+    type: html
+    notes: "FSB 2021 correspondent banking data report — de-risking trends, nostro corridor data"
+
+  - id: g14-D8
+    label: "SWIFT — Standards for Nostro Reconciliation (MT940/942 Statements)"
+    source: "SWIFT"
+    tier: "1C"
+    url: "https://www.swift.com/standards/swift-standards/standards-usage-guidelines/mt-usage-guidelines"
+    type: html
+    notes: "SWIFT MT940/942 statement message usage guidelines — nostro reconciliation reference"
+
+  # ── Tier 2 — Payment Operations Research ──────────────────────────────
+
+  - id: g14-D9
+    label: "BIS CPMI — Payment Aspects of Financial Inclusion (PAFI — d204)"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/cpmi/publ/d204.pdf"
+    type: pdf
+    notes: "BIS CPMI PAFI paper — operational approaches to payment inclusion and access"
+
+  - id: g14-D10
+    label: "Federal Reserve — FedNow Operating Procedures (Sep 2025)"
+    source: "Federal Reserve Financial Services"
+    tier: "2"
+    url: "https://www.frbservices.org/binaries/content/assets/crsocms/resources/rules-regulations/093025-fednow-service-operating-procedures.pdf"
+    type: pdf
+    notes: "FedNow operating procedures — R&R lifecycle, settlement finality, operational cutoffs"

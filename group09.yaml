@@ -1,0 +1,119 @@
+group: G09
+group_title: "Open Banking & APIs"
+folder: G09-open-banking-apis
+
+documents:
+
+  # ── Tier 0 — Global Concepts ──────────────────────────────────────────
+
+  - id: g09-G1
+    label: "Wikipedia — Open Banking"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Open_banking"
+    type: html
+    notes: "Open banking global overview — PSD2, UK Open Banking, CDR, Account Aggregator"
+
+  - id: g09-G2
+    label: "BIS — Open Banking: How to Design It for Financial Stability (FSI Paper)"
+    source: "Bank for International Settlements"
+    tier: "0"
+    url: "https://www.bis.org/fsi/publ/insights28.pdf"
+    type: pdf
+    notes: "BIS FSI Insights paper on open banking design principles and regulatory approaches globally"
+
+  # ── Tier 1A — EU PSD2 / PSD3 ─────────────────────────────────────────
+
+  - id: g09-D1
+    label: "EU PSD2 Directive (2015/2366) — Full Text"
+    source: "European Union / EUR-Lex"
+    tier: "1A"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32015L2366"
+    type: pdf
+    notes: "PSD2 — EU Payment Services Directive 2 — PISP, AISP, SCA, XS2A framework"
+
+  - id: g09-D2
+    label: "EU — PSD2 RTS on Strong Customer Authentication (SCA) and Common Secure Communication"
+    source: "European Union / EUR-Lex"
+    tier: "1A"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R0389"
+    type: pdf
+    notes: "Commission Delegated Regulation (EU) 2018/389 — SCA and CSC under PSD2"
+
+  - id: g09-D3
+    label: "EBA — Opinion on the Review of PSD2 (Road to PSD3)"
+    source: "European Banking Authority"
+    tier: "1A"
+    url: "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-opinion-review-psd2"
+    type: html
+    notes: "EBA opinion forming basis of PSD3 — open finance, VRP, screen scraping, liability"
+
+  # ── Tier 1B — UK Open Banking ─────────────────────────────────────────
+
+  - id: g09-D4
+    label: "Open Banking Limited — UK Open Banking Standards"
+    source: "Open Banking Limited (OBIE)"
+    tier: "1B"
+    url: "https://www.openbanking.org.uk/standards/"
+    type: html
+    notes: "UK Open Banking API standards — AIS, PIS, CoF, VRP specifications"
+
+  - id: g09-D5
+    label: "FCA — Open Banking Overview"
+    source: "Financial Conduct Authority"
+    tier: "1B"
+    url: "https://www.fca.org.uk/consumers/open-banking"
+    type: html
+    notes: "FCA open banking consumer guide — rights, access, and PSP obligations"
+
+  - id: g09-D6
+    label: "PSR — Variable Recurring Payments (VRP) Framework"
+    source: "Payment Systems Regulator"
+    tier: "1B"
+    url: "https://www.psr.org.uk/our-work/variable-recurring-payments/"
+    type: html
+    notes: "PSR VRP policy and framework — commercial VRP mandate and open banking payments"
+
+  # ── Tier 1C — Berlin Group and Global Frameworks ─────────────────────
+
+  - id: g09-D7
+    label: "Berlin Group — NextGenPSD2 Access to Account Framework"
+    source: "The Berlin Group"
+    tier: "1C"
+    url: "https://www.berlin-group.org/nextgenpsd2-downloads"
+    type: html
+    notes: "Berlin Group NextGenPSD2 XS2A framework — interoperability standard for PSD2 APIs"
+
+  - id: g09-D8
+    label: "RBI — Account Aggregator Framework (Non-Banking Financial Company)"
+    source: "Reserve Bank of India"
+    tier: "1C"
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12153"
+    type: html
+    notes: "RBI master direction for Account Aggregator (AA) framework in India"
+
+  - id: g09-D9
+    label: "ACCC — Consumer Data Right (CDR) Overview — Australia"
+    source: "Australian Competition and Consumer Commission"
+    tier: "1C"
+    url: "https://www.accc.gov.au/by-industry/banking-and-finance/the-consumer-data-right-and-banking"
+    type: html
+    notes: "Australia CDR (open banking) framework overview — data sharing, accreditation"
+
+  # ── Tier 2 — Research and Comparative Studies ─────────────────────────
+
+  - id: g09-D10
+    label: "World Bank — Payment Aspects of Financial Inclusion in the Fintech Era (d211)"
+    source: "World Bank / BIS"
+    tier: "2"
+    url: "https://www.bis.org/cpmi/publ/d211.pdf"
+    type: pdf
+    notes: "BIS/World Bank joint paper on open banking and API frameworks for financial inclusion"
+
+  - id: g09-D11
+    label: "OECD — Open Finance: Supporting Innovation and Inclusion"
+    source: "OECD"
+    tier: "2"
+    url: "https://www.oecd.org/finance/financial-markets/open-finance-supporting-innovation-and-inclusion.htm"
+    type: html
+    notes: "OECD open finance policy overview — beyond banking to insurance, investments"

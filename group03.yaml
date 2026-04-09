@@ -1,0 +1,159 @@
+group: G03
+group_title: "Wholesale & Large-Value Payment Systems (LVPS)"
+folder: G03-wholesale-lvps
+
+documents:
+
+  # ── Tier 0 — Global / Foundational RTGS Concepts ───────────────────────
+
+  - id: g03-G1
+    label: "BIS CPMI — Core Principles for Systemically Important Payment Systems (d43)"
+    source: "Bank for International Settlements"
+    tier: "0"
+    url: "https://www.bis.org/cpmi/publ/d43.pdf"
+    type: pdf
+    notes: "BIS CPMI foundational paper — 10 core principles for SIPS, basis for all RTGS oversight"
+
+  - id: g03-G2
+    label: "BIS CPMI — Statistics on Payment, Clearing and Settlement Systems (Red Book)"
+    source: "Bank for International Settlements"
+    tier: "0"
+    url: "https://www.bis.org/statistics/payment_stats.htm"
+    type: html
+    notes: "BIS CPMI annual statistics covering all major LVPS globally"
+
+  - id: g03-G3
+    label: "Wikipedia — Real-Time Gross Settlement"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Real-time_gross_settlement"
+    type: html
+    notes: "Global RTGS concept overview — public domain"
+
+  # ── Tier 1A — Primary LVPS Scheme Rules ────────────────────────────────
+
+  - id: g03-D1
+    label: "Federal Reserve — Operating Circular 8: Funds Transfers through Fedwire"
+    source: "Federal Reserve Financial Services"
+    tier: "1A"
+    url: "https://www.frbservices.org/binaries/content/assets/crsocms/resources/rules-regulations/042224-operating-circular-8.pdf"
+    type: pdf
+    notes: "Fedwire Funds Service official operating circular — rules governing US LVPS"
+
+  - id: g03-D2
+    label: "Bank of England — CHAPS System Rules"
+    source: "Bank of England"
+    tier: "1A"
+    url: "https://www.bankofengland.co.uk/payment-and-settlement/chaps/chaps-system-rules"
+    type: html
+    notes: "Official CHAPS scheme rules — UK's sterling same-day RTGS service"
+
+  - id: g03-D3
+    label: "Bank of England — CHAPS Technical Requirements"
+    source: "Bank of England"
+    tier: "1A"
+    url: "https://www.bankofengland.co.uk/payment-and-settlement/chaps/chaps-technical-requirements"
+    type: html
+    notes: "Technical specifications for participation in CHAPS"
+
+  - id: g03-D4
+    label: "ECB — T2 (TARGET2 Successor) Overview"
+    source: "European Central Bank"
+    tier: "1A"
+    url: "https://www.ecb.europa.eu/paym/target/t2/html/index.en.html"
+    type: html
+    notes: "ECB T2 RTGS system overview — consolidated TARGET2 replacement launched 2023"
+
+  - id: g03-D5
+    label: "The Clearing House — CHIPS System Overview"
+    source: "The Clearing House"
+    tier: "1A"
+    url: "https://www.theclearinghouse.org/payment-systems/chips"
+    type: html
+    notes: "CHIPS (Clearing House Interbank Payments System) — largest private USD LVPS"
+
+  - id: g03-D6
+    label: "Federal Reserve — Fedwire Funds Service Overview"
+    source: "Federal Reserve"
+    tier: "1A"
+    url: "https://www.federalreserve.gov/paymentsystems/fedfunds_about.htm"
+    type: html
+    notes: "Federal Reserve Fedwire Funds Service about page — US RTGS system overview"
+
+  # ── Tier 1B — Liquidity and Settlement Operations ──────────────────────
+
+  - id: g03-D7
+    label: "BIS CPMI — Monitoring Indicators for Intraday Liquidity Management (d113)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/cpmi/publ/d113.pdf"
+    type: pdf
+    notes: "BCBS/CPMI guidance on intraday liquidity monitoring — key for RTGS participants"
+
+  - id: g03-D8
+    label: "BIS CPMI — Large-Value Payment Systems in the G10 Countries (d67)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/cpmi/publ/d67.pdf"
+    type: pdf
+    notes: "BIS CPMI comparative study of LVPS in G10 countries — design, liquidity, risk"
+
+  - id: g03-D9
+    label: "BIS — Liquidity Saving Mechanisms in Collateral Management and Payments (d172)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/cpmi/publ/d172.pdf"
+    type: pdf
+    notes: "BIS CPMI paper on LSM design in RTGS systems — gridlock, offsetting, queuing"
+
+  - id: g03-D10
+    label: "Bank of England — New RTGS Service: Blueprint"
+    source: "Bank of England"
+    tier: "1B"
+    url: "https://www.bankofengland.co.uk/paper/2017/a-blueprint-for-a-new-rtgs-service-for-the-uk"
+    type: html
+    notes: "Bank of England blueprint for renewed RTGS infrastructure — ISO 20022, resilience, access"
+
+  # ── Tier 1C — Country-Specific LVPS Documents ──────────────────────────
+
+  - id: g03-SG1
+    label: "MAS — MEPS+ (SGD RTGS) Overview"
+    source: "Monetary Authority of Singapore"
+    tier: "1C"
+    url: "https://www.mas.gov.sg/development/payments-infrastructure/meps"
+    type: html
+    notes: "Singapore MEPS+ RTGS system overview from MAS"
+
+  - id: g03-AU1
+    label: "Reserve Bank of Australia — RITS (RTGS) Information"
+    source: "Reserve Bank of Australia"
+    tier: "1C"
+    url: "https://www.rba.gov.au/payments-and-infrastructure/rits/"
+    type: html
+    notes: "RBA Reserve Bank Information and Transfer System — Australia's RTGS"
+
+  - id: g03-SA1
+    label: "SAMA — SARIE (Saudi RTGS) Overview"
+    source: "Saudi Central Bank (SAMA)"
+    tier: "1C"
+    url: "https://www.sama.gov.sa/en-US/payment/pages/sariee.aspx"
+    type: html
+    notes: "SARIE — Saudi Arabia's Real-time Interbank Settlement system"
+
+  # ── Tier 2 — Policy and Research References ───────────────────────────
+
+  - id: g03-D11
+    label: "BIS CPMI — Reducing the Risk of Wholesale Payments Fraud (d198)"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/cpmi/publ/d198.pdf"
+    type: pdf
+    notes: "CPMI guidance on reducing fraud risk in wholesale/RTGS payment systems"
+
+  - id: g03-D12
+    label: "Federal Reserve — Large-Value Payments Statistics"
+    source: "Federal Reserve"
+    tier: "2"
+    url: "https://www.federalreserve.gov/paymentsystems/psr_data.htm"
+    type: html
+    notes: "Fed annual data on large-value payment flows through Fedwire and CHIPS"

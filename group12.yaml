@@ -1,0 +1,111 @@
+group: G12
+group_title: "Payment Economics & Business Models"
+folder: G12-payment-economics
+
+documents:
+
+  # ── Tier 0 — Global Economics Context ────────────────────────────────
+
+  - id: g12-G1
+    label: "Wikipedia — Interchange Fee"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Interchange_fee"
+    type: html
+    notes: "Interchange fee economics overview — four-party model, issuer/acquirer split"
+
+  - id: g12-G2
+    label: "Wikipedia — Two-Sided Market (Payment Networks)"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Two-sided_market"
+    type: html
+    notes: "Two-sided network economics — payment platform theory, Rochet-Tirole framework"
+
+  # ── Tier 1A — EU Interchange Regulation ──────────────────────────────
+
+  - id: g12-D1
+    label: "EU — Regulation (EU) 2015/751 on Interchange Fees for Card-Based Transactions"
+    source: "European Union / EUR-Lex"
+    tier: "1A"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32015R0751"
+    type: pdf
+    notes: "EU MIF Regulation — 0.2% debit, 0.3% credit interchange caps — full text"
+
+  - id: g12-D2
+    label: "European Commission — Review of the Interchange Fee Regulation (2020)"
+    source: "European Commission"
+    tier: "1A"
+    url: "https://finance.ec.europa.eu/publications/review-interchange-fee-regulation_en"
+    type: html
+    notes: "EC 2020 IFR review report — market impact assessment, MIF cap effectiveness"
+
+  # ── Tier 1B — World Bank Payment Costs and Access ────────────────────
+
+  - id: g12-D3
+    label: "World Bank — Remittance Prices Worldwide (Quarterly)"
+    source: "World Bank"
+    tier: "1B"
+    url: "https://remittanceprices.worldbank.org/sites/default/files/rpw_main_report_and_annex_q424_final.pdf"
+    type: pdf
+    notes: "World Bank Q4 2024 remittance price report — cost benchmarking by corridor"
+
+  - id: g12-D4
+    label: "World Bank — The Global Findex Database 2021"
+    source: "World Bank"
+    tier: "1B"
+    url: "https://globalfindex.worldbank.org/"
+    type: html
+    notes: "World Bank financial inclusion data — account ownership, payments, savings, credit"
+
+  - id: g12-D5
+    label: "BIS — The Economics of Digital Currencies (Working Paper)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/publ/work575.pdf"
+    type: pdf
+    notes: "BIS working paper on digital currency economics — network effects, competition"
+
+  # ── Tier 1C — Scheme Fee Structures and Business Models ───────────────
+
+  - id: g12-D6
+    label: "BIS — Interchange Fees in Credit and Debit Card Industries (Working Paper)"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/publ/work367.pdf"
+    type: pdf
+    notes: "BIS working paper on interchange fee theory — Rochet-Tirole, Vickers, Wright models"
+
+  - id: g12-D7
+    label: "BIS — Network Effects in Global Banking Payments (Working Paper)"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/publ/work43.pdf"
+    type: pdf
+    notes: "BIS paper on network externalities in payment systems — switching costs, lock-in"
+
+  - id: g12-D8
+    label: "Federal Reserve — The 2021 Debit Card Interchange Fee Cap Impact Study"
+    source: "Federal Reserve"
+    tier: "1C"
+    url: "https://www.federalreserve.gov/paymentsystems/regii-average-interchange-fee.htm"
+    type: html
+    notes: "Federal Reserve annual Regulation II debit interchange data and compliance report"
+
+  # ── Tier 2 — Market Structure and Policy ──────────────────────────────
+
+  - id: g12-D9
+    label: "ECB — Study on the Payment Attitudes of Consumers in the Euro Area (SPACE 2022)"
+    source: "European Central Bank"
+    tier: "2"
+    url: "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.spacereport202212~783ffdf46e.en.html"
+    type: html
+    notes: "ECB SPACE 2022 — consumer payment preferences, cash vs digital, merchant fees"
+
+  - id: g12-D10
+    label: "World Bank — Competition in Retail Payments"
+    source: "World Bank"
+    tier: "2"
+    url: "https://documents1.worldbank.org/curated/en/956931468195568636/pdf/wps6168.pdf"
+    type: pdf
+    notes: "World Bank policy research on payment market competition and consumer welfare"

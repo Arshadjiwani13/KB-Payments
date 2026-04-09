@@ -1,0 +1,111 @@
+group: G15
+group_title: "Payment User Experience & Channels"
+folder: G15-ux-channels
+
+documents:
+
+  # ── Tier 0 — Consumer Payments and UX Concepts ───────────────────────
+
+  - id: g15-G1
+    label: "Wikipedia — Point of Sale (POS)"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Point_of_sale"
+    type: html
+    notes: "POS terminal and merchant checkout overview — card acceptance, QR, contactless"
+
+  - id: g15-G2
+    label: "ECB — SPACE 2022: Study on the Payment Attitudes of Consumers in the Euro Area"
+    source: "European Central Bank"
+    tier: "0"
+    url: "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.spacereport202212~783ffdf46e.en.html"
+    type: html
+    notes: "ECB 2022 consumer payment attitudes — cash, card, digital wallets, merchant checkout"
+
+  # ── Tier 1A — SCA and Online Payment Security ─────────────────────────
+
+  - id: g15-D1
+    label: "EU — PSD2 RTS on Strong Customer Authentication (SCA)"
+    source: "European Union / EUR-Lex"
+    tier: "1A"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R0389"
+    type: pdf
+    notes: "Commission Delegated Regulation (EU) 2018/389 — SCA requirements for online payments"
+
+  - id: g15-D2
+    label: "EBA — Guidelines on Security Measures for Operational and Security Risks (PSD2)"
+    source: "European Banking Authority"
+    tier: "1A"
+    url: "https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money/guidelines-on-security-measures-for-operational-and-security-risks-of-payment-services"
+    type: html
+    notes: "EBA PSD2 security guidelines — incident reporting, access control, data protection"
+
+  - id: g15-D3
+    label: "EBA — Opinion on the Elements of Strong Customer Authentication under PSD2"
+    source: "European Banking Authority"
+    tier: "1A"
+    url: "https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money/opinion-on-elements-of-strong-customer-authentication"
+    type: html
+    notes: "EBA SCA opinion — inherence, possession, knowledge factors, exemptions"
+
+  # ── Tier 1B — Corporate and ERP Channels ──────────────────────────────
+
+  - id: g15-D4
+    label: "SWIFT — FileAct and InterAct Bulk Payment File Transfer"
+    source: "SWIFT"
+    tier: "1B"
+    url: "https://www.swift.com/our-solutions/global-financial-messaging/fileact"
+    type: html
+    notes: "SWIFT FileAct — bulk file transfer for corporate-to-bank H2H payment connectivity"
+
+  - id: g15-D5
+    label: "EBA — Guidelines on Internet Payments Security (EBA-GL-2014-12)"
+    source: "European Banking Authority"
+    tier: "1B"
+    url: "https://www.eba.europa.eu/sites/default/documents/files/documents/10180/934179/01f9ef66-c0b9-4a74-a2a7-9d89589ce22d/EBA-GL-2014-12_GL%20on%20security%20of%20internet%20payments.pdf"
+    type: pdf
+    notes: "EBA guidelines on internet payment security — pre-SCA baseline framework"
+
+  - id: g15-D6
+    label: "CGI-MP — Common Global Implementation Market Practice (ISO 20022 for Corporates)"
+    source: "Common Global Implementation Market Practice Group"
+    tier: "1B"
+    url: "https://www.swift.com/standards/swift-standards/financial-messaging-standards/common-global-implementation"
+    type: html
+    notes: "CGI-MP framework for corporate-to-bank ISO 20022 connectivity — pain.001/002/008"
+
+  # ── Tier 1C — Mobile and Wallet Channels ─────────────────────────────
+
+  - id: g15-D7
+    label: "GSMA — Mobile Money API Specification"
+    source: "GSMA"
+    tier: "1C"
+    url: "https://developer.mobilemoneyapi.io/"
+    type: html
+    notes: "GSMA mobile money interoperability API specification — merchant payments, P2P, bulk"
+
+  - id: g15-D8
+    label: "BIS CPMI — Retail Payments Security Framework"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/cpmi/publ/d193.pdf"
+    type: pdf
+    notes: "BIS CPMI cross-reference: channel security and customer authentication in retail payments"
+
+  # ── Tier 2 — Research and Consumer Protection ─────────────────────────
+
+  - id: g15-D9
+    label: "World Bank — Digital Consumer Protection in Payments"
+    source: "World Bank"
+    tier: "2"
+    url: "https://www.worldbank.org/en/topic/financialsector/brief/consumer-protection-in-digital-payments"
+    type: html
+    notes: "World Bank digital consumer protection framework — disclosure, redress, data rights"
+
+  - id: g15-D10
+    label: "Federal Reserve — Consumers and Mobile Financial Services 2016"
+    source: "Federal Reserve"
+    tier: "2"
+    url: "https://www.federalreserve.gov/econresdata/consumers-and-mobile-financial-services-report-201603.pdf"
+    type: pdf
+    notes: "Fed consumer mobile payments adoption study — banking app, P2P, mobile wallet usage"

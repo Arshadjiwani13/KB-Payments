@@ -1,0 +1,111 @@
+group: G11
+group_title: "FMI Governance & Regulation"
+folder: G11-fmi-governance
+
+documents:
+
+  # ── Tier 0 — PFMI Foundations ─────────────────────────────────────────
+
+  - id: g11-G1
+    label: "Wikipedia — Financial Market Infrastructure"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Financial_market_infrastructure"
+    type: html
+    notes: "FMI concept overview — payment systems, CSDs, CCPs, TRs — PFMI context"
+
+  - id: g11-G2
+    label: "BIS CPMI — Payment Statistics Glossary"
+    source: "Bank for International Settlements"
+    tier: "0"
+    url: "https://www.bis.org/cpmi/publ/d00b.htm"
+    type: html
+    notes: "BIS CPMI glossary of payment, clearing, and settlement terms"
+
+  # ── Tier 1A — PFMI Core Documents ────────────────────────────────────
+
+  - id: g11-D1
+    label: "BIS CPMI / IOSCO — Principles for Financial Market Infrastructures (d101a)"
+    source: "Bank for International Settlements / IOSCO"
+    tier: "1A"
+    url: "https://www.bis.org/cpmi/publ/d101a.pdf"
+    type: pdf
+    notes: "PFMI — 24 principles for FMIs (payment systems, CSDs, CCPs, TRs) — definitive standard"
+
+  - id: g11-D2
+    label: "BIS CPMI / IOSCO — Assessment Methodology for PFMI (d106)"
+    source: "Bank for International Settlements / IOSCO"
+    tier: "1A"
+    url: "https://www.bis.org/cpmi/publ/d106.pdf"
+    type: pdf
+    notes: "PFMI assessment methodology — rating scale, key considerations, disclosure framework"
+
+  - id: g11-D3
+    label: "BIS CPMI / IOSCO — Recovery of Financial Market Infrastructures (d162)"
+    source: "Bank for International Settlements / IOSCO"
+    tier: "1A"
+    url: "https://www.bis.org/cpmi/publ/d162.pdf"
+    type: pdf
+    notes: "CPMI-IOSCO guidance on FMI recovery planning — tools, triggers, governance"
+
+  # ── Tier 1B — FSB Resolution and Oversight ───────────────────────────
+
+  - id: g11-D4
+    label: "FSB — Key Attributes of Effective Resolution Regimes for Financial Institutions"
+    source: "Financial Stability Board"
+    tier: "1B"
+    url: "https://www.fsb.org/wp-content/uploads/r_141015.pdf"
+    type: pdf
+    notes: "FSB Key Attributes — FMI resolution annex, bail-in, continuity of critical services"
+
+  - id: g11-D5
+    label: "BIS CPMI — Oversight of Payment and Settlement Systems"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/cpmi/publ/d126.pdf"
+    type: pdf
+    notes: "BIS CPMI central bank oversight framework for payment and settlement systems"
+
+  - id: g11-D6
+    label: "BIS CPMI — Non-Banks in Retail Payments (d109)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/cpmi/publ/d109.pdf"
+    type: pdf
+    notes: "BIS CPMI report on non-bank participation in payment systems — access policy"
+
+  # ── Tier 1C — Regulatory Frameworks ──────────────────────────────────
+
+  - id: g11-D7
+    label: "ECB — Oversight Framework for Electronic Payment Instruments, Schemes and Arrangements (PISA)"
+    source: "European Central Bank"
+    tier: "1C"
+    url: "https://www.ecb.europa.eu/pub/pdf/other/ecb.pisoversightframework202110~e4af8b9f6e.en.pdf"
+    type: pdf
+    notes: "ECB PISA framework — oversight of payment schemes and digital wallets in Eurozone"
+
+  - id: g11-D8
+    label: "Bank of England — Payment Systems Regulator (PSR) Framework"
+    source: "Payment Systems Regulator"
+    tier: "1C"
+    url: "https://www.psr.org.uk/about-us/how-we-work/"
+    type: html
+    notes: "PSR regulatory framework for UK payment systems — designation, access, governance"
+
+  # ── Tier 2 — Academic and Policy References ───────────────────────────
+
+  - id: g11-D9
+    label: "BIS CPMI — Distributed Ledger Technology in Payment, Clearing and Settlement (d157)"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/cpmi/publ/d157.pdf"
+    type: pdf
+    notes: "BIS CPMI analytical framework for DLT in FMIs — governance, risk, oversight considerations"
+
+  - id: g11-D10
+    label: "IMF — Financial Sector Assessment Program (FSAP) — Payments Module"
+    source: "International Monetary Fund"
+    tier: "2"
+    url: "https://www.imf.org/en/About/Factsheets/Sheets/2016/08/01/16/14/Financial-Sector-Assessment-Program"
+    type: html
+    notes: "IMF FSAP overview — payment system assessment methodology used in country reviews"

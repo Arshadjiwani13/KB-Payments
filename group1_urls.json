@@ -1,0 +1,367 @@
+{
+  "group": "G1",
+  "title": "Retail Low-Value Payments",
+  "description": "ACH batch systems, SEPA direct debit/credit, national clearing houses globally",
+  "documents": [
+    {
+      "id": "G1",
+      "label": "Wikipedia — Automated Clearing House (Global Overview)",
+      "tier": "tier0",
+      "folder": "01-instruments/ach-batch/global",
+      "type": "html",
+      "url": "https://en.wikipedia.org/wiki/Automated_clearing_house",
+      "filename": "wikipedia-ach-global-overview"
+    },
+    {
+      "id": "G2",
+      "label": "World Bank GPSS 6th Iteration (2023) — Payment Systems Worldwide",
+      "tier": "tier0",
+      "folder": "01-instruments/ach-batch/global",
+      "type": "html",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099011624132054588",
+      "filename": "worldbank-gpss-6th-2023"
+    },
+    {
+      "id": "G2b",
+      "label": "World Bank GPSS 6th — Full Data Tables PDF",
+      "tier": "tier0",
+      "folder": "01-instruments/ach-batch/global",
+      "type": "pdf",
+      "url": "https://documents1.worldbank.org/curated/en/099011624132041136/pdf/P178703114634102b1982b1b6cd958b9cde.pdf",
+      "filename": "worldbank-gpss-6th-2023-data-tables"
+    },
+    {
+      "id": "G2c",
+      "label": "World Bank GPSS 4th Edition (90 ACH systems in 97 countries)",
+      "tier": "tier0",
+      "folder": "01-instruments/ach-batch/global",
+      "type": "pdf",
+      "url": "https://thedocs.worldbank.org/en/doc/591241545960780368-0130022018/original/PaymentSystemsWorldwideASnapshotSummaryOutcomesoftheFourthGlobalPaymentSystemsSurvey.pdf",
+      "filename": "worldbank-gpss-4th-edition"
+    },
+    {
+      "id": "G3",
+      "label": "BIS CPMI d40 — Clearing and Settlement Arrangements for Retail Payments",
+      "tier": "tier0",
+      "folder": "01-instruments/ach-batch/global",
+      "type": "pdf",
+      "url": "https://www.bis.org/cpmi/publ/d40.pdf",
+      "filename": "bis-cpmi-d40-retail-clearing"
+    },
+    {
+      "id": "G4-index",
+      "label": "BIS CPMI Red Books — Country Index",
+      "tier": "tier0",
+      "folder": "01-instruments/ach-batch/global",
+      "type": "html",
+      "url": "https://www.bis.org/cpmi/paysysinfo.htm",
+      "filename": "bis-red-books-country-index"
+    },
+    {
+      "id": "G4-au",
+      "label": "BIS Red Book — Australia Chapter",
+      "tier": "tier0",
+      "folder": "02-schemes/au",
+      "type": "pdf",
+      "url": "https://www.bis.org/publ/cpss97_au.pdf",
+      "filename": "bis-red-book-australia"
+    },
+    {
+      "id": "G4-in",
+      "label": "BIS Red Book — India Chapter",
+      "tier": "tier0",
+      "folder": "02-schemes/in",
+      "type": "pdf",
+      "url": "https://www.bis.org/publ/cpss97_in.pdf",
+      "filename": "bis-red-book-india"
+    },
+    {
+      "id": "G4-sa-d59",
+      "label": "BIS Red Book — Saudi Arabia (d59)",
+      "tier": "tier0",
+      "folder": "02-schemes/sa",
+      "type": "pdf",
+      "url": "https://www.bis.org/cpmi/publ/d59.pdf",
+      "filename": "bis-red-book-saudi-arabia-d59"
+    },
+    {
+      "id": "G4-sa-d105",
+      "label": "BIS Red Book — Saudi Arabia (cpss105)",
+      "tier": "tier0",
+      "folder": "02-schemes/sa",
+      "type": "pdf",
+      "url": "https://www.bis.org/cpmi/publ/d105_sa.pdf",
+      "filename": "bis-red-book-saudi-arabia-d105"
+    },
+    {
+      "id": "G5",
+      "label": "Payments Canada — Qualitative Analysis of Clearing Systems Worldwide (2016)",
+      "tier": "tier0",
+      "folder": "01-instruments/ach-batch/global",
+      "type": "pdf",
+      "url": "https://www.payments.ca/sites/default/files/2016-qualitative-analysis.pdf",
+      "filename": "payments-canada-global-clearing-analysis-2016"
+    },
+    {
+      "id": "G6",
+      "label": "FIAKS — Payment Systems in Middle East and Africa (2022)",
+      "tier": "tier0",
+      "folder": "08-regulatory/bis-cpmi",
+      "type": "pdf",
+      "url": "https://fiaks.com/wp-content/uploads/2023/07/MEA-Payment-Systems-FIAKS-Report.pdf",
+      "filename": "fiaks-mea-payment-systems-2022"
+    },
+    {
+      "id": "D1-sct",
+      "label": "EPC — SEPA Credit Transfer (SCT) Rulebook 2025 v1.0 (landing page)",
+      "tier": "tier1a",
+      "folder": "02-schemes/eu",
+      "type": "html",
+      "url": "https://www.europeanpaymentscouncil.eu/document-library/rulebooks/2025-sepa-credit-transfer-rulebook-version-10",
+      "filename": "epc-sct-2025-rulebook-landing"
+    },
+    {
+      "id": "D2-sdd-core",
+      "label": "EPC — SEPA Direct Debit Core (SDD Core) Rulebook 2025 v1.0",
+      "tier": "tier1a",
+      "folder": "02-schemes/eu",
+      "type": "pdf",
+      "url": "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2024-11/EPC016-06%202025%20SDD%20Core%20Rulebook%20version%201.0.pdf",
+      "filename": "epc-sdd-core-2025-rulebook"
+    },
+    {
+      "id": "D3-sdd-b2b",
+      "label": "EPC — SEPA Direct Debit B2B Rulebook 2025 v1.0",
+      "tier": "tier1a",
+      "folder": "02-schemes/eu",
+      "type": "pdf",
+      "url": "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2024-11/EPC222-07%202025%20SDD%20B2B%20Rulebook%20version%201.0.pdf",
+      "filename": "epc-sdd-b2b-2025-rulebook"
+    },
+    {
+      "id": "D4-sct-rcodes",
+      "label": "EPC — Guidance on Reason Codes for SCT R-transactions v6.0 (Nov 2024)",
+      "tier": "tier1a",
+      "folder": "02-schemes/eu",
+      "type": "html",
+      "url": "https://www.europeanpaymentscouncil.eu/document-library/guidance-documents/guidance-reason-codes-sepa-credit-transfer-r-transactions",
+      "filename": "epc-sct-r-transaction-reason-codes-v6"
+    },
+    {
+      "id": "D5-sdd-rcodes",
+      "label": "EPC — Guidance on Reason Codes for SDD R-transactions v8.0 (Nov 2024)",
+      "tier": "tier1a",
+      "folder": "02-schemes/eu",
+      "type": "html",
+      "url": "https://www.europeanpaymentscouncil.eu/document-library/guidance-documents/guidance-reason-codes-sepa-direct-debit-r-transactions",
+      "filename": "epc-sdd-r-transaction-reason-codes-v8"
+    },
+    {
+      "id": "D11-buba-sct",
+      "label": "Deutsche Bundesbank — Procedural Rules for SEPA Credit Transfers (March 2024)",
+      "tier": "tier1b",
+      "folder": "02-schemes/eu",
+      "type": "pdf",
+      "url": "https://www.bundesbank.de/resource/blob/908292/dca52caa6557e2cfa160cd315fb6f095/mL/verfahrensregeln-sepa-ueberweisungen-2024-03-data.pdf",
+      "filename": "bundesbank-sepa-ct-procedural-rules-2024"
+    },
+    {
+      "id": "D12-buba-sdd",
+      "label": "Deutsche Bundesbank — Procedural Rules for SEPA Direct Debits (March 2024)",
+      "tier": "tier1b",
+      "folder": "02-schemes/eu",
+      "type": "pdf",
+      "url": "https://www.bundesbank.de/resource/blob/908300/3868e77b0fffa6e942e58234fa1ef991/mL/verfahrensregeln-sepa-lastschriften-2024-03-data.pdf",
+      "filename": "bundesbank-sepa-dd-procedural-rules-2024"
+    },
+    {
+      "id": "D6-nacha-devguide",
+      "label": "NACHA ACH Developer Guide",
+      "tier": "tier1c",
+      "folder": "02-schemes/us",
+      "type": "html",
+      "url": "https://achdevguide.nacha.org/how-ach-works",
+      "filename": "nacha-ach-developer-guide"
+    },
+    {
+      "id": "D15-nacha-factsheet",
+      "label": "NACHA ACH Payments Fact Sheet 2025",
+      "tier": "tier1c",
+      "folder": "02-schemes/us",
+      "type": "html",
+      "url": "https://www.nacha.org/content/ach-payments-fact-sheet",
+      "filename": "nacha-ach-fact-sheet-2025"
+    },
+    {
+      "id": "D-fedach",
+      "label": "Federal Reserve — FedACH About Page",
+      "tier": "tier1c",
+      "folder": "02-schemes/us",
+      "type": "html",
+      "url": "https://www.federalreserve.gov/paymentsystems/fedach_about.htm",
+      "filename": "federal-reserve-fedach-about"
+    },
+    {
+      "id": "D-ca-f1",
+      "label": "Payments Canada — Rule F1 (AFT Rules)",
+      "tier": "tier1c",
+      "folder": "02-schemes/ca",
+      "type": "pdf",
+      "url": "https://www.payments.ca/sites/default/files/f1eng.pdf",
+      "filename": "payments-canada-rule-f1-aft"
+    },
+    {
+      "id": "D-ca-f4",
+      "label": "Payments Canada — Rule F4 (ISO AFT Rules)",
+      "tier": "tier1c",
+      "folder": "02-schemes/ca",
+      "type": "pdf",
+      "url": "https://www.payments.ca/sites/default/files/f4eng.pdf",
+      "filename": "payments-canada-rule-f4-iso-aft"
+    },
+    {
+      "id": "D-ca-std005",
+      "label": "Payments Canada — Standard 005 (AFT File Format)",
+      "tier": "tier1c",
+      "folder": "02-schemes/ca",
+      "type": "pdf",
+      "url": "https://www.payments.ca/sites/default/files/standard005eng.pdf",
+      "filename": "payments-canada-standard-005-aft-file-format"
+    },
+    {
+      "id": "D-ca-iso20022",
+      "label": "Payments Canada — ISO 20022 AFT Migration Page",
+      "tier": "tier1c",
+      "folder": "02-schemes/ca",
+      "type": "html",
+      "url": "https://www.payments.ca/payment-resources/iso-20022/automatic-funds-transfer",
+      "filename": "payments-canada-iso20022-aft-migration"
+    },
+    {
+      "id": "D-bacs-overview",
+      "label": "BACS Schemes Overview",
+      "tier": "tier1c",
+      "folder": "02-schemes/uk",
+      "type": "html",
+      "url": "https://www.bacs.co.uk/bacs-schemes/",
+      "filename": "bacs-schemes-overview"
+    },
+    {
+      "id": "D-auspaynet-de",
+      "label": "AusPayNet — Direct Entry Rules and Regulations",
+      "tier": "tier1c",
+      "folder": "02-schemes/au",
+      "type": "html",
+      "url": "https://auspaynet.com.au/resources/direct-entry",
+      "filename": "auspaynet-direct-entry"
+    },
+    {
+      "id": "D-auspaynet-dd",
+      "label": "AusPayNet — Direct Debits and Electronic Transfers",
+      "tier": "tier1c",
+      "folder": "02-schemes/au",
+      "type": "html",
+      "url": "https://auspaynet.com.au/network/direct-debit-electronic-transfers",
+      "filename": "auspaynet-direct-debits-electronic-transfers"
+    },
+    {
+      "id": "D-auspaynet-newentrants",
+      "label": "AusPayNet — New Entrants Guide to BECS",
+      "tier": "tier1c",
+      "folder": "02-schemes/au",
+      "type": "html",
+      "url": "https://auspaynet.com.au/resources/New-To-Payments-5",
+      "filename": "auspaynet-new-entrants-becs"
+    },
+    {
+      "id": "D-npci-nach-guidelines",
+      "label": "NPCI — NACH Procedural Guidelines v6",
+      "tier": "tier1c",
+      "folder": "02-schemes/in",
+      "type": "pdf",
+      "url": "https://www.npci.org.in/PDF/nach/notofied-document/NACH-Procedural-Guidelines-V.6.pdf",
+      "filename": "npci-nach-procedural-guidelines-v6"
+    },
+    {
+      "id": "D-npci-nach-overview",
+      "label": "NPCI — NACH Product Overview",
+      "tier": "tier1c",
+      "folder": "02-schemes/in",
+      "type": "html",
+      "url": "https://www.npci.org.in/what-we-do/nach/product-overview",
+      "filename": "npci-nach-product-overview"
+    },
+    {
+      "id": "D-abs-ibg",
+      "label": "ABS — Interbank GIRO (IBG) Procedures",
+      "tier": "tier1c",
+      "folder": "02-schemes/sg",
+      "type": "pdf",
+      "url": "https://www.abs.org.sg/docs/library/ibg_procedures.pdf",
+      "filename": "abs-interbank-giro-ibg-procedures"
+    },
+    {
+      "id": "D-sama-sarie",
+      "label": "SAMA — SARIE Overview (Saudi Arabia)",
+      "tier": "tier1c",
+      "folder": "02-schemes/sa",
+      "type": "html",
+      "url": "https://www.sama.gov.sa/en-US/payment/pages/sariee.aspx",
+      "filename": "sama-sarie-overview"
+    },
+    {
+      "id": "D7-occ",
+      "label": "OCC Comptroller's Handbook — Payment Systems (2021)",
+      "tier": "tier2",
+      "folder": "08-regulatory/bis-cpmi",
+      "type": "pdf",
+      "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/payment-sys-funds-transfer-activities/pub-ch-payment-systems.pdf",
+      "filename": "occ-comptrollers-handbook-payment-systems-2021"
+    },
+    {
+      "id": "D8-frps",
+      "label": "Federal Reserve Payments Study (FRPS) 2024 Main Page",
+      "tier": "tier2",
+      "folder": "08-regulatory/bis-cpmi",
+      "type": "html",
+      "url": "https://www.federalreserve.gov/paymentsystems/fr-payments-study.htm",
+      "filename": "federal-reserve-payments-study-2024"
+    },
+    {
+      "id": "D8b-frps-data",
+      "label": "Federal Reserve Payments Study 2024 — ACH/Checks/Wires Data",
+      "tier": "tier2",
+      "folder": "08-regulatory/bis-cpmi",
+      "type": "html",
+      "url": "https://www.federalreserve.gov/paymentsystems/2024-November-The-Federal-Reserve-Payments-Study.htm",
+      "filename": "federal-reserve-payments-study-2024-data"
+    },
+    {
+      "id": "D9-bis-pafi",
+      "label": "BIS CPMI — Payment Aspects of Financial Inclusion (PAFI 2020, d191)",
+      "tier": "tier2",
+      "folder": "08-regulatory/bis-cpmi",
+      "type": "pdf",
+      "url": "https://www.bis.org/cpmi/publ/d191.pdf",
+      "filename": "bis-cpmi-pafi-2020-d191"
+    },
+    {
+      "id": "D10-wb-retail",
+      "label": "World Bank — Developing a Comprehensive National Retail Payments Strategy",
+      "tier": "tier2",
+      "folder": "08-regulatory/bis-cpmi",
+      "type": "pdf",
+      "url": "https://documents1.worldbank.org/curated/en/839121469729131991/pdf/84076-REPLACEMENT-FILE-PUBLIC-Developing-comprehensive-national-retail-payments-strategy.pdf",
+      "filename": "worldbank-national-retail-payments-strategy"
+    },
+    {
+      "id": "D14-check21",
+      "label": "Federal Reserve — Check 21 FAQ and Regulation CC",
+      "tier": "tier2",
+      "folder": "02-schemes/us",
+      "type": "html",
+      "url": "https://www.federalreserve.gov/paymentsystems/regcc-faq-check21.htm",
+      "filename": "federal-reserve-check21-regulation-cc"
+    }
+  ]
+}

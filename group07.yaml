@@ -1,0 +1,127 @@
+group: G07
+group_title: "Payment Messaging Standards"
+folder: G07-messaging-standards
+
+documents:
+
+  # ── Tier 0 — Global Standards Concepts ───────────────────────────────
+
+  - id: g07-G1
+    label: "ISO 20022 — Official Website and Message Catalogue"
+    source: "ISO 20022 Registration Authority"
+    tier: "0"
+    url: "https://www.iso20022.org/"
+    type: html
+    notes: "Official ISO 20022 portal — message definitions, business domains, catalogue"
+
+  - id: g07-G2
+    label: "Wikipedia — ISO 20022 Financial Messaging Standard"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/ISO_20022"
+    type: html
+    notes: "ISO 20022 overview — UML modelling, message domains, migration context"
+
+  - id: g07-G3
+    label: "SWIFT — Standards Overview"
+    source: "SWIFT"
+    tier: "0"
+    url: "https://www.swift.com/standards"
+    type: html
+    notes: "SWIFT standards portal — MT, MX, ISO 20022, category guides"
+
+  # ── Tier 1A — ISO 20022 Core Documents ───────────────────────────────
+
+  - id: g07-D1
+    label: "BIS CPMI — Harmonised ISO 20022 Data Requirements for Cross-Border Payments (d187)"
+    source: "Bank for International Settlements"
+    tier: "1A"
+    url: "https://www.bis.org/cpmi/publ/d187.pdf"
+    type: pdf
+    notes: "CPMI harmonisation requirements for ISO 20022 in cross-border payments — CBPR+, HVPS+"
+
+  - id: g07-D2
+    label: "ISO 20022 — Message Definitions (Payments Domains: pain, pacs, camt)"
+    source: "ISO 20022 Registration Authority"
+    tier: "1A"
+    url: "https://www.iso20022.org/iso-20022-message-definitions"
+    type: html
+    notes: "Official ISO 20022 message catalogue — pain.001/002/008, pacs.002/004/008, camt.052/053/054"
+
+  - id: g07-D3
+    label: "SWIFT — CBPR+ Usage Guidelines"
+    source: "SWIFT"
+    tier: "1A"
+    url: "https://www.swift.com/standards/iso-20022/iso-20022-programme"
+    type: html
+    notes: "SWIFT CBPR+ cross-border payment reporting ISO 20022 programme — MT to MX migration"
+
+  - id: g07-D4
+    label: "SWIFT — HVPS+ Usage Guidelines Overview"
+    source: "SWIFT"
+    tier: "1A"
+    url: "https://www.swift.com/our-solutions/global-financial-messaging/iso-20022-and-high-value-payment-systems"
+    type: html
+    notes: "HVPS+ ISO 20022 harmonisation guidelines for high-value payment systems (CHAPS, T2, Fedwire)"
+
+  # ── Tier 1B — SWIFT MT Message Categories ────────────────────────────
+
+  - id: g07-D5
+    label: "SWIFT — MT Message Usage Guidelines"
+    source: "SWIFT"
+    tier: "1B"
+    url: "https://www.swift.com/standards/swift-standards/standards-usage-guidelines/mt-usage-guidelines"
+    type: html
+    notes: "SWIFT MT usage guidelines — Category 1 (customer transfers), Cat 2 (bank transfers), Cat 9 (statements)"
+
+  - id: g07-D6
+    label: "SWIFT — ISO 20022 Migration for Payments"
+    source: "SWIFT"
+    tier: "1B"
+    url: "https://www.swift.com/standards/iso-20022/iso-20022-migration-for-payments"
+    type: html
+    notes: "SWIFT guide to MT to MX migration — coexistence period, mapping, timeline to Nov 2025"
+
+  - id: g07-D7
+    label: "EPC — SEPA ISO 20022 Implementation Guidelines (SCT)"
+    source: "European Payments Council"
+    tier: "1B"
+    url: "https://www.europeanpaymentscouncil.eu/what-we-do/epc-payment-schemes/sepa-credit-transfer/sepa-credit-transfer-interbank-implementation-guidelines"
+    type: html
+    notes: "EPC interbank ISO 20022 implementation guidelines for SEPA Credit Transfer"
+
+  # ── Tier 1C — Domestic ISO 20022 Formats ─────────────────────────────
+
+  - id: g07-D8
+    label: "Payments Canada — ISO 20022 Migration Programme"
+    source: "Payments Canada"
+    tier: "1C"
+    url: "https://www.payments.ca/payment-resources/iso-20022"
+    type: html
+    notes: "Payments Canada ISO 20022 adoption programme — RTR and LVTS migration"
+
+  - id: g07-D9
+    label: "Bank of England — ISO 20022 for CHAPS Migration"
+    source: "Bank of England"
+    tier: "1C"
+    url: "https://www.bankofengland.co.uk/payment-and-settlement/rtgs-renewal-programme/consultation-papers/iso-20022"
+    type: html
+    notes: "Bank of England ISO 20022 migration documentation for CHAPS"
+
+  # ── Tier 2 — Research and Explainers ──────────────────────────────────
+
+  - id: g07-D10
+    label: "BIS — ISO 20022 Business Case and Adoption"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/fsi/publ/insights48.pdf"
+    type: pdf
+    notes: "BIS FSI Insights paper on ISO 20022 adoption drivers and infrastructure implications"
+
+  - id: g07-D11
+    label: "Federal Reserve — ISO 20022 Resources for FedNow and Fedwire"
+    source: "Federal Reserve Financial Services"
+    tier: "2"
+    url: "https://www.frbservices.org/resources/financial-services/fednow/iso-20022.html"
+    type: html
+    notes: "Fed ISO 20022 resource hub for FedNow and Fedwire ISO 20022 adoption"

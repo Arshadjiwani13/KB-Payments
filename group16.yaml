@@ -1,0 +1,119 @@
+group: G16
+group_title: "Payments Data Platform, Analytics & Reporting"
+folder: G16-data-analytics
+
+documents:
+
+  # ── Tier 0 — Global Payments Data Context ─────────────────────────────
+
+  - id: g16-G1
+    label: "BIS CPMI — Statistics on Payment, Clearing and Settlement Systems (Red Book)"
+    source: "Bank for International Settlements"
+    tier: "0"
+    url: "https://www.bis.org/statistics/payment_stats.htm"
+    type: html
+    notes: "BIS Red Book annual payment statistics — volume, value, instruments across CPMI countries"
+
+  - id: g16-G2
+    label: "World Bank — Global Findex Database 2021"
+    source: "World Bank"
+    tier: "0"
+    url: "https://globalfindex.worldbank.org/"
+    type: html
+    notes: "World Bank financial inclusion data — 148 countries, account ownership, digital payments"
+
+  # ── Tier 1A — Regulatory Reporting Frameworks ─────────────────────────
+
+  - id: g16-D1
+    label: "EBA — Guidelines on Common Procedures and Methodologies for SREP and Supervisory Stress Testing"
+    source: "European Banking Authority"
+    tier: "1A"
+    url: "https://www.eba.europa.eu/regulation-and-policy/supervisory-convergence/guidelines-on-common-procedures-and-methodologies-for-srep"
+    type: html
+    notes: "EBA SREP guidelines — payment risk data requirements, regulatory reporting integration"
+
+  - id: g16-D2
+    label: "Federal Reserve — FR 2052a: Complex Institution Liquidity Monitoring Report"
+    source: "Federal Reserve"
+    tier: "1A"
+    url: "https://www.federalreserve.gov/apps/reportforms/reportdetail.aspx?sOoYJ+5BzDal8cbqnRxZRg=="
+    type: html
+    notes: "FR 2052a liquidity reporting — intraday cash flow data, payment system obligations"
+
+  - id: g16-D3
+    label: "BIS BCBS — Principles for Effective Risk Data Aggregation and Risk Reporting (d239)"
+    source: "Bank for International Settlements"
+    tier: "1A"
+    url: "https://www.bis.org/publ/bcbs239.pdf"
+    type: pdf
+    notes: "BCBS 239 — data architecture, aggregation accuracy, reporting frequency for G-SIBs"
+
+  # ── Tier 1B — Payment Statistics and Benchmarking ────────────────────
+
+  - id: g16-D4
+    label: "Federal Reserve — Federal Reserve Payments Study (FRPS) 2024"
+    source: "Federal Reserve"
+    tier: "1B"
+    url: "https://www.federalreserve.gov/paymentsystems/fr-payments-study.htm"
+    type: html
+    notes: "FRPS 2024 — ACH, card, check, wire volume and trend data — key US benchmarking source"
+
+  - id: g16-D5
+    label: "ECB — Payment Statistics (Euro Area Annual Data)"
+    source: "European Central Bank"
+    tier: "1B"
+    url: "https://www.ecb.europa.eu/stats/payment_statistics/html/index.en.html"
+    type: html
+    notes: "ECB annual payment statistics — card transactions, credit transfers, direct debits, fraud"
+
+  - id: g16-D6
+    label: "BIS — Monitoring of Fast-Payment Systems (Quarterly Data)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/statistics/payment_stats.htm"
+    type: html
+    notes: "BIS quarterly fast payment statistics — volume, value, adoption by country"
+
+  # ── Tier 1C — Data Governance and Analytics ───────────────────────────
+
+  - id: g16-D7
+    label: "BIS — Central Bank Data Gaps and the Importance of Payment Data"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/publ/bppdf/bispap100a_rh.pdf"
+    type: pdf
+    notes: "BIS IFC paper on data gaps in payment systems — analytics, reporting infrastructure"
+
+  - id: g16-D8
+    label: "IMF — Financial Access Survey (FAS) Annual Data"
+    source: "International Monetary Fund"
+    tier: "1C"
+    url: "https://www.imf.org/en/Publications/financial-access-survey"
+    type: html
+    notes: "IMF FAS annual data — financial infrastructure indicators, ATMs, bank branches, mobile"
+
+  # ── Tier 2 — Analytics and BI Frameworks ──────────────────────────────
+
+  - id: g16-D9
+    label: "ECB — SPACE 2022: Payment Attitudes Study (Full Report)"
+    source: "European Central Bank"
+    tier: "2"
+    url: "https://www.ecb.europa.eu/pub/pdf/other/ecb.spacereport202212~783ffdf46e.en.pdf"
+    type: pdf
+    notes: "ECB SPACE 2022 full report — consumer payment data analytics methodology reference"
+
+  - id: g16-D10
+    label: "World Bank — Payment Systems Data and Indicators"
+    source: "World Bank"
+    tier: "2"
+    url: "https://www.worldbank.org/en/topic/financialsector/brief/payment-systems-and-remittances"
+    type: html
+    notes: "World Bank payment systems data overview — cross-country indicators, remittance flows"
+
+  - id: g16-D11
+    label: "BIS — Big Data and Machine Learning in Central Banking (Working Paper)"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/publ/work930.pdf"
+    type: pdf
+    notes: "BIS working paper on ML/AI for payment monitoring, fraud detection, and forecasting"

@@ -1,0 +1,119 @@
+group: G10
+group_title: "Payment Risk, Fraud, Screening & Compliance"
+folder: G10-risk-fraud-compliance
+
+documents:
+
+  # ── Tier 0 — Global AML/CFT Framework ─────────────────────────────────
+
+  - id: g10-G1
+    label: "FATF — The FATF Recommendations (2012, Updated 2023)"
+    source: "Financial Action Task Force"
+    tier: "0"
+    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/FATF%20Recommendations%202012.pdf"
+    type: pdf
+    notes: "FATF 40 Recommendations — the global AML/CFT standard — R1-R40 full text"
+
+  - id: g10-G2
+    label: "FATF — Methodology for Assessing Compliance with FATF Recommendations"
+    source: "Financial Action Task Force"
+    tier: "0"
+    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/methodology/FATF-Methodology-2013.pdf"
+    type: pdf
+    notes: "FATF mutual evaluation methodology — immediate outcomes, technical compliance"
+
+  # ── Tier 1A — Wire Transfer and Sanctions Screening ──────────────────
+
+  - id: g10-D1
+    label: "FATF — Guidance on the Travel Rule (Recommendation 16)"
+    source: "Financial Action Task Force"
+    tier: "1A"
+    url: "https://www.fatf-gafi.org/publications/fatfrecommendations/documents/transparency-r16.html"
+    type: html
+    notes: "FATF R16 wire transfer rules — originator/beneficiary data requirements (Travel Rule)"
+
+  - id: g10-D2
+    label: "Wolfsberg Group — Anti-Money Laundering Principles for Correspondent Banking"
+    source: "Wolfsberg Group"
+    tier: "1A"
+    url: "https://www.wolfsberg-principles.com/sites/default/files/wb/pdfs/wolfsberg-standards/Wolfsberg-AML-Principles-for-Correspondent-Banking.pdf"
+    type: pdf
+    notes: "Wolfsberg correspondent banking AML principles — due diligence, monitoring, PEPs"
+
+  - id: g10-D3
+    label: "Wolfsberg Group — Guidance on Payment Messages and Compliance Screening"
+    source: "Wolfsberg Group"
+    tier: "1A"
+    url: "https://www.wolfsberg-principles.com/sites/default/files/wb/pdfs/wolfsberg-standards/Wolfsberg-Payment-Transparency-Standards.pdf"
+    type: pdf
+    notes: "Wolfsberg payment transparency standards — field population, screening, coverage"
+
+  - id: g10-D4
+    label: "OFAC — Sanctions Compliance Guidance for the Financial Industry"
+    source: "US Treasury / OFAC"
+    tier: "1A"
+    url: "https://ofac.treasury.gov/media/16331/download?inline"
+    type: pdf
+    notes: "OFAC framework for OFAC compliance programmes — risk assessment, controls, testing"
+
+  # ── Tier 1B — PCI DSS and Fraud Prevention ───────────────────────────
+
+  - id: g10-D5
+    label: "PCI SSC — PCI DSS v4.0 Requirements and Testing Procedures"
+    source: "PCI Security Standards Council"
+    tier: "1B"
+    url: "https://www.pcisecuritystandards.org/document_library/"
+    type: html
+    notes: "PCI DSS v4.0 full standard — 12 requirements for cardholder data security"
+
+  - id: g10-D6
+    label: "UK PSR — APP Scam Reimbursement Policy (PS23/3)"
+    source: "Payment Systems Regulator"
+    tier: "1B"
+    url: "https://www.psr.org.uk/our-work/app-scams/"
+    type: html
+    notes: "PSR mandatory APP fraud reimbursement policy — October 2024 effective date"
+
+  - id: g10-D7
+    label: "EBA — Guidelines on Internal Governance (AML/CFT Integration)"
+    source: "European Banking Authority"
+    tier: "1B"
+    url: "https://www.eba.europa.eu/regulation-and-policy/anti-money-laundering-and-e-money/guidelines-on-internal-governance-under-directive-201336eu"
+    type: html
+    notes: "EBA AML/CFT internal governance guidelines for credit institutions"
+
+  # ── Tier 1C — SWIFT Customer Security Programme ───────────────────────
+
+  - id: g10-D8
+    label: "SWIFT — Customer Security Programme (CSP) Framework"
+    source: "SWIFT"
+    tier: "1C"
+    url: "https://www.swift.com/myswift/customer-security-programme-csp"
+    type: html
+    notes: "SWIFT CSP mandatory security controls — CSCF v2024, attestation requirements"
+
+  - id: g10-D9
+    label: "BIS BCBS — Operational Resilience: Principles (d516)"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/bcbs/publ/d516.pdf"
+    type: pdf
+    notes: "BCBS principles for operational resilience — business services, disruption tolerance"
+
+  # ── Tier 2 — Regulatory References ────────────────────────────────────
+
+  - id: g10-D10
+    label: "FATF — Guidance on Virtual Assets and VASPs (2021)"
+    source: "Financial Action Task Force"
+    tier: "2"
+    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Guidance-RBA-Virtual-Assets-2021.pdf"
+    type: pdf
+    notes: "FATF updated guidance on risk-based approach to virtual assets and service providers"
+
+  - id: g10-D11
+    label: "EU — 6th Anti-Money Laundering Directive (6AMLD)"
+    source: "European Union / EUR-Lex"
+    tier: "2"
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018L1673"
+    type: pdf
+    notes: "6AMLD — criminal liability for money laundering, predicate offences, penalties"

@@ -1,0 +1,127 @@
+group: G08
+group_title: "Digital & Emerging Payments"
+folder: G08-digital-emerging
+
+documents:
+
+  # ── Tier 0 — Global Context ────────────────────────────────────────────
+
+  - id: g08-G1
+    label: "Wikipedia — Central Bank Digital Currency (CBDC)"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Central_bank_digital_currency"
+    type: html
+    notes: "CBDC concept overview — retail vs wholesale, global adoption map"
+
+  - id: g08-G2
+    label: "BIS — CBDC Research Hub"
+    source: "Bank for International Settlements"
+    tier: "0"
+    url: "https://www.bis.org/cbdc.htm"
+    type: html
+    notes: "BIS central hub for all CBDC-related research papers and projects"
+
+  # ── Tier 1A — CBDC Core Reports ───────────────────────────────────────
+
+  - id: g08-D1
+    label: "BIS CPMI — Central Bank Digital Currencies (d174)"
+    source: "Bank for International Settlements"
+    tier: "1A"
+    url: "https://www.bis.org/cpmi/publ/d174.pdf"
+    type: pdf
+    notes: "Foundational BIS CPMI paper on CBDC design — retail vs wholesale, motivations"
+
+  - id: g08-D2
+    label: "BIS Papers No.114 — Ready, Steady, Go? — Results of the Third BIS Survey on CBDC"
+    source: "Bank for International Settlements"
+    tier: "1A"
+    url: "https://www.bis.org/publ/bppdf/bispap114.pdf"
+    type: pdf
+    notes: "BIS global survey on central bank CBDC readiness — 65 central banks"
+
+  - id: g08-D3
+    label: "BIS Annual Economic Report 2021 — Chapter III: CBDCs: An Opportunity for the Monetary System"
+    source: "Bank for International Settlements"
+    tier: "1A"
+    url: "https://www.bis.org/publ/arpdf/ar2021e3.pdf"
+    type: pdf
+    notes: "BIS flagship CBDC chapter — design choices, two-tier model, financial inclusion"
+
+  # ── Tier 1B — ECB Digital Euro and Project mBridge ────────────────────
+
+  - id: g08-D4
+    label: "ECB — Report on a Digital Euro"
+    source: "European Central Bank"
+    tier: "1B"
+    url: "https://www.ecb.europa.eu/pub/pdf/other/Report_on_a_digital_euro~4d7268b458.en.pdf"
+    type: pdf
+    notes: "ECB investigation report on digital euro design — privacy, programmability, distribution"
+
+  - id: g08-D5
+    label: "ECB — Digital Euro Overview Page"
+    source: "European Central Bank"
+    tier: "1B"
+    url: "https://www.ecb.europa.eu/paym/digital_euro/html/index.en.html"
+    type: html
+    notes: "ECB digital euro project overview — investigation phase findings and next steps"
+
+  - id: g08-D6
+    label: "BIS Innovation Hub — Project mBridge: Multi-CBDC for Cross-Border Payments"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/publ/othp50.pdf"
+    type: pdf
+    notes: "BIS mBridge MVP report — multi-CBDC platform for cross-border wholesale payments"
+
+  # ── Tier 1C — Stablecoins and Crypto Payment Rails ────────────────────
+
+  - id: g08-D7
+    label: "BIS — Stable Coins: Risks, Potential and Regulation (Working Paper)"
+    source: "Bank for International Settlements"
+    tier: "1C"
+    url: "https://www.bis.org/publ/work905.pdf"
+    type: pdf
+    notes: "BIS working paper on stablecoin risks, design and regulatory implications"
+
+  - id: g08-D8
+    label: "FATF — Guidance for a Risk-Based Approach to Virtual Assets (2021)"
+    source: "Financial Action Task Force"
+    tier: "1C"
+    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Guidance-RBA-Virtual-Assets-2021.pdf"
+    type: pdf
+    notes: "FATF guidance on regulating VASPs and crypto payment rails — AML/CFT compliance"
+
+  - id: g08-D9
+    label: "IMF — The Rise of Digital Money (FinTech Note 19/001)"
+    source: "International Monetary Fund"
+    tier: "1C"
+    url: "https://www.imf.org/en/Publications/fintech-notes/Issues/2019/07/12/The-Rise-of-Digital-Money-47097"
+    type: html
+    notes: "IMF fintech note on e-money, stablecoins, and CBDC in the monetary system"
+
+  # ── Tier 2 — Mobile Wallets and Embedded Finance ─────────────────────
+
+  - id: g08-D10
+    label: "GSMA — State of the Industry Report on Mobile Money 2023"
+    source: "GSMA"
+    tier: "2"
+    url: "https://www.gsma.com/sotir/"
+    type: html
+    notes: "GSMA annual mobile money industry report — Africa, Asia-Pacific, LATAM markets"
+
+  - id: g08-D11
+    label: "BIS — Embedded Supervision: How to Build Regulation into DeFi"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/publ/work811.pdf"
+    type: pdf
+    notes: "BIS working paper on embedded finance and DeFi regulatory supervision approaches"
+
+  - id: g08-D12
+    label: "World Bank — CBDC and Financial Inclusion"
+    source: "World Bank"
+    tier: "2"
+    url: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099120123090534791"
+    type: html
+    notes: "World Bank policy research on CBDC design for financial inclusion outcomes"

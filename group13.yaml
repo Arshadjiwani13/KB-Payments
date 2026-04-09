@@ -1,0 +1,111 @@
+group: G13
+group_title: "Payment Technology Stack"
+folder: G13-technology-stack
+
+documents:
+
+  # ── Tier 0 — Technology Architecture Concepts ─────────────────────────
+
+  - id: g13-G1
+    label: "Wikipedia — Payment Gateway"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Payment_gateway"
+    type: html
+    notes: "Payment gateway architecture overview — PSP, acquirer, tokenisation, routing"
+
+  - id: g13-G2
+    label: "Wikipedia — Hardware Security Module (HSM)"
+    source: "Wikipedia"
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Hardware_security_module"
+    type: html
+    notes: "HSM overview — cryptographic key management, PIN verification, EMV"
+
+  # ── Tier 1A — Cybersecurity and Resilience ────────────────────────────
+
+  - id: g13-D1
+    label: "BIS CPMI — Cyber Resilience in Financial Market Infrastructures (d146)"
+    source: "Bank for International Settlements"
+    tier: "1A"
+    url: "https://www.bis.org/cpmi/publ/d146.pdf"
+    type: pdf
+    notes: "BIS CPMI guidance on cyber resilience for FMIs — governance, identification, protection"
+
+  - id: g13-D2
+    label: "BIS CPMI — Reducing the Risk of Wholesale Payments Fraud Related to Endpoint Security (d198)"
+    source: "Bank for International Settlements"
+    tier: "1A"
+    url: "https://www.bis.org/cpmi/publ/d198.pdf"
+    type: pdf
+    notes: "CPMI guidance on endpoint security for wholesale payment operators — swift heist context"
+
+  - id: g13-D3
+    label: "SWIFT — Customer Security Programme (CSP) Control Framework v2024"
+    source: "SWIFT"
+    tier: "1A"
+    url: "https://www.swift.com/myswift/customer-security-programme-csp"
+    type: html
+    notes: "SWIFT CSCF v2024 — 32 mandatory controls, attestation, cybersecurity baseline"
+
+  # ── Tier 1B — Cloud and Infrastructure ───────────────────────────────
+
+  - id: g13-D4
+    label: "BIS FSI — Cloud Computing and Financial Services: A Policy Perspective (Insights 33)"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/fsi/publ/insights33.pdf"
+    type: pdf
+    notes: "BIS FSI Insights on cloud adoption in banking — regulatory approaches, third-party risk"
+
+  - id: g13-D5
+    label: "BIS BCBS — Principles for Operational Resilience"
+    source: "Bank for International Settlements"
+    tier: "1B"
+    url: "https://www.bis.org/bcbs/publ/d516.pdf"
+    type: pdf
+    notes: "BCBS operational resilience principles — critical operations, testing, third-party dependency"
+
+  - id: g13-D6
+    label: "EBA — Guidelines on ICT and Security Risk Management (EBA/GL/2019/04)"
+    source: "European Banking Authority"
+    tier: "1B"
+    url: "https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-ict-and-security-risk-management"
+    type: html
+    notes: "EBA ICT security guidelines — governance, risk framework, outsourcing, testing"
+
+  # ── Tier 1C — Tokenisation and Key Management ────────────────────────
+
+  - id: g13-D7
+    label: "EMVCo — Payment Tokenisation Specification Technical Framework"
+    source: "EMVCo"
+    tier: "1C"
+    url: "https://www.emvco.com/emv-technologies/payment-tokenisation/"
+    type: html
+    notes: "EMVCo tokenisation framework — TSP, token requestor, domain restriction, lifecycle"
+
+  - id: g13-D8
+    label: "PCI SSC — Point-to-Point Encryption (P2PE) Standard v3.0"
+    source: "PCI Security Standards Council"
+    tier: "1C"
+    url: "https://www.pcisecuritystandards.org/document_library/?category=p2pe"
+    type: html
+    notes: "PCI P2PE v3.0 — encryption from POI to decryption environment, key injection"
+
+  # ── Tier 2 — Fintech and Architecture Research ───────────────────────
+
+  - id: g13-D9
+    label: "BIS — Fintech and the Digital Transformation of Financial Services (FSI Insights 11)"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/fsi/publ/insights11.pdf"
+    type: pdf
+    notes: "BIS FSI paper on fintech implications for payment infrastructure and legacy modernisation"
+
+  - id: g13-D10
+    label: "BIS — Regtech in Financial Supervision (FSI Insights 19)"
+    source: "Bank for International Settlements"
+    tier: "2"
+    url: "https://www.bis.org/fsi/publ/insights19.pdf"
+    type: pdf
+    notes: "BIS FSI insights on regulatory technology — reporting, monitoring, compliance automation"
