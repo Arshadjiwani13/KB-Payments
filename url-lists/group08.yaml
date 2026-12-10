@@ -1,127 +1,533 @@
 group: G08
 group_title: "Digital & Emerging Payments"
 folder: G08-digital-emerging
-
+last_reviewed: "2026-12-10"
 documents:
-
-  # ── Tier 0 — Global Context ────────────────────────────────────────────
-
-  - id: g08-G1
-    label: "Wikipedia — Central Bank Digital Currency (CBDC)"
+  - id: g08-001
+    label: "Wikipedia — Central bank digital currency"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Central_bank_digital_currency"
     type: html
-    notes: "CBDC concept overview — retail vs wholesale, global adoption map"
-
-  - id: g08-G2
-    label: "BIS — CBDC Research Hub"
+    expected_title: "Central bank digital currency"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "General CBDC primer: retail vs wholesale, country deployments and pilots"
+  - id: g08-002
+    label: "BIS CPMI/Markets Committee — Central bank digital currencies (2018)"
     source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
     tier: "0"
-    url: "https://www.bis.org/cbdc.htm"
+    url: "https://www.bis.org/publications/central-bank-digital-currencies.pdf"
+    type: pdf
+    expected_title: "Central bank digital currencies"
+    effective_date: "2018-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Foundational CPMI-MC taxonomy of CBDC (money flower, retail vs wholesale) — replaces old d174 redirect"
+  - id: g08-003
+    label: "BIS Papers No 159 — Advancing in tandem: results of the 2024 BIS survey on CBDCs and crypto (2025)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.bis.org/publications/paper-159-advancing-tandem-results-2024-bis-survey-central-bank-digital-currencies-and-crypto.pdf"
+    type: pdf
+    expected_title: "Advancing in tandem"
+    effective_date: "2025-08"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Latest BIS central bank survey on CBDC, stablecoin and tokenisation plans; supersedes BIS Papers 114"
+  - id: g08-004
+    label: "BIS Annual Economic Report 2025 — Ch. III The next-generation monetary and financial system"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/next-generation-monetary-financial-system.pdf"
+    type: pdf
+    expected_title: "next-generation monetary and financial system"
+    effective_date: "2025-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03, G05]
+    notes: "BIS view on stablecoins failing singleness/elasticity/integrity tests and the tokenised unified ledger"
+  - id: g08-005
+    label: "BIS Annual Economic Report 2023 — Ch. III Blueprint for the future monetary system"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/blueprint-future-monetary-system-improving-old-enabling-new.pdf"
+    type: pdf
+    expected_title: "Blueprint for the future monetary system"
+    effective_date: "2023-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Introduces the unified ledger concept for tokenised money and assets"
+  - id: g08-006
+    label: "BIS Innovation Hub — Project mBridge: connecting economies through CBDC (2022)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/project-mbridge-connecting-economies-through-cbdc.pdf"
+    type: pdf
+    expected_title: "Connecting economies through CBDC"
+    effective_date: "2022-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G03]
+    notes: "mBridge multi-CBDC pilot report (HKMA, BoT, PBoC DCI, CBUAE); replaces wrong link othp50 (Inequality hysteresis)"
+  - id: g08-007
+    label: "BIS — Project mBridge project page (MVP status, 2024 onward)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.bis.org/project/mbridge"
     type: html
-    notes: "BIS central hub for all CBDC-related research papers and projects"
-
-  # ── Tier 1A — CBDC Core Reports ───────────────────────────────────────
-
-  - id: g08-D1
-    label: "BIS CPMI — Central Bank Digital Currencies (d174)"
+    expected_title: "Project mBridge"
+    effective_date: "2024-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Current mBridge status: MVP reached June 2024, SAMA joined, BIS exit and handover to member central banks"
+  - id: g08-008
+    label: "BIS Innovation Hub / IIF — Project Agorá: a shared programmable platform for wholesale cross-border payments (2026)"
     source: "Bank for International Settlements"
-    tier: "1A"
-    url: "https://www.bis.org/cpmi/publ/d174.pdf"
-    type: pdf
-    notes: "Foundational BIS CPMI paper on CBDC design — retail vs wholesale, motivations"
-
-  - id: g08-D2
-    label: "BIS Papers No.114 — Ready, Steady, Go? — Results of the Third BIS Survey on CBDC"
-    source: "Bank for International Settlements"
-    tier: "1A"
-    url: "https://www.bis.org/publ/bppdf/bispap114.pdf"
-    type: pdf
-    notes: "BIS global survey on central bank CBDC readiness — 65 central banks"
-
-  - id: g08-D3
-    label: "BIS Annual Economic Report 2021 — Chapter III: CBDCs: An Opportunity for the Monetary System"
-    source: "Bank for International Settlements"
-    tier: "1A"
-    url: "https://www.bis.org/publ/arpdf/ar2021e3.pdf"
-    type: pdf
-    notes: "BIS flagship CBDC chapter — design choices, two-tier model, financial inclusion"
-
-  # ── Tier 1B — ECB Digital Euro and Project mBridge ────────────────────
-
-  - id: g08-D4
-    label: "ECB — Report on a Digital Euro"
-    source: "European Central Bank"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
     tier: "1B"
-    url: "https://www.ecb.europa.eu/pub/pdf/other/Report_on_a_digital_euro~4d7268b458.en.pdf"
+    url: "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments.pdf"
     type: pdf
-    notes: "ECB investigation report on digital euro design — privacy, programmability, distribution"
-
-  - id: g08-D5
-    label: "ECB — Digital Euro Overview Page"
-    source: "European Central Bank"
-    tier: "1B"
-    url: "https://www.ecb.europa.eu/paym/digital_euro/html/index.en.html"
-    type: html
-    notes: "ECB digital euro project overview — investigation phase findings and next steps"
-
-  - id: g08-D6
-    label: "BIS Innovation Hub — Project mBridge: Multi-CBDC for Cross-Border Payments"
+    expected_title: "Project Agorá"
+    effective_date: "2026-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G03]
+    notes: "Final Agorá report: tokenised reserves and deposits on a unified ledger, atomic cross-border settlement, ISO 20022 integration"
+  - id: g08-009
+    label: "CPMI — Considerations for the use of stablecoin arrangements in cross-border payments (2023)"
     source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
     tier: "1B"
-    url: "https://www.bis.org/publ/othp50.pdf"
+    url: "https://www.bis.org/publications/considerations-use-stablecoin-arrangements-cross-border-payments.pdf"
     type: pdf
-    notes: "BIS mBridge MVP report — multi-CBDC platform for cross-border wholesale payments"
-
-  # ── Tier 1C — Stablecoins and Crypto Payment Rails ────────────────────
-
-  - id: g08-D7
-    label: "BIS — Stable Coins: Risks, Potential and Regulation (Working Paper)"
+    expected_title: "stablecoin arrangements in cross-border payments"
+    effective_date: "2023-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "CPMI analysis of stablecoins against G20 cross-border targets and the conditions for their use"
+  - id: g08-010
+    label: "BIS Bulletin No 108 — Stablecoin growth: policy challenges and approaches (2025)"
     source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/bulletin-108-stablecoin-growth-policy-challenges-and-approaches.pdf"
+    type: pdf
+    expected_title: "Stablecoin growth"
+    effective_date: "2025-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Recent BIS analysis of stablecoin market growth, risks and regulatory approaches"
+  - id: g08-011
+    label: "FSB — High-level Recommendations for the Regulation, Supervision and Oversight of Global Stablecoin Arrangements (2023)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.fsb.org/uploads/P170723-3.pdf"
+    type: pdf
+    expected_title: "Global Stablecoin Arrangements"
+    effective_date: "2023-07-17"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Global standard for stablecoin regulation that national regimes (MiCA, MAS, CBUAE, GENIUS) are measured against"
+  - id: g08-012
+    label: "FSB — Thematic Review on the FSB Global Regulatory Framework for Crypto-asset Activities (2025)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.fsb.org/uploads/P161025-1.pdf"
+    type: pdf
+    expected_title: "Thematic Review on FSB Global Regulatory Framework"
+    effective_date: "2025-10-16"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Peer review of implementation across jurisdictions; finds stablecoin regulation lagging and inconsistent"
+  - id: g08-013
+    label: "EU — Regulation (EU) 2023/1114 on markets in crypto-assets (MiCA)"
+    source: "European Union / Publications Office"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/01d55833-0660-11ee-b12e-01aa75ed71a1.0006.01/DOC_1"
+    type: pdf
+    expected_title: "on markets in crypto-assets"
+    effective_date: "2024-12-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Official Journal text via EU Publications Office (EUR-Lex returns a bot challenge); EMT/ART stablecoin and CASP regime"
+  - id: g08-014
+    label: "US — GENIUS Act (Public Law 119-27) on payment stablecoins (2025)"
+    source: "U.S. Government Publishing Office"
+    regulator: US-GPO
+    jurisdiction: US
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.govinfo.gov/content/pkg/PLAW-119publ27/pdf/PLAW-119publ27.pdf"
+    type: pdf
+    expected_title: "regulation of payment stablecoins"
+    effective_date: "2025-07-18"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Guiding and Establishing National Innovation for U.S. Stablecoins Act — federal payment stablecoin issuer regime"
+  - id: g08-015
+    label: "MAS — Response to Public Consultation on Proposed Regulatory Approach for Stablecoin-related Activities (2023)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: framework
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/response-to-consultation-on-stablecoins-regulation_15aug2023.pdf"
+    type: pdf
+    expected_title: "Stablecoin-related Activities"
+    effective_date: "2023-08-15"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Singapore single-currency stablecoin (SCS) framework: reserves, redemption at par, 'MAS-regulated stablecoin' label"
+  - id: g08-016
+    label: "MAS — Consultation on legislative amendments to implement the stablecoin regulatory framework (2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
     tier: "1C"
-    url: "https://www.bis.org/publ/work905.pdf"
+    url: "https://www.mas.gov.sg/news/media-releases/2026/mas-consults-on-legislative-amendments-to-implement-stablecoin-regulatory-framework"
+    type: html
+    expected_title: "Implement Stablecoin Regulatory Framework"
+    effective_date: "2026-09"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Proposed Payment Services Act amendments to give the SCS framework statutory force; revisits multi-jurisdictional issuance"
+  - id: g08-017
+    label: "CBUAE — Payment Token Services Regulation (Circular 2/2024)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1A"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_5731_VER1.pdf"
     type: pdf
-    notes: "BIS working paper on stablecoin risks, design and regulatory implications"
-
-  - id: g08-D8
-    label: "FATF — Guidance for a Risk-Based Approach to Virtual Assets (2021)"
+    expected_title: "Payment Token Services Regulation"
+    effective_date: "2024-08-31"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11, G10]
+    notes: "UAE licensing of AED payment token issuance, conversion, custody and transfer; foreign stablecoin limits"
+  - id: g08-018
+    label: "CBUAE — Digital Dirham: a primer on the UAE's central bank digital currency (Policy Paper 1/2025)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: report
+    tier: "1C"
+    url: "https://www.centralbank.ae/media/lczb23l4/cbdc-short-report_july.pdf"
+    type: pdf
+    expected_title: "Digital Dirham - A Primer"
+    effective_date: "2025-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G05]
+    notes: "CBUAE design and policy choices for the retail and wholesale Digital Dirham under the FIT programme"
+  - id: g08-019
+    label: "MAS — Project Orchid: Programmable Digital SGD (2023)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/project-orchid/mas-project-orchid-report.pdf"
+    type: pdf
+    expected_title: "Programmable Digital SGD"
+    effective_date: "2023-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "MAS exploration of purpose-bound digital SGD, retail CBDC foundations and programmable money"
+  - id: g08-020
+    label: "MAS — Purpose Bound Money (PBM) Technical Whitepaper"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: specification
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/pbm/pbm-technical-whitepaper.pdf"
+    type: pdf
+    expected_title: "Purpose Bound Money (PBM) Technical Whitepaper"
+    effective_date: "2023-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Protocol for specifying conditions on use of digital money across ledgers and wallets"
+  - id: g08-021
+    label: "MAS Project Guardian — Guardian Fixed Income Framework (2025)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: framework
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/guardian/guardian-fixed-income-framework-v1_1.pdf"
+    type: pdf
+    expected_title: "Fixed Income Framework"
+    effective_date: "2025-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Industry framework for tokenised bond issuance, servicing and settlement under Project Guardian"
+  - id: g08-022
+    label: "MAS Project Guardian — Operationalising Tokenised Funds (2025)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/development/fintech/guardian/project-guardian-operationalising-tokenised-funds.pdf"
+    type: pdf
+    expected_title: "Operationalising Tokenised Funds"
+    effective_date: "2025-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Guardian asset & wealth management workstream: tokenised fund structures, interoperability and settlement"
+  - id: g08-023
+    label: "RBI — Concept Note on Central Bank Digital Currency (e-Rupee) (2022)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: report
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/CONCEPTNOTEACB531172E0B4DFC9A6E506C2C24FFB6.PDF"
+    type: pdf
+    expected_title: "Concept Note on Central Bank Digital Currency"
+    effective_date: "2022-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "RBI design rationale for e-Rupee retail and wholesale pilots; RBI PDF host intermittently serves a bot-challenge page"
+  - id: g08-024
+    label: "ECB — Preparation phase of a digital euro: Closing report (2025)"
+    source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: report
+    tier: "1C"
+    url: "https://www.ecb.europa.eu/euro/digital_euro/progress/shared/pdf/ecb.deprp202510.en.pdf"
+    type: pdf
+    expected_title: "Preparation phase of a digital euro"
+    effective_date: "2025-10-30"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Eurosystem closing report: rulebook, provider selection, costs, path to a 2027 pilot and potential 2029 issuance; replaces 2020 report"
+  - id: g08-025
+    label: "European Commission — Proposal for a Regulation on the establishment of the digital euro (COM(2023) 369)"
+    source: "European Commission / Publications Office"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/6f2f669f-1686-11ee-806b-01aa75ed71a1.0001.02/DOC_1"
+    type: pdf
+    expected_title: "establishment of the digital euro"
+    effective_date: "2023-06-28"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Legislative basis for the digital euro (legal tender, holding limits, privacy); still in co-decision"
+  - id: g08-026
+    label: "GSMA — State of the Industry Report on Mobile Money 2026"
+    source: "GSMA"
+    regulator: GSMA
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.gsma.com/sotir/wp-content/plugins/plugin_gsma_sotir/reports/The-State-of-the-Industry-Report-2026_English.pdf"
+    type: pdf
+    expected_title: "State of the Industry Report on Mobile Money 2026"
+    effective_date: "2026"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G05]
+    notes: "Annual global mobile money accounts, volumes, remittances and interoperability statistics"
+  - id: g08-027
+    label: "BIS FSI Insights No 33 — Fintech and payments: regulating digital payment services and e-money (2021)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/fsi-insight-33-fintech-and-payments-regulating-digital-payment-services-and-e-money.pdf"
+    type: pdf
+    expected_title: "regulating digital payment services and e-money"
+    effective_date: "2021-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "Cross-country comparison of e-wallet / e-money licensing, safeguarding and conduct rules"
+  - id: g08-028
+    label: "MAS — Singapore Quick Response Code (SGQR)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.mas.gov.sg/development/e-payments/sgqr"
+    type: html
+    expected_title: "Singapore Quick Response Code (SGQR)"
+    effective_date: "2018-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G15]
+    notes: "Singapore unified EMVCo-based payment QR label and governance"
+  - id: g08-029
+    label: "MAS — Interoperable QR Payments in Singapore: Proof of Concept Report (SGQR+)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/development/e-payments/sgqr/interoperable-qr-payments-in-singapore---poc-report.pdf"
+    type: pdf
+    expected_title: "Interoperable QR Payments in Singapore"
+    effective_date: "2024"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G15]
+    notes: "SGQR+ PoC: any-app-any-QR acquiring interoperability lessons"
+  - id: g08-030
+    label: "EMVCo — EMV QR Codes overview (merchant- and consumer-presented)"
+    source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.emvco.com/emv-technologies/qr-codes/"
+    type: html
+    expected_title: "EMV® QR Codes"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G04, G15]
+    notes: "Landing page for the EMV QRCPS specifications underpinning SGQR, UPI QR and other national QR schemes"
+  - id: g08-031
+    label: "BIS Quarterly Review — Buy now, pay later: a cross-country analysis (Dec 2023)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/buy-now-pay-later-cross-country-analysis_1.pdf"
+    type: pdf
+    expected_title: "Buy now, pay later"
+    effective_date: "2023-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Evidence on BNPL adoption, users, and risks across countries"
+  - id: g08-032
+    label: "FATF — Seventh Targeted Update on Implementation of the FATF Standards on Virtual Assets and VASPs (2026)"
+    source: "Financial Action Task Force (copy hosted by FIAU Malta)"
+    regulator: FATF
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://fiaumalta.org/app/uploads/2026/07/7th-targeted-update-on-implementation-fatf-standards-vas-vasps-2026.pdf.coredownload.pdf"
+    type: pdf
+    expected_title: "Targeted Update on Implementation of the FATF Standards"
+    effective_date: "2026-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Latest R.15/Travel Rule implementation status incl. stablecoin misuse; FATF site returns 403 so FIU-hosted copy used"
+  - id: g08-033
+    label: "FATF — Updated Guidance for a Risk-Based Approach to Virtual Assets and VASPs (2021)"
     source: "Financial Action Task Force"
-    tier: "1C"
+    regulator: FATF
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1A"
     url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Guidance-RBA-Virtual-Assets-2021.pdf"
     type: pdf
-    notes: "FATF guidance on regulating VASPs and crypto payment rails — AML/CFT compliance"
-
-  - id: g08-D9
-    label: "IMF — The Rise of Digital Money (FinTech Note 19/001)"
-    source: "International Monetary Fund"
-    tier: "1C"
-    url: "https://www.imf.org/en/Publications/fintech-notes/Issues/2019/07/12/The-Rise-of-Digital-Money-47097"
-    type: html
-    notes: "IMF fintech note on e-money, stablecoins, and CBDC in the monetary system"
-
-  # ── Tier 2 — Mobile Wallets and Embedded Finance ─────────────────────
-
-  - id: g08-D10
-    label: "GSMA — State of the Industry Report on Mobile Money 2023"
-    source: "GSMA"
-    tier: "2"
-    url: "https://www.gsma.com/sotir/"
-    type: html
-    notes: "GSMA annual mobile money industry report — Africa, Asia-Pacific, LATAM markets"
-
-  - id: g08-D11
-    label: "BIS — Embedded Supervision: How to Build Regulation into DeFi"
-    source: "Bank for International Settlements"
-    tier: "2"
-    url: "https://www.bis.org/publ/work811.pdf"
-    type: pdf
-    notes: "BIS working paper on embedded finance and DeFi regulatory supervision approaches"
-
-  - id: g08-D12
-    label: "World Bank — CBDC and Financial Inclusion"
-    source: "World Bank"
-    tier: "2"
-    url: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099120123090534791"
-    type: html
-    notes: "World Bank policy research on CBDC design for financial inclusion outcomes"
+    expected_title: "Risk-Based Approach to Virtual Assets"
+    effective_date: "2021-10"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G10]
+    notes: "Core AML/CFT guidance for VASPs and stablecoins incl. Travel Rule; FATF returns 403 (WAF) here"

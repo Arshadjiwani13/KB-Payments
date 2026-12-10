@@ -1,119 +1,485 @@
 group: G09
 group_title: "Open Banking & APIs"
 folder: G09-open-banking-apis
-
+last_reviewed: "2026-12-10"
 documents:
-
-  # ── Tier 0 — Global Concepts ──────────────────────────────────────────
-
-  - id: g09-G1
-    label: "Wikipedia — Open Banking"
+  - id: g09-001
+    label: "Wikipedia — Open banking"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Open_banking"
     type: html
-    notes: "Open banking global overview — PSD2, UK Open Banking, CDR, Account Aggregator"
-
-  - id: g09-G2
-    label: "BIS — Open Banking: How to Design It for Financial Stability (FSI Paper)"
+    expected_title: "Open banking"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "General primer on open banking regimes worldwide"
+  - id: g09-002
+    label: "BCBS — Report on open banking and application programming interfaces (2019)"
     source: "Bank for International Settlements"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: report
     tier: "0"
-    url: "https://www.bis.org/fsi/publ/insights28.pdf"
+    url: "https://www.bis.org/publications/report-open-banking-and-application-programming-interfaces-apis.pdf"
     type: pdf
-    notes: "BIS FSI Insights paper on open banking design principles and regulatory approaches globally"
-
-  # ── Tier 1A — EU PSD2 / PSD3 ─────────────────────────────────────────
-
-  - id: g09-D1
-    label: "EU PSD2 Directive (2015/2366) — Full Text"
-    source: "European Union / EUR-Lex"
+    expected_title: "Report on open banking and application programming interfaces"
+    effective_date: "2019-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Basel Committee survey of open banking frameworks and supervisory implications; replaces wrong link FSI Insights 28"
+  - id: g09-003
+    label: "CPMI — Promoting the harmonisation of APIs to enhance cross-border payments: recommendations and toolkit (2024)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.bis.org/publications/promoting-harmonisation-application-programming-interfaces-enhance-cross-border-payments-recommendations-and-toolkit.pdf"
+    type: pdf
+    expected_title: "harmonisation of application programming interfaces"
+    effective_date: "2024-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05, G07, G13]
+    notes: "G20 roadmap recommendations on API standardisation for payments; replaces wrong link d211"
+  - id: g09-004
+    label: "BIS Annual Economic Report 2020 — Ch. III Central banks and payments in the digital era"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/central-banks-payments-digital-era.pdf"
+    type: pdf
+    expected_title: "Central banks and payments in the digital era"
+    effective_date: "2020-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "BIS analysis of data governance, open banking APIs and fast payments as public infrastructure"
+  - id: g09-005
+    label: "EU — Directive (EU) 2015/2366 on payment services (PSD2)"
+    source: "European Union / Publications Office"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
     tier: "1A"
-    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32015L2366"
+    url: "https://publications.europa.eu/resource/cellar/dd85ef2e-a953-11e5-b528-01aa75ed71a1.0006.01/DOC_1"
     type: pdf
-    notes: "PSD2 — EU Payment Services Directive 2 — PISP, AISP, SCA, XS2A framework"
-
-  - id: g09-D2
-    label: "EU — PSD2 RTS on Strong Customer Authentication (SCA) and Common Secure Communication"
-    source: "European Union / EUR-Lex"
+    expected_title: "on payment services in the internal market"
+    effective_date: "2018-01-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "Official Journal text via EU Publications Office (EUR-Lex bot challenge); XS2A, AIS/PIS, SCA"
+  - id: g09-006
+    label: "EU — Commission Delegated Regulation (EU) 2018/389 RTS on SCA and common and secure communication"
+    source: "European Union / Publications Office"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
     tier: "1A"
-    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R0389"
+    url: "https://publications.europa.eu/resource/cellar/28c2f705-268d-11e8-ac73-01aa75ed71a1.0006.01/DOC_1"
     type: pdf
-    notes: "Commission Delegated Regulation (EU) 2018/389 — SCA and CSC under PSD2"
-
-  - id: g09-D3
-    label: "EBA — Opinion on the Review of PSD2 (Road to PSD3)"
+    expected_title: "strong customer authentication and common and secure open standards"
+    effective_date: "2019-09-14"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Binding SCA exemptions and dedicated-interface rules for open banking APIs"
+  - id: g09-007
+    label: "EBA — Opinion on its response to the Call for Advice on the review of PSD2 (EBA/Op/2022/06)"
     source: "European Banking Authority"
-    tier: "1A"
-    url: "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-opinion-review-psd2"
-    type: html
-    notes: "EBA opinion forming basis of PSD3 — open finance, VRP, screen scraping, liability"
-
-  # ── Tier 1B — UK Open Banking ─────────────────────────────────────────
-
-  - id: g09-D4
-    label: "Open Banking Limited — UK Open Banking Standards"
-    source: "Open Banking Limited (OBIE)"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: report
     tier: "1B"
-    url: "https://www.openbanking.org.uk/standards/"
-    type: html
-    notes: "UK Open Banking API standards — AIS, PIS, CoF, VRP specifications"
-
-  - id: g09-D5
-    label: "FCA — Open Banking Overview"
-    source: "Financial Conduct Authority"
-    tier: "1B"
-    url: "https://www.fca.org.uk/consumers/open-banking"
-    type: html
-    notes: "FCA open banking consumer guide — rights, access, and PSP obligations"
-
-  - id: g09-D6
-    label: "PSR — Variable Recurring Payments (VRP) Framework"
-    source: "Payment Systems Regulator"
-    tier: "1B"
-    url: "https://www.psr.org.uk/our-work/variable-recurring-payments/"
-    type: html
-    notes: "PSR VRP policy and framework — commercial VRP mandate and open banking payments"
-
-  # ── Tier 1C — Berlin Group and Global Frameworks ─────────────────────
-
-  - id: g09-D7
-    label: "Berlin Group — NextGenPSD2 Access to Account Framework"
-    source: "The Berlin Group"
-    tier: "1C"
-    url: "https://www.berlin-group.org/nextgenpsd2-downloads"
-    type: html
-    notes: "Berlin Group NextGenPSD2 XS2A framework — interoperability standard for PSD2 APIs"
-
-  - id: g09-D8
-    label: "RBI — Account Aggregator Framework (Non-Banking Financial Company)"
-    source: "Reserve Bank of India"
-    tier: "1C"
-    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12153"
-    type: html
-    notes: "RBI master direction for Account Aggregator (AA) framework in India"
-
-  - id: g09-D9
-    label: "ACCC — Consumer Data Right (CDR) Overview — Australia"
-    source: "Australian Competition and Consumer Commission"
-    tier: "1C"
-    url: "https://www.accc.gov.au/by-industry/banking-and-finance/the-consumer-data-right-and-banking"
-    type: html
-    notes: "Australia CDR (open banking) framework overview — data sharing, accreditation"
-
-  # ── Tier 2 — Research and Comparative Studies ─────────────────────────
-
-  - id: g09-D10
-    label: "World Bank — Payment Aspects of Financial Inclusion in the Fintech Era (d211)"
-    source: "World Bank / BIS"
-    tier: "2"
-    url: "https://www.bis.org/cpmi/publ/d211.pdf"
+    url: "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Opinions/2022/Opinion%20od%20PSD2%20review%20%28EBA-Op-2022-06%29/1036016/EBA%27s%20response%20to%20the%20Call%20for%20advice%20on%20the%20review%20of%20PSD2.pdf"
     type: pdf
-    notes: "BIS/World Bank joint paper on open banking and API frameworks for financial inclusion"
-
-  - id: g09-D11
-    label: "OECD — Open Finance: Supporting Innovation and Inclusion"
-    source: "OECD"
-    tier: "2"
-    url: "https://www.oecd.org/finance/financial-markets/open-finance-supporting-innovation-and-inclusion.htm"
+    expected_title: "REVIEW OF PSD2"
+    effective_date: "2022-06-23"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "EBA technical advice that shaped PSD3/PSR (API performance, dashboards, fraud liability)"
+  - id: g09-008
+    label: "Council of the EU — PSD3 final compromise text (ST 8222/26, Apr 2026)"
+    source: "Council of the European Union"
+    regulator: EU-COUNCIL
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://data.consilium.europa.eu/doc/document/ST-8222-2026-INIT/en/pdf"
+    type: pdf
+    expected_title: "payment services and electronic money services"
+    effective_date: "2026-04-17"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "Agreed PSD3 text (licensing, e-money merger) pending formal adoption and OJ publication"
+  - id: g09-009
+    label: "Council of the EU — Payment Services Regulation (PSR) final compromise text (ST 8221/26, Apr 2026)"
+    source: "Council of the European Union"
+    regulator: EU-COUNCIL
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://data.consilium.europa.eu/doc/document/ST-8221-2026-INIT/en/pdf"
+    type: pdf
+    expected_title: "payment services in the internal market"
+    effective_date: "2026-04-17"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G01, G10]
+    notes: "Agreed PSR text: open banking API rules, permission dashboards, IBAN/name check, fraud liability; pending OJ publication"
+  - id: g09-010
+    label: "European Commission — Proposal for a Regulation on a framework for Financial Data Access (FIDA) (COM(2023) 360)"
+    source: "European Commission / Publications Office"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/484c28ce-168b-11ee-806b-01aa75ed71a1.0001.02/DOC_1"
+    type: pdf
+    expected_title: "framework for Financial Data Access"
+    effective_date: "2023-06-28"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G16]
+    notes: "EU open finance proposal (data-sharing schemes beyond payment accounts); trilogues stalled, withdrawal reported"
+  - id: g09-011
+    label: "Open Banking Limited — UK Open Banking Standards (v4.0)"
+    source: "Open Banking Limited"
+    regulator: OBL
+    jurisdiction: GB
+    doc_type: standard
+    tier: "1A"
+    url: "https://standards.openbanking.org.uk/"
     type: html
-    notes: "OECD open finance policy overview — beyond banking to insurance, investments"
+    expected_title: "Open Banking Standards"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Home of UK Read/Write API, security profile, CX guidelines and operational guidelines; replaces dead /standards/ URL"
+  - id: g09-012
+    label: "Open Banking Limited — Variable Recurring Payments (VRP) API Profile v4.0.1"
+    source: "Open Banking Limited"
+    regulator: OBL
+    jurisdiction: GB
+    doc_type: specification
+    tier: "1A"
+    url: "https://openbankinguk.github.io/read-write-api-site3/v4.0.1/profiles/vrp-profile.html"
+    type: html
+    expected_title: "Variable Recurring Payments API Profile"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Technical VRP consent and payment endpoints used for sweeping and commercial VRP"
+  - id: g09-013
+    label: "FCA — Open banking and open finance (hub page)"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: GB
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.fca.org.uk/firms/open-banking-open-finance"
+    type: html
+    expected_title: "Open banking and open finance"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "FCA hub for the future open banking entity, commercial VRP and open finance work; replaces dead consumer page"
+  - id: g09-014
+    label: "FCA — Open Finance Sprint 2025: Outcomes report"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: GB
+    doc_type: report
+    tier: "1B"
+    url: "https://www.fca.org.uk/publication/corporate/open-finance-sprint-outcomes-report-2025.pdf"
+    type: pdf
+    expected_title: "Open Finance Sprint 2025"
+    effective_date: "2025-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "FCA findings on use cases and roadmap for UK open finance"
+  - id: g09-015
+    label: "FCA — Open banking takes next step with launch of UK Payments Initiative scheme (commercial VRP)"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: GB
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.fca.org.uk/news/statements/open-banking-launch-uk-payments-initiative-scheme"
+    type: html
+    expected_title: "UK Payments Initiative scheme"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Regulator statement on the multilateral commercial VRP scheme; replaces dead PSR VRP page"
+  - id: g09-016
+    label: "PSR / HMT / FCA / CMA — Joint statement on the future oversight of Open Banking"
+    source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.psr.org.uk/news-and-updates/latest-news/news/joint-statement-from-hm-treasury-the-psr-fca-and-cma-on-the-future-oversight-of-open-banking/"
+    type: html
+    expected_title: "future oversight of Open Banking"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Sets FCA as lead regulator for UK open banking post-CMA Order and JROC"
+  - id: g09-017
+    label: "HM Treasury — National Payments Vision (Nov 2024)"
+    source: "HM Treasury"
+    regulator: HMT
+    jurisdiction: GB
+    doc_type: framework
+    tier: "1B"
+    url: "https://assets.publishing.service.gov.uk/media/6736385fb613efc3f182317a/National_Payments_Vision..pdf"
+    type: pdf
+    expected_title: "National Payments Vision"
+    effective_date: "2024-11"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02, G11]
+    notes: "UK government strategy covering open banking, VRP, regulatory simplification and next-gen payments infrastructure"
+  - id: g09-018
+    label: "Berlin Group — Open Banking / NextGenPSD2 standard"
+    source: "The Berlin Group"
+    regulator: BERLIN-GROUP
+    jurisdiction: EU
+    doc_type: standard
+    tier: "1A"
+    url: "https://berlin-group.org/standard/open-banking-nextgenpsd2/"
+    type: html
+    expected_title: "NextGenPSD2"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Dominant EU XS2A API standard and openFinance framework; replaces dead downloads page"
+  - id: g09-019
+    label: "RBI — Reserve Bank of India (Non-Banking Financial Companies – Account Aggregator) Directions, 2025"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12936"
+    type: html
+    expected_title: "Master Directions - Reserve Bank of India"
+    effective_date: "2025-11-28"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G16]
+    notes: "Consolidated NBFC-AA rules (replaces 2016 Master Direction); page title is generic, body has full text"
+  - id: g09-020
+    label: "Sahamati — Account Aggregator ecosystem SRO"
+    source: "Sahamati"
+    regulator: SAHAMATI
+    jurisdiction: IN
+    doc_type: overview
+    tier: "1C"
+    url: "https://sahamati.org.in/"
+    type: html
+    expected_title: "Account Aggregator Ecosystem"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G16]
+    notes: "Industry SRO for India's AA network: participants, technical standards, consent flows"
+  - id: g09-021
+    label: "Australian Treasury — Consumer Data Right"
+    source: "Australian Government Treasury"
+    regulator: TREASURY-AU
+    jurisdiction: AU
+    doc_type: overview
+    tier: "1C"
+    url: "https://treasury.gov.au/consumer-data-right"
+    type: html
+    expected_title: "Consumer Data Right"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "CDR policy owner page incl. rules and sector designations (ACCC page returns 403)"
+  - id: g09-022
+    label: "Data Standards Body — Consumer Data Right Data Standards (Australia)"
+    source: "Data Standards Body (Australian Treasury)"
+    regulator: DSB
+    jurisdiction: AU
+    doc_type: specification
+    tier: "1C"
+    url: "https://consumerdatastandardsaustralia.github.io/standards/"
+    type: html
+    expected_title: "CDR Data Standards"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Binding CDR API, security and CX standards for banking and energy"
+  - id: g09-023
+    label: "Open Finance Brasil — Open Finance ecosystem (Brazil)"
+    source: "Open Finance Brasil"
+    regulator: OFB
+    jurisdiction: BR
+    doc_type: overview
+    tier: "1C"
+    url: "https://openfinancebrasil.org.br/"
+    type: html
+    expected_title: "Open Finance Brasil"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Governance body for Brazil's BCB-mandated open finance (in Portuguese); BCB page is JS-only"
+  - id: g09-024
+    label: "SAMA — Open Banking Policy"
+    source: "Saudi Central Bank"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: framework
+    tier: "1C"
+    url: "https://sama.gov.sa/en-US/Documents/Open_Banking_Policy-EN.pdf"
+    type: pdf
+    expected_title: "Open Banking Policy"
+    effective_date: "2021"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Saudi open banking policy objectives and phased roadmap"
+  - id: g09-025
+    label: "SAMA — Issuance of second release of the Open Banking Framework (Payment Initiation Services)"
+    source: "Saudi Central Bank"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1036.aspx"
+    type: html
+    expected_title: "Second Release of Open Banking Framework"
+    effective_date: "2024-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Announces PIS release of the KSA Open Banking Framework (AIS released 2022); framework docs at openbanking.sa (unreachable here)"
+  - id: g09-026
+    label: "CBUAE — Open Finance Regulation (Circular 3/2025)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1A"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_6127_VER1.pdf"
+    type: pdf
+    expected_title: "Open Finance Regulation"
+    effective_date: "2025-07-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11, G16]
+    notes: "In-force UAE open finance licensing and Open Finance Framework (Al Tareq/Nebras platform); replaces Circular 7/2023"
+  - id: g09-027
+    label: "CBB Rulebook Vol. 5 — Open Banking Module (OB) (May 2024)"
+    source: "Central Bank of Bahrain"
+    regulator: CBB
+    jurisdiction: BH
+    doc_type: regulation
+    tier: "1C"
+    url: "https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_5_Ancillary_OB_May_2024.pdf"
+    type: pdf
+    expected_title: "OPEN BANKING MODULE"
+    effective_date: "2024-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Bahrain AISP/PISP licensing; mandates Bahrain Open Banking Framework (BOBF) APIs"
+  - id: g09-028
+    label: "MAS — Application Programming Interfaces (APIs) incl. ABS-MAS Finance-as-a-Service API Playbook"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/development/fintech/technologies---apis"
+    type: html
+    expected_title: "Application Programming Interfaces (APIs)"
+    effective_date: "2016-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Singapore's voluntary API approach; links the ABS-MAS API Playbook PDF (482 pp, no extractable cover text)"
+  - id: g09-029
+    label: "MAS — Singapore Financial Data Exchange (SGFinDex)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.mas.gov.sg/development/fintech/sgfindex"
+    type: html
+    expected_title: "Singapore Financial Data Exchange (SGFinDex)"
+    effective_date: "2020-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G16]
+    notes: "Government-backed consented data-sharing infrastructure using Singpass/MyInfo"
+  - id: g09-030
+    label: "Gulf Times — QCB issues Open Banking Regulation (Dec 2026)"
+    source: "Gulf Times"
+    regulator: GULF-TIMES
+    jurisdiction: QA
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.gulf-times.com/article/739602/business/qcb-issues-open-banking-regulation"
+    type: html
+    expected_title: "QCB issues Open Banking Regulation"
+    effective_date: "2026-12-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Report of Qatar Central Bank's new Open Banking Regulation (TPP licensing, QCB-operated platform); qcb.gov.qa fails TLS here"
