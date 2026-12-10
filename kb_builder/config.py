@@ -27,7 +27,7 @@ DEFAULTS: dict = {
     },
     "verification": {"min_title_overlap": 0.75},
     "storage": {"keep_original_pdfs": True, "max_original_mb": 40},
-    "conversion": {"workers": 4},
+    "conversion": {"workers": 4, "layout_max_pages": 400},
     "chunking": {"target_tokens": 900, "max_tokens": 1400, "overlap_tokens": 120},
 }
 

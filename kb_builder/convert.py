@@ -22,12 +22,17 @@ PAGE_MARK = "<!-- page {n} -->"
 
 
 # --------------------------------------------------------------------------- PDF
-def pdf_to_markdown(pdf_bytes: bytes) -> tuple[str, int, str]:
-    """Return (markdown, page_count, engine)."""
+def pdf_to_markdown(pdf_bytes: bytes, layout_max_pages: int = 400) -> tuple[str, int, str]:
+    """Return (markdown, page_count, engine).
+
+    Layout-aware conversion (headings, tables) is slow on very long PDFs, so documents with more
+    than `layout_max_pages` pages use plain page text instead (0 = always use layout mode)."""
     import pymupdf
     with pymupdf.open(stream=pdf_bytes, filetype="pdf") as doc:
         n = doc.page_count
         try:
+            if layout_max_pages and n > layout_max_pages:
+                raise RuntimeError("too many pages for layout mode")
             import pymupdf4llm
             pages = pymupdf4llm.to_markdown(doc, page_chunks=True, show_progress=False,
                                             use_ocr=False, header=False, footer=False)

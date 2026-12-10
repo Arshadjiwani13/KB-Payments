@@ -29,6 +29,7 @@ storage:
 
 conversion:
   workers: 4                       # parallel PDF conversion processes
+  layout_max_pages: 400            # longer PDFs use fast plain-text conversion (keeps CI builds within time)
 
 chunking:                          # retrieval-ready JSONL export
   target_tokens: 900
