@@ -126,7 +126,7 @@ def main(argv=None) -> int:
     v.add_argument("--strict", action="store_true", help="treat warnings as errors")
 
     b = sub.add_parser("build", help="download, verify, convert and index")
-    b.add_argument("--group", "-g", nargs="*", help="G01 … G16 or ALL (default: ALL)")
+    b.add_argument("--group", "-g", nargs="*", help="G01 … G21 or ALL (default: ALL)")
     b.add_argument("--id", nargs="*", help="only these document ids (testing)")
     b.add_argument("--force", action="store_true", help="ignore cache; re-download and re-convert")
     b.add_argument("--offline", action="store_true", help="no network; reconvert committed originals/_manual")

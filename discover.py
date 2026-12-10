@@ -40,7 +40,7 @@ except ImportError:
         HAS_DDG = False
 
 # ---------------------------------------------------------------------------
-# Group metadata — v5 taxonomy (6 layers · 16 groups)
+# Group metadata — loaded from taxonomy.yaml (v6 · 7 layers · 21 groups)
 # ---------------------------------------------------------------------------
 #
 # Layer 1 — Payment rails & instruments  (G01–G06)
@@ -148,6 +148,31 @@ TRUSTED_DOMAINS = {
         "bis.org", "ecb.europa.eu", "federalreserve.gov",
         "mas.gov.sg", "worldbank.org", "imf.org",
         "bankofengland.co.uk", "eba.europa.eu",
+    ],
+    "G17": [
+        "mas.gov.sg", "centralbank.ae", "eba.europa.eu", "fca.org.uk",
+        "legislation.gov.uk", "rbi.org.in", "consumerfinance.gov", "fsb.org",
+        "worldbank.org", "ecfr.gov", "csbs.org",
+    ],
+    "G18": [
+        "mas.gov.sg", "centralbank.ae", "eba.europa.eu", "eiopa.europa.eu",
+        "bankofengland.co.uk", "fca.org.uk", "rbi.org.in", "bis.org",
+        "fsb.org", "nist.gov", "occ.gov", "federalreserve.gov",
+    ],
+    "G19": [
+        "visa.com", "mastercard.com", "usa.visa.com", "emvco.com",
+        "stripe.com", "docs.stripe.com", "docs.adyen.com", "adyen.com",
+        "ietf.org", "datatracker.ietf.org",
+    ],
+    "G20": [
+        "mas.gov.sg", "centralbank.ae", "fsb.org", "bis.org", "nist.gov",
+        "ap2-protocol.org", "agenticcommerce.dev", "visa.com", "mastercard.com",
+        "rbi.org.in", "bankofengland.co.uk", "eba.europa.eu", "github.com",
+    ],
+    "G21": [
+        "mckinsey.com", "bcg.com", "capgemini.com", "bis.org", "ecb.europa.eu",
+        "federalreserve.gov", "worldbank.org", "adyen.com", "investor.visa.com",
+        "investor.mastercard.com", "wise.com", "stripe.com", "aciworldwide.com",
     ],
 }
 
@@ -386,6 +411,61 @@ SEARCH_QUERIES = {
         "payment transaction monitoring data analytics report PDF",
         "real-time payment data platform settlement reporting guide PDF",
     ],
+    # G17 — Licensing, Safeguarding, Conduct & Consumer Protection
+    "G17": [
+        "MAS Payment Services Act licensing guidelines payment service provider PDF",
+        "CBUAE Retail Payment Services and Card Schemes Regulation PDF",
+        "CBUAE Stored Value Facilities Regulation payment token services PDF",
+        "safeguarding customer funds payment institution e-money rules PDF",
+        "PSD3 Payment Services Regulation final text PDF",
+        "RBI master directions payment aggregators PDF",
+        "Regulation E electronic fund transfer error resolution PDF",
+        "APP scam reimbursement consumer protection payments policy statement PDF",
+        "data protection payments GDPR PDPA DPDP guidance PDF",
+    ],
+    # G18 — Operational Resilience, Technology & Third-Party Risk
+    "G18": [
+        "MAS technology risk management guidelines PDF",
+        "MAS business continuity management guidelines PDF",
+        "DORA regulatory technical standards ICT incident classification PDF",
+        "operational resilience impact tolerance important business services policy PDF",
+        "third-party risk management outsourcing guidelines financial institutions PDF",
+        "RBI master direction IT governance risk controls assurance PDF",
+        "payment system operator cyber resilience directions PDF",
+        "FSB third-party risk toolkit incident reporting PDF",
+    ],
+    # G19 — Merchant Acquiring, Checkout Performance & Orchestration
+    "G19": [
+        "card authorization rate optimization decline codes merchant guide PDF",
+        "Visa excessive retry reattempt rules merchant PDF",
+        "Mastercard merchant advice codes transaction processing excellence PDF",
+        "network tokenization authorization uplift report PDF",
+        "merchant underwriting onboarding acquirer risk guide PDF",
+        "payment orchestration smart routing whitepaper PDF",
+        "false declines fraud cost merchant research report PDF",
+        "idempotency key HTTP header payment API retries",
+    ],
+    # G20 — AI in Payments & Agentic Commerce
+    "G20": [
+        "agentic commerce payments protocol specification",
+        "agent payments protocol AP2 mandates",
+        "Visa Intelligent Commerce agentic payments",
+        "Mastercard Agent Pay agentic tokens",
+        "MAS guidelines AI risk management financial institutions PDF",
+        "FEAT principles AI financial sector PDF",
+        "FSB artificial intelligence financial stability report PDF",
+        "BIS artificial intelligence payments report PDF",
+    ],
+    # G21 — Payments Strategy, Market Intelligence & Product Craft
+    "G21": [
+        "global payments report revenue pools PDF",
+        "world payments report PDF",
+        "payments annual report shareholder letter PDF",
+        "real-time payments market report prime time PDF",
+        "Global Findex digital payments report PDF",
+        "CPMI red book payment statistics",
+        "payments industry market sizing outlook report PDF",
+    ],
 }
 
 # Relevance keywords per group for scoring — v5 taxonomy
@@ -494,6 +574,31 @@ RELEVANCE_KEYWORDS = {
         "RFD", "data warehouse", "payment governance", "reconciliation engine",
         "inquiry API", "KPI", "BI dashboard", "CCAR", "DFAST", "Basel III",
         "transaction monitoring", "payment analytics", "payment statistics",
+    ],
+    "G17": [
+        "licence", "license", "authorisation", "safeguarding", "e-money",
+        "stored value", "payment services act", "PSD3", "PSR", "consumer protection",
+        "Regulation E", "payment aggregator", "data protection", "reimbursement",
+    ],
+    "G18": [
+        "operational resilience", "business continuity", "outsourcing", "third-party",
+        "DORA", "ICT risk", "technology risk", "incident reporting", "cyber resilience",
+        "impact tolerance", "critical third parties", "TLPT",
+    ],
+    "G19": [
+        "authorization rate", "authorisation rate", "decline", "retry", "network token",
+        "account updater", "orchestration", "routing", "chargeback", "refund",
+        "payout", "reserve", "false decline", "idempotency", "acquirer",
+    ],
+    "G20": [
+        "agentic", "AI agent", "artificial intelligence", "machine learning",
+        "agent payments", "model risk", "FEAT", "AI Act", "explainability",
+        "responsible AI", "delegated payment", "mandate",
+    ],
+    "G21": [
+        "global payments", "revenue pool", "market size", "annual report",
+        "payment statistics", "Findex", "industry report", "strategy",
+        "product management", "outlook", "market share",
     ],
 }
 
@@ -997,7 +1102,7 @@ Examples:
         """,
     )
     parser.add_argument("--group", "-g", required=True,
-                        help="Group to discover: G01–G16 or ALL")
+                        help="Group to discover: G01–G21 or ALL")
     parser.add_argument("--output", "-o", default="url-lists/candidates",
                         help="Directory for candidate YAML files (default: url-lists/candidates/)")
     parser.add_argument("--max-results", type=int, default=8,

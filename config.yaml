@@ -25,7 +25,7 @@ verification:
 
 storage:
   keep_original_pdfs: true         # commit original PDFs next to the Markdown
-  max_original_mb: 40              # larger originals are not committed (Markdown still is)
+  max_original_mb: 20              # larger originals are not committed (Markdown still is); keeps the repo well under 1 GB
 
 conversion:
   workers: 4                       # parallel PDF conversion processes

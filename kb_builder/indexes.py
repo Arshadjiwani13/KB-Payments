@@ -152,7 +152,7 @@ def write_exports(L, groups, manifests, state, cfg) -> None:
     lines = [
         "# Payments Knowledge Library", "",
         "Curated, verified reference documents on payments — rails, standards, regulation, risk, "
-        "operations and data — organised by the 16-group taxonomy in [`taxonomy.yaml`](../taxonomy.yaml). "
+        f"operations and data — organised by the {len(groups)}-group taxonomy in [`taxonomy.yaml`](../taxonomy.yaml). "
         "Built automatically from the source lists in [`url-lists/`](../url-lists/).", "",
         f"**{len(catalog)}** catalogued documents · **{tot['available']}** available in full · "
         f"**{tot['stale']}** stale · **{tot['restricted']}** restricted (link only) · "

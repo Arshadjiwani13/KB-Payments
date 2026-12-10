@@ -1,7 +1,7 @@
 # KB-Payments — Payments Knowledge Library Builder
 
 A curated, **verified** library of payments reference documents (scheme rulebooks, regulations,
-standards, central-bank and BIS/CPMI publications) organised into a 16-group domain taxonomy,
+standards, central-bank and BIS/CPMI publications) organised into a 21-group domain taxonomy,
 **downloaded and stored in this GitHub repository** under [`knowledge-base/`](knowledge-base/).
 
 - Every source is listed in a reviewed manifest in [`url-lists/`](url-lists/).
@@ -13,7 +13,7 @@ standards, central-bank and BIS/CPMI publications) organised into a 16-group dom
 ## Repository layout
 
 ```
-taxonomy.yaml            16-group taxonomy (single source of truth)
+taxonomy.yaml            21-group taxonomy (single source of truth)
 url-lists/groupNN.yaml   curated source list per group
 config.yaml              builder settings
 main.py                  command-line entry point
@@ -34,7 +34,7 @@ reports/                 one-off review reports
 legacy/                  superseded first-generation builder (kept for reference)
 ```
 
-## The 16 groups
+## The 21 groups
 
 | ID | Group | Layer |
 |---|---|---|
@@ -54,8 +54,14 @@ legacy/                  superseded first-generation builder (kept for reference
 | G14 | Payment Operations (STP, exceptions, returns, reconciliation, cut-offs) | 4 |
 | G15 | Payment User Experience & Channels (SCA, corporate channels, consumer protection) | 5 · UX & channels |
 | G16 | Payments Data, Analytics & Reporting (statistics, BCBS 239, regulatory data) | 6 · Data & reporting |
+| G17 | Licensing, Safeguarding, Conduct & Consumer Protection (MAS PSA, CBUAE RPSCS/SVF, PSD3/PSR, UK PSRs/EMRs, RBI PA, Reg E, data protection) | 3 |
+| G18 | Operational Resilience, Technology & Third-Party Risk (DORA, MAS TRM/BCM, outsourcing, incident reporting) | 4 |
+| G19 | Merchant Acquiring, Checkout Performance & Orchestration (auth rates, declines, retries, routing, payouts, idempotency) | 5 |
+| G20 | AI in Payments & Agentic Commerce (AP2, ACP, Visa/Mastercard agentic, MAS/EU AI rules) | 2 |
+| G21 | Payments Strategy, Market Intelligence & Product Craft (industry & annual reports, statistics, product references) | 7 · Strategy & market intelligence |
 
-Full scope and sub-topics: [`taxonomy.yaml`](taxonomy.yaml).
+Full scope and sub-topics: [`taxonomy.yaml`](taxonomy.yaml). G17–G21 were added to cover the topics in the
+Harada maps (see [`docs/harada-coverage.md`](docs/harada-coverage.md)).
 
 ## How the library is built on GitHub
 
