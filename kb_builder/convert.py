@@ -47,6 +47,25 @@ def pdf_to_markdown(pdf_bytes: bytes, layout_max_pages: int = 400) -> tuple[str,
     return md, n, engine
 
 
+def ocr_available() -> bool:
+    import shutil
+    return shutil.which("tesseract") is not None
+
+
+def pdf_ocr_to_markdown(pdf_bytes: bytes, max_pages: int = 300, dpi: int = 200,
+                        language: str = "eng") -> tuple[str, int, str]:
+    """OCR a scanned PDF page by page with Tesseract (via PyMuPDF). Returns (markdown, page_count, engine)."""
+    import pymupdf
+    parts = []
+    with pymupdf.open(stream=pdf_bytes, filetype="pdf") as doc:
+        n = doc.page_count
+        for i in range(min(n, max_pages)):
+            page = doc[i]
+            tp = page.get_textpage_ocr(language=language, dpi=dpi, full=True)
+            parts.append(PAGE_MARK.format(n=i + 1) + "\n\n" + _tidy(page.get_text(textpage=tp)))
+    return "\n\n".join(parts), n, "tesseract-ocr"
+
+
 def pdf_has_text(md: str) -> bool:
     body = re.sub(r"<!-- page \d+ -->", "", md)
     return len(re.sub(r"\s+", "", body)) > 200

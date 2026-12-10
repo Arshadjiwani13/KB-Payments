@@ -81,6 +81,9 @@ The workflow needs **Settings → Actions → General → Workflow permissions �
 pip install -r requirements.txt
 ```
 
+Optional but recommended: install Tesseract so scanned PDFs (image-only) are OCR'd into Markdown
+(`sudo apt-get install tesseract-ocr` · `brew install tesseract`). The GitHub workflow installs it.
+
 ```bash
 python main.py validate                     # check the source lists
 ```

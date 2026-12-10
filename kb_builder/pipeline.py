@@ -61,14 +61,17 @@ def _now() -> str:
 
 
 # ---------------------------------------------------------------- conversion job
-def _convert_job(kind: str, path: str, url: str, layout_max_pages: int = 400) -> dict:
+def _convert_job(kind: str, path: str, url: str, layout_max_pages: int = 400, ocr: dict | None = None) -> dict:
     """Runs in a worker process."""
     data = Path(path).read_bytes()
+    ocr = {"enabled": True, "max_pages": 300, "dpi": 200, "language": "eng", **(ocr or {})}
     try:
         if kind == "pdf":
             md, pages, engine = convert.pdf_to_markdown(data, layout_max_pages)
+            if not convert.pdf_has_text(md) and ocr["enabled"] and convert.ocr_available():
+                md, pages, engine = convert.pdf_ocr_to_markdown(data, ocr["max_pages"], ocr["dpi"], ocr["language"])
             if not convert.pdf_has_text(md):
-                return {"ok": False, "error": "PDF has no text layer (scanned image) — OCR needed",
+                return {"ok": False, "error": "PDF has no text layer (scanned image) and OCR is unavailable or found no text",
                         "status": "NO_TEXT_LAYER", "page_count": pages}
             return {"ok": True, "body": md, "page_count": pages, "engine": engine}
         md, engine = convert.html_to_markdown(data, url)
@@ -160,7 +163,8 @@ class Builder:
             log.info("Converting %d document(s)…", len(to_convert))
             with ProcessPoolExecutor(max_workers=self.cfg["conversion"]["workers"]) as pool:
                 futs = {pool.submit(_convert_job, res.kind, str(cache), res.final_url or d.url,
-                                   int(self.cfg["conversion"].get("layout_max_pages", 400))): (g, d, res, entry, cache)
+                                   int(self.cfg["conversion"].get("layout_max_pages", 400)),
+                                   self.cfg["conversion"].get("ocr", {})): (g, d, res, entry, cache)
                         for g, d, res, entry, cache in to_convert}
                 for fut in as_completed(futs):
                     g, d, res, entry, cache = futs[fut]

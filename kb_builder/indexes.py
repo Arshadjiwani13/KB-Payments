@@ -19,7 +19,7 @@ PROBLEM_HELP = {
     "ROBOTS_DISALLOWED": "robots.txt disallows bots — add the file under `_manual/`.",
     "NETWORK_ERROR": "Network error/timeouts — usually transient; retried next run.",
     "HTTP_ERROR": "Server error — usually transient; retried next run.",
-    "NO_TEXT_LAYER": "Scanned PDF — needs OCR or a text version.",
+    "NO_TEXT_LAYER": "Scanned PDF and OCR unavailable — install Tesseract (`apt-get install tesseract-ocr`) or add a text version.",
     "TOO_LARGE": "File exceeds download size limit.",
     "CONVERSION_FAILED": "Converter error — see last_error.",
     "EMPTY_CONTENT": "Page has no extractable text (likely JavaScript-rendered) — add a PDF under `_manual/`.",

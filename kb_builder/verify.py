@@ -112,6 +112,14 @@ def pdf_title_sample(pdf_bytes: bytes, pages: int = 3) -> tuple[str, int]:
     import pymupdf
     with pymupdf.open(stream=pdf_bytes, filetype="pdf") as doc:
         parts = [doc.metadata.get("title") or "", doc.metadata.get("subject") or ""]
-        for i in range(min(pages, doc.page_count)):
-            parts.append(doc[i].get_text())
-        return "\n".join(parts), doc.page_count
+        texts = [doc[i].get_text() for i in range(min(pages, doc.page_count))]
+        if sum(len(t.strip()) for t in texts) < 100 and doc.page_count:
+            # Scanned PDF: OCR the first page so the title can still be checked.
+            import shutil
+            if shutil.which("tesseract"):
+                try:
+                    tp = doc[0].get_textpage_ocr(language="eng", dpi=200, full=True)
+                    texts.append(doc[0].get_text(textpage=tp))
+                except Exception:  # noqa: BLE001 — OCR is best effort here
+                    pass
+        return "\n".join(parts + texts), doc.page_count

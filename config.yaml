@@ -30,6 +30,11 @@ storage:
 conversion:
   workers: 4                       # parallel PDF conversion processes
   layout_max_pages: 400            # longer PDFs use fast plain-text conversion (keeps CI builds within time)
+  ocr:                             # scanned PDFs (no text layer) are OCR'd with Tesseract when it is installed
+    enabled: true
+    max_pages: 300
+    dpi: 200
+    language: eng                  # e.g. "eng+ara" if the Arabic language pack is installed
 
 chunking:                          # retrieval-ready JSONL export
   target_tokens: 900
