@@ -64,4 +64,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-011` | [PayPal — 2025 Annual Report and 2026 Proxy Statement (incl. Form 10-K)](../G21-strategy-market-intelligence/docs/g21-011-paypal-2025-annual-report-and-2026-proxy-statement-incl-form.md) | G21 | US | report | ✅ |
 | `g21-014` | [Network International — Annual Report and Accounts 2023 (last public annual report)](../G21-strategy-market-intelligence/docs/g21-014-network-international-annual-report-and-accounts-2023-last-p.md) | G21 | AE | report | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

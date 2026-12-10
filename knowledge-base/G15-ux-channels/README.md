@@ -72,4 +72,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-025` | [CBUAE — Guidance Note on Consumer Protection and Responsible Adoption and Use of AI and Machine Learning by LFIs (Feb 2026)](../G20-ai-agentic-payments/docs/g20-025-cbuae-guidance-note-on-consumer-protection-and-responsible-a.md) | G20 | AE | guideline | ✅ |
 | `g21-019` | [UK Finance — UK Payment Markets Report 2026: Summary (Aug 2026)](../G21-strategy-market-intelligence/docs/g21-019-uk-finance-uk-payment-markets-report-2026-summary-aug-2026.md) | G21 | UK | statistics | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

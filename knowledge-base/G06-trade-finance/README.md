@@ -4,7 +4,7 @@
 
 **Sub-topics:** letters of credit · collections · bank guarantees · standby LC · supply chain finance · SCF · MT700/760/767/798 series · UCP 600 · URDG 758 · open account · receivables finance · documentary credit · forfaiting · factoring · trade credit insurance
 
-Documents: **34** · available **29** · stale **0** · restricted (link only) **4** · missing **1**  
+Documents: **34** · available **30** · stale **0** · restricted (link only) **4** · missing **0**  
 Source list: [`url-lists/group06.yaml`](../../url-lists/group06.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -27,7 +27,7 @@ Source list: [`url-lists/group06.yaml`](../../url-lists/group06.yaml) · last re
 | `g06-016` | [ICC Digital Standards Initiative — Key Trade Documents and Data Elements (KTDDE) report (April 2024)](docs/g06-016-icc-digital-standards-initiative-key-trade-documents-and-dat.md) | International Chamber of Commerce — Digital Standards Initiative | GLOBAL | standard | 1B | in-force | 2024-04 | ✅ | [PDF](originals/g06-016-icc-digital-standards-initiative-key-trade-documents-and-dat.pdf) |
 | `g06-017` | [ICC / WTO — Standards Toolkit for Cross-border Paperless Trade (2022)](docs/g06-017-icc-wto-standards-toolkit-for-cross-border-paperless-trade-2.md) | International Chamber of Commerce / World Trade Organization | GLOBAL | guideline | 1B | reference | 2022-06 | ✅ | [PDF](originals/g06-017-icc-wto-standards-toolkit-for-cross-border-paperless-trade-2.pdf) |
 | `g06-018` | [Global Supply Chain Finance Forum — Standard Definitions for Techniques of Supply Chain Finance (2016)](docs/g06-018-global-supply-chain-finance-forum-standard-definitions-for-t.md) | Global Supply Chain Finance Forum (ICC, BAFT, EBA, FCI, ITFA) | GLOBAL | glossary | 1B | in-force | 2016-03 | ✅ | [PDF](originals/g06-018-global-supply-chain-finance-forum-standard-definitions-for-t.pdf) |
-| `g06-019` | [Wolfsberg Group, ICC and BAFT — Trade Finance Principles (2019 amendment)](docs/g06-019-wolfsberg-group-icc-and-baft-trade-finance-principles-2019-a.md) | The Wolfsberg Group / International Chamber of Commerce / BAFT | GLOBAL | guideline | 1B | in-force | 2019-03 | ❌ ROBOTS_DISALLOWED |  |
+| `g06-019` | [Wolfsberg Group, ICC and BAFT — Trade Finance Principles (2019 amendment)](docs/g06-019-wolfsberg-group-icc-and-baft-trade-finance-principles-2019-a.md) | The Wolfsberg Group / International Chamber of Commerce / BAFT | GLOBAL | guideline | 1B | in-force | 2019-03 | ✅ | [PDF](originals/g06-019-wolfsberg-group-icc-and-baft-trade-finance-principles-2019-a.pdf) |
 | `g06-020` | [FATF / Egmont Group — Trade-Based Money Laundering: Trends and Developments (December 2020)](docs/g06-020-fatf-egmont-group-trade-based-money-laundering-trends-and-de.md) | Financial Action Task Force / Egmont Group (copy hosted by Singapore Government) | GLOBAL | report | 1B | in-force | 2020-12 | ✅ | [PDF](originals/g06-020-fatf-egmont-group-trade-based-money-laundering-trends-and-de.pdf) |
 | `g06-021` | [FATF / Egmont Group — Trade-Based Money Laundering: Risk Indicators (March 2021)](docs/g06-021-fatf-egmont-group-trade-based-money-laundering-risk-indicato.md) | Financial Action Task Force / Egmont Group (mirror hosted by Bank of Russia) | GLOBAL | guideline | 1B | in-force | 2021-03 | ✅ | [PDF](originals/g06-021-fatf-egmont-group-trade-based-money-laundering-risk-indicato.pdf) |
 | `g06-022` | [MAS — Guidance on AML/CFT Controls in Trade Finance and Correspondent Banking (2015)](docs/g06-022-mas-guidance-on-amlcft-controls-in-trade-finance-and-corresp.md) | Monetary Authority of Singapore | SG | guideline | 1C | in-force | 2015-10 | ✅ | [PDF](originals/g06-022-mas-guidance-on-amlcft-controls-in-trade-finance-and-corresp.pdf) |
@@ -53,4 +53,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-003` | [Capgemini — World Payments Report 2027: The rise of accelerated intelligent money in B2B payments (Sep 2026)](../G21-strategy-market-intelligence/docs/g21-003-capgemini-world-payments-report-2027-the-rise-of-accelerated.md) | G21 | GLOBAL | report | ✅ |
 | `g21-004` | [McKinsey — Charting a path to increasing transaction banking value by 50 percent](../G21-strategy-market-intelligence/docs/g21-004-mckinsey-charting-a-path-to-increasing-transaction-banking-v.md) | G21 | GLOBAL | report | 🔗 source link |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

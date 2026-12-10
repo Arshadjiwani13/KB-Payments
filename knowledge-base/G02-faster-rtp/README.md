@@ -87,4 +87,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-018` | [MAS — Annual Report 2025/2026: Innovative and Inclusive Financial Centre (payments chapter)](../G21-strategy-market-intelligence/docs/g21-018-mas-annual-report-20252026-innovative-and-inclusive-financia.md) | G21 | SG | report | ✅ |
 | `g21-020` | [ACI Worldwide — Prime Time for Real-Time global payments report (latest: 2024 edition)](../G21-strategy-market-intelligence/docs/g21-020-aci-worldwide-prime-time-for-real-time-global-payments-repor.md) | G21 | GLOBAL | report | 🔗 source link |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

@@ -63,4 +63,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-016` | [MAS — Semi-Annual Retail Payment Statistics (H2 2025)](../G21-strategy-market-intelligence/docs/g21-016-mas-semi-annual-retail-payment-statistics-h2-2025.md) | G21 | SG | statistics | ✅ |
 | `g21-017` | [CBUAE — Monthly Statistical Bulletin: Monetary & Financial Statistics (September 2026)](../G21-strategy-market-intelligence/docs/g21-017-cbuae-monthly-statistical-bulletin-monetary-financial-statis.md) | G21 | AE | statistics | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

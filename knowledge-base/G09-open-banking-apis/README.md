@@ -55,7 +55,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g02-033` | [MAS & ABS — PayNow Generation 2: Phase 2 Report (Nov 2026)](../G02-faster-rtp/docs/g02-033-mas-abs-paynow-generation-2-phase-2-report-nov-2026.md) | G02 | SG | report | ✅ |
 | `g04-024` | [QNA — QCB enables first fintech direct integration with NAPS and QPay (2025)](../G04-card-payments/docs/g04-024-qna-qcb-enables-first-fintech-direct-integration-with-naps-a.md) | G04 | QA | overview | ✅ |
 | `g10-003` | [FATF — Update to Recommendation 16 on Payment Transparency (June 2025)](../G10-risk-fraud-compliance/docs/g10-003-fatf-update-to-recommendation-16-on-payment-transparency-jun.md) | G10 | GLOBAL | standard | 🔗 source link |
-| `g10-013` | [Wolfsberg Group — Payment Transparency Standards (2023)](../G10-risk-fraud-compliance/docs/g10-013-wolfsberg-group-payment-transparency-standards-2023.md) | G10 | GLOBAL | standard | 🔗 source link |
+| `g10-013` | [Wolfsberg Group — Payment Transparency Standards (2023)](../G10-risk-fraud-compliance/docs/g10-013-wolfsberg-group-payment-transparency-standards-2023.md) | G10 | GLOBAL | standard | ✅ |
 | `g13-018` | [CBUAE, SCA, DFSA, FSRA — Guidelines for Financial Institutions adopting Enabling Technologies (2021)](../G13-technology-stack/docs/g13-018-cbuae-sca-dfsa-fsra-guidelines-for-financial-institutions-ad.md) | G13 | AE | guideline | ✅ |
 | `g15-003` | [EU — Commission Delegated Regulation (EU) 2018/389 RTS on strong customer authentication and CSC (as adopted)](../G15-ux-channels/docs/g15-003-eu-commission-delegated-regulation-eu-2018389-rts-on-strong.md) | G15 | EU | regulation | ✅ |
 | `g15-010` | [GSMA — Mobile Money API developer portal (specification)](../G15-ux-channels/docs/g15-010-gsma-mobile-money-api-developer-portal-specification.md) | G15 | GLOBAL | specification | ✅ |
@@ -73,4 +73,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-006` | [OpenAI & Stripe — Agentic Commerce Protocol (ACP) documentation](../G20-ai-agentic-payments/docs/g20-006-openai-stripe-agentic-commerce-protocol-acp-documentation.md) | G20 | GLOBAL | specification | ✅ |
 | `g20-008` | [Google et al. — Universal Commerce Protocol (UCP) specification overview](../G20-ai-agentic-payments/docs/g20-008-google-et-al-universal-commerce-protocol-ucp-specification-o.md) | G20 | GLOBAL | specification | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

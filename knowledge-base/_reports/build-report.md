@@ -1,6 +1,6 @@
-# Build report — 2026-12-10 16:35 UTC
+# Build report — 2026-12-10 16:38 UTC
 
-41 document(s) need attention.
+33 document(s) need attention.
 
 | ID | Group | Document | Status | Detail | What to do |
 |---|---|---|---|---|---|
@@ -32,17 +32,9 @@
 | `g04-022` | G04 | [SAMA Rulebook — Use of mada bank cards for buying products through internet](https://rulebook.sama.gov.sa/en/node/4689) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
 | `g04-023` | G04 | [SAMA Rulebook — mada Operating Rules: update on refunds](https://rulebook.sama.gov.sa/en/node/8849) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
 | `g04-029` | G04 | [NPCI — RuPay product overview](https://www.npci.org.in/what-we-do/rupay/product-overview) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
-| `g06-019` | G06 | [Wolfsberg Group, ICC and BAFT — Trade Finance Principles (2019 amendment)](https://db.wolfsberg-group.org/assets/5c770f68-6277-4443-931b-7750478f08e7/Trade%20Finance%20Principles.pdf) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
-| `g10-012` | G10 | [Wolfsberg Group — Financial Crime Principles for Correspondent Banking (2022)](https://db.wolfsberg-group.org/assets/431f9f38-d56d-426d-b929-620371131654/Wolfsberg%20Correspondent%20Banking%20Principles%202022.pdf) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
-| `g10-013` | G10 | [Wolfsberg Group — Payment Transparency Standards (2023)](https://db.wolfsberg-group.org/assets/13422898-fba1-44b3-9679-a8c7406e9e78/Wolfsberg%20Group%20Payment%20Transparency%20Standards%202023.pdf) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
-| `g10-014` | G10 | [Wolfsberg Group — Payment Transparency Roles and Responsibilities (2024)](https://db.wolfsberg-group.org/assets/b60cae63-3a63-46de-983a-cb22a06d14ab/PT_Roles__Responsibilities_forpublication.pdf) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
-| `g10-015` | G10 | [Wolfsberg Group — Guidance on Sanctions Screening (2019)](https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
-| `g10-016` | G10 | [Wolfsberg Group — Guidance on the Provision of Banking Services to Non-bank Payment Service Providers (2026)](https://db.wolfsberg-group.org/assets/354d12bd-b2db-4a39-993c-03a14ffd94a9/Wolfsberg_Guidance_NonBankPSP_2026_1.pdf) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
-| `g10-025` | G10 | [SAMA — Counter-Fraud Framework](https://rulebook.sama.gov.sa/en/counter-fraud-framework-0) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
 | `g11-025` | G11 | [SAMA — Oversight Framework on Payment Systems and their Operators (2026)](https://rulebook.sama.gov.sa/en/oversight-framework-payment-systems-and-their-operators) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
 | `g12-014` | G12 | [SAMA Rulebook — Unified Pricing Model for Point-of-Sale and E-Commerce Services](https://rulebook.sama.gov.sa/en/node/9667) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
 | `g12-015` | G12 | [SAMA Rulebook — GCC POS Pricing Policy](https://rulebook.sama.gov.sa/en/node/6451) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
-| `g13-019` | G13 | [SAMA — Cyber Security Framework (v1.0, 2017)](https://rulebook.sama.gov.sa/sites/default/files/en_net_file_store/SAMA_EN_3837_VER1.pdf) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
 | `g21-005` | G21 | [Adyen — 2025 Annual Report & Consolidated Financial Statements (Mar 2026)](https://brand.adyen.com/api/asset/eyJjbGllbnRJZCI6bnVsbCwiaWQiOjEyMjMwOCwidGltZXN0YW1wIjoxNzc1NTY0MjQ0LCJ2ZXJzaW9uIjoxNzcyNjkwMjA3fQ:adyen:DEcCEo4XPo3eDfzj-fjMZ366g2pQkuoZMPARCHC5BoE/download) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
 | `g21-006` | G21 | [Adyen — H1 2026 Shareholder letter](https://brand.adyen.com/api/asset/eyJjbGllbnRJZCI6bnVsbCwiaWQiOjEzNjc2OSwidGltZXN0YW1wIjoxNzg2NjAzNzE2LCJ2ZXJzaW9uIjoxNzg2NjAzNzExfQ:adyen:XGlhBkieVPoOb5QUYl1kHKT87C66iBYXjr2Pk52kHIE/download) | ROBOTS_DISALLOWED | Disallowed by robots.txt | robots.txt disallows bots — add the file under `_manual/`. |
 
@@ -51,8 +43,8 @@
 | Status | Count |
 |---|---|
 | OK | 559 |
-| ROBOTS_DISALLOWED | 21 |
 | BLOCKED | 18 |
 | RESTRICTED | 17 |
-| MANUAL | 2 |
+| ROBOTS_DISALLOWED | 13 |
+| MANUAL | 10 |
 | NETWORK_ERROR | 2 |

@@ -4,7 +4,7 @@
 
 **Sub-topics:** payment processing engines & hubs · switching · routing · settlement engines · HSM · key management · EMV chip · tokenization · gateway architecture · cloud · microservices · STP engines · translation engine · enrichment · bank routing · maker-checker · event streaming · certification frameworks
 
-Documents: **26** · available **23** · stale **0** · restricted (link only) **1** · missing **2**  
+Documents: **26** · available **24** · stale **0** · restricted (link only) **1** · missing **1**  
 Source list: [`url-lists/group13.yaml`](../../url-lists/group13.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -23,7 +23,7 @@ Source list: [`url-lists/group13.yaml`](../../url-lists/group13.yaml) · last re
 | `g13-016` | [MAS — Guidelines on Artificial Intelligence Risk Management (October 2026)](docs/g13-016-mas-guidelines-on-artificial-intelligence-risk-management-oc.md) | Monetary Authority of Singapore | SG | guideline | 1C | in-force | 2026-10-07 | ✅ | [PDF](originals/g13-016-mas-guidelines-on-artificial-intelligence-risk-management-oc.pdf) |
 | `g13-017` | [CBUAE — Outsourcing Regulation for Banks (Circular 14/2021)](docs/g13-017-cbuae-outsourcing-regulation-for-banks-circular-142021.md) | Central Bank of the UAE | AE | regulation | 1C | in-force | 2021-05-31 | ✅ |  |
 | `g13-018` | [CBUAE, SCA, DFSA, FSRA — Guidelines for Financial Institutions adopting Enabling Technologies (2021)](docs/g13-018-cbuae-sca-dfsa-fsra-guidelines-for-financial-institutions-ad.md) | Central Bank of the UAE (joint with SCA, DFSA, FSRA) | AE | guideline | 1C | in-force | 2021-11 | ✅ | [PDF](originals/g13-018-cbuae-sca-dfsa-fsra-guidelines-for-financial-institutions-ad.pdf) |
-| `g13-019` | [SAMA — Cyber Security Framework (v1.0, 2017)](docs/g13-019-sama-cyber-security-framework-v10-2017.md) | Saudi Central Bank (SAMA) | SA | framework | 1C | in-force | 2017-05 | ❌ ROBOTS_DISALLOWED |  |
+| `g13-019` | [SAMA — Cyber Security Framework (v1.0, 2017)](docs/g13-019-sama-cyber-security-framework-v10-2017.md) | Saudi Central Bank (SAMA) | SA | framework | 1C | in-force | 2017-05 | ✅ | [PDF](originals/g13-019-sama-cyber-security-framework-v10-2017.pdf) |
 | `g13-020` | [RBI — Master Direction on IT Governance, Risk, Controls and Assurance Practices (2023)](docs/g13-020-rbi-master-direction-on-it-governance-risk-controls-and-assu.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2024-04-01 | ✅ |  |
 | `g13-021` | [RBI — Master Direction on Outsourcing of Information Technology Services (2023)](docs/g13-021-rbi-master-direction-on-outsourcing-of-information-technolog.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2023-10-01 | ✅ |  |
 | `g13-022` | [NIST — SP 800-57 Part 1 Rev. 5: Recommendation for Key Management (2020)](docs/g13-022-nist-sp-800-57-part-1-rev-5-recommendation-for-key-managemen.md) | National Institute of Standards and Technology | US | standard | 1A | in-force | 2020-05 | ✅ | [PDF](originals/g13-022-nist-sp-800-57-part-1-rev-5-recommendation-for-key-managemen.pdf) |
@@ -95,4 +95,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-015` | [IETF — HTTP Message Signatures for automated traffic: Architecture (Web Bot Auth, Internet-Draft)](../G20-ai-agentic-payments/docs/g20-015-ietf-http-message-signatures-for-automated-traffic-architect.md) | G20 | GLOBAL | specification | ✅ |
 | `g20-022` | [MAS — Response to Feedback Received on Guidelines on Artificial Intelligence Risk Management (P017-2025, Oct 2026)](../G20-ai-agentic-payments/docs/g20-022-mas-response-to-feedback-received-on-guidelines-on-artificia.md) | G20 | SG | guideline | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

@@ -70,10 +70,10 @@ Each document is stored once; these live in another group but cover this group's
 | `g09-003` | [CPMI — Promoting the harmonisation of APIs to enhance cross-border payments: recommendations and toolkit (2024)](../G09-open-banking-apis/docs/g09-003-cpmi-promoting-the-harmonisation-of-apis-to-enhance-cross-bo.md) | G09 | GLOBAL | standard | ✅ |
 | `g10-002` | [FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (2012, updated 2025)](../G10-risk-fraud-compliance/docs/g10-002-fatf-international-standards-on-combating-mltfpf-the-fatf-re.md) | G10 | GLOBAL | standard | ✅ |
 | `g10-003` | [FATF — Update to Recommendation 16 on Payment Transparency (June 2025)](../G10-risk-fraud-compliance/docs/g10-003-fatf-update-to-recommendation-16-on-payment-transparency-jun.md) | G10 | GLOBAL | standard | 🔗 source link |
-| `g10-012` | [Wolfsberg Group — Financial Crime Principles for Correspondent Banking (2022)](../G10-risk-fraud-compliance/docs/g10-012-wolfsberg-group-financial-crime-principles-for-correspondent.md) | G10 | GLOBAL | standard | 🔗 source link |
-| `g10-013` | [Wolfsberg Group — Payment Transparency Standards (2023)](../G10-risk-fraud-compliance/docs/g10-013-wolfsberg-group-payment-transparency-standards-2023.md) | G10 | GLOBAL | standard | 🔗 source link |
-| `g10-014` | [Wolfsberg Group — Payment Transparency Roles and Responsibilities (2024)](../G10-risk-fraud-compliance/docs/g10-014-wolfsberg-group-payment-transparency-roles-and-responsibilit.md) | G10 | GLOBAL | guideline | 🔗 source link |
-| `g10-016` | [Wolfsberg Group — Guidance on the Provision of Banking Services to Non-bank Payment Service Providers (2026)](../G10-risk-fraud-compliance/docs/g10-016-wolfsberg-group-guidance-on-the-provision-of-banking-service.md) | G10 | GLOBAL | guideline | 🔗 source link |
+| `g10-012` | [Wolfsberg Group — Financial Crime Principles for Correspondent Banking (2022)](../G10-risk-fraud-compliance/docs/g10-012-wolfsberg-group-financial-crime-principles-for-correspondent.md) | G10 | GLOBAL | standard | ✅ |
+| `g10-013` | [Wolfsberg Group — Payment Transparency Standards (2023)](../G10-risk-fraud-compliance/docs/g10-013-wolfsberg-group-payment-transparency-standards-2023.md) | G10 | GLOBAL | standard | ✅ |
+| `g10-014` | [Wolfsberg Group — Payment Transparency Roles and Responsibilities (2024)](../G10-risk-fraud-compliance/docs/g10-014-wolfsberg-group-payment-transparency-roles-and-responsibilit.md) | G10 | GLOBAL | guideline | ✅ |
+| `g10-016` | [Wolfsberg Group — Guidance on the Provision of Banking Services to Non-bank Payment Service Providers (2026)](../G10-risk-fraud-compliance/docs/g10-016-wolfsberg-group-guidance-on-the-provision-of-banking-service.md) | G10 | GLOBAL | guideline | ✅ |
 | `g10-030` | [EBA — Travel Rule Guidelines under Regulation (EU) 2023/1113 (EBA/GL/2024/11)](../G10-risk-fraud-compliance/docs/g10-030-eba-travel-rule-guidelines-under-regulation-eu-20231113-ebag.md) | G10 | EU | guideline | ✅ |
 | `g12-007` | [UK PSR — Market review of UK-EEA consumer cross-border interchange fees: final report (2024)](../G12-payment-economics/docs/g12-007-uk-psr-market-review-of-uk-eea-consumer-cross-border-interch.md) | G12 | GB | report | ✅ |
 | `g12-015` | [SAMA Rulebook — GCC POS Pricing Policy](../G12-payment-economics/docs/g12-015-sama-rulebook-gcc-pos-pricing-policy.md) | G12 | GCC | regulation | 🔗 source link |
@@ -93,4 +93,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-013` | [Wise — FY26 Results announcement (Jun 2026)](../G21-strategy-market-intelligence/docs/g21-013-wise-fy26-results-announcement-jun-2026.md) | G21 | UK | report | ✅ |
 | `g21-015` | [Airwallex — 2025 End of Year Mission Update (CEO letter)](../G21-strategy-market-intelligence/docs/g21-015-airwallex-2025-end-of-year-mission-update-ceo-letter.md) | G21 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

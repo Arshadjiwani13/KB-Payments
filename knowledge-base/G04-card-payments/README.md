@@ -104,4 +104,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-010` | [Mastercard — Form 10-K for fiscal year 2025 (filed Feb 2026)](../G21-strategy-market-intelligence/docs/g21-010-mastercard-form-10-k-for-fiscal-year-2025-filed-feb-2026.md) | G21 | US | report | ✅ |
 | `g21-014` | [Network International — Annual Report and Accounts 2023 (last public annual report)](../G21-strategy-market-intelligence/docs/g21-014-network-international-annual-report-and-accounts-2023-last-p.md) | G21 | AE | report | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

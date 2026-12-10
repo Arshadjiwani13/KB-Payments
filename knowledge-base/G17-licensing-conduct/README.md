@@ -74,4 +74,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g16-028` | [UAE Government — Data protection laws (incl. Federal Decree-Law No. 45 of 2021, PDPL)](../G16-data-analytics/docs/g16-028-uae-government-data-protection-laws-incl-federal-decree-law.md) | G16 | AE | overview | ✅ |
 | `g16-029` | [India — The Digital Personal Data Protection Act, 2023](../G16-data-analytics/docs/g16-029-india-the-digital-personal-data-protection-act-2023.md) | G16 | IN | regulation | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

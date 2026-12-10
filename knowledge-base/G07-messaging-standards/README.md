@@ -70,4 +70,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g16-020` | [GLEIF — The Legal Entity Identifier (LEI)](../G16-data-analytics/docs/g16-020-gleif-the-legal-entity-identifier-lei.md) | G16 | GLOBAL | overview | ✅ |
 | `g16-021` | [FSB — Implementation of the Legal Entity Identifier: Progress report (Oct 2024)](../G16-data-analytics/docs/g16-021-fsb-implementation-of-the-legal-entity-identifier-progress-r.md) | G16 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._

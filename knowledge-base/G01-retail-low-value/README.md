@@ -108,4 +108,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-016` | [MAS — Semi-Annual Retail Payment Statistics (H2 2025)](../G21-strategy-market-intelligence/docs/g21-016-mas-semi-annual-retail-payment-statistics-h2-2025.md) | G21 | SG | statistics | ✅ |
 | `g21-019` | [UK Finance — UK Payment Markets Report 2026: Summary (Aug 2026)](../G21-strategy-market-intelligence/docs/g21-019-uk-finance-uk-payment-markets-report-2026-summary-aug-2026.md) | G21 | UK | statistics | ✅ |
 
-_Generated 2026-12-10 16:35 UTC by `python main.py build`._
+_Generated 2026-12-10 16:38 UTC by `python main.py build`._
