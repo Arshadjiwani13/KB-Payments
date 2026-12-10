@@ -90,7 +90,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10, G13]
+    also_in: [G10, G13, G18]
     notes: "Replaced the PSD2 security-measures GL; consolidated with EBA/GL/2025/02 (DORA carve-out) — PSP security incl. customer channels"
 
   # ── Tier 1B — Corporate channels ─────────────────────────────────────

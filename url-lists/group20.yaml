@@ -1,0 +1,660 @@
+group: G20
+group_title: "AI in Payments & Agentic Commerce"
+folder: G20-ai-agentic-payments
+last_reviewed: "2026-12-10"
+# Central documents already held in other groups (not repeated here — see those manifests):
+#   G13: MAS Guidelines on Artificial Intelligence Risk Management (final, Oct 2026) — the MAS response to feedback is below;
+#        CBUAE/SCA/DFSA/FSRA Guidelines for FIs adopting Enabling Technologies (2021, incl. AI section);
+#        EMVCo Payment Tokenisation (base for agentic tokens).
+#   G10: BIS Innovation Hub Project Aurora (AI/ML for AML).
+#   G13/G16: BIS Annual Economic Report 2024 ch. III "AI and the economy: implications for central banks";
+#        G16: BIS WP 930 Big data and machine learning in central banking.
+documents:
+
+  # ── Tier 0 — Global context: AI in finance (FSB, BIS FSI) ────────────────
+
+  - id: g20-001
+    label: "FSB — The Financial Stability Implications of Artificial Intelligence (Nov 2024)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.fsb.org/uploads/P14112024.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "The Financial Stability Implications of Artificial Intelligence"
+    effective_date: "2024-11-14"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G18]
+    notes: "AI use cases and vulnerabilities: third-party/concentration dependencies, market correlations, cyber, model risk and data quality, fraud and disinformation from GenAI"
+
+  - id: g20-002
+    label: "FSB — Monitoring Adoption of Artificial Intelligence and Related Vulnerabilities in the Financial Sector (Oct 2025)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.fsb.org/uploads/P101025.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Monitoring Adoption of Artificial Intelligence and Related Vulnerabilities in the Financial Sector"
+    effective_date: "2025-10-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G18]
+    notes: "Indicators for AI adoption and vulnerabilities; case study on AI supply chain and reliance on a few critical third-party providers"
+
+  - id: g20-003
+    label: "FSB — Sound Practices for Responsible Adoption of Artificial Intelligence (AI): Final report (Oct 2026)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.fsb.org/uploads/P151026-1.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Sound Practices for Responsible Adoption of Artificial Intelligence"
+    effective_date: "2026-10-15"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "12 non-binding sound practices for firm-wide AI governance and lifecycle risk management (inventory, third-party AI, testing, monitoring, human oversight) after June 2026 consultation"
+
+  - id: g20-004
+    label: "BIS FSI Insights No 63 — Regulating AI in the financial sector: recent developments and main challenges (Dec 2024)"
+    source: "Bank for International Settlements — Financial Stability Institute"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.bis.org/publications/fsi-insight-63-regulating-ai-financial-sector-recent-developments-and-main-challenges.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Regulating AI in the financial sector: recent developments and main challenges"
+    effective_date: "2024-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Cross-jurisdiction comparison of AI guidance (governance, model risk, explainability, data, third-party AI providers) and where gaps remain incl. GenAI"
+
+  # ── Tier 1A — Agentic commerce protocols and scheme frameworks ───────────
+
+  - id: g20-005
+    label: "Google et al. — Agent Payments Protocol (AP2) specification"
+    source: "AP2 project (Google and partners)"
+    regulator: AP2
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
+    url: "https://ap2-protocol.org/ap2/specification/"
+    alt_urls: ["https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/README.md"]
+    type: html
+    expected_title: "Agent Payments Protocol"
+    effective_date: "2025-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G09]
+    notes: "Open protocol for agent-initiated payments: verifiable digital credentials as intent/cart/payment mandates, human-present vs human-not-present flows, accountability and dispute evidence"
+
+  - id: g20-006
+    label: "OpenAI & Stripe — Agentic Commerce Protocol (ACP) documentation"
+    source: "Agentic Commerce Protocol (OpenAI, Stripe)"
+    regulator: ACP
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
+    url: "https://www.agenticcommerce.dev/docs"
+    alt_urls: []
+    type: html
+    expected_title: "Agentic Commerce Protocol"
+    effective_date: "2025-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "Open standard connecting AI agents, buyers and sellers: checkout lifecycle, capability negotiation, extensions and security model (used for Instant Checkout in ChatGPT)"
+
+  - id: g20-007
+    label: "OpenAI & Stripe — ACP Delegate Payment specification (delegated payment credentials)"
+    source: "Agentic Commerce Protocol (OpenAI, Stripe)"
+    regulator: ACP
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
+    url: "https://www.agenticcommerce.dev/docs/reference/payments"
+    alt_urls: []
+    type: html
+    expected_title: "Delegate payment"
+    effective_date: "2025-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "How a PSP vaults the buyer's credential and issues a scoped, time- and amount-limited token (allowance) the agent passes to the seller — tokenised agent credentials"
+
+  - id: g20-008
+    label: "Google et al. — Universal Commerce Protocol (UCP) specification overview"
+    source: "Universal Commerce Protocol project"
+    regulator: UCP
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
+    url: "https://ucp.dev/latest/specification/overview/"
+    alt_urls: ["https://ucp.dev/documentation/ucp-and-ap2/"]
+    type: html
+    expected_title: "Universal Commerce Protocol"
+    effective_date: "2026"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "Commerce-layer protocol (catalog, cart, checkout, order, identity linking) for agents; uses AP2 mandates for the payment step"
+
+  - id: g20-009
+    label: "Coinbase — x402: An open standard for internet-native payments (whitepaper)"
+    source: "Coinbase Developer Platform / x402"
+    regulator: X402
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://x402.org/wp-content/uploads/sites/10/2026/06/x402-whitepaper.pdf"
+    alt_urls: ["https://www.x402.org/x402-whitepaper.pdf"]
+    type: pdf
+    expected_title: "An open standard for internet-native payments"
+    effective_date: "2025-05-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Revives HTTP 402 Payment Required so agents/APIs pay per request with stablecoins; facilitator verification and settlement flow, micropayments for machine-to-machine commerce"
+
+  - id: g20-010
+    label: "Visa — Trusted Agent Protocol (developer documentation)"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
+    url: "https://developer.visa.com/docs/trusted-agent-protocol"
+    alt_urls: ["https://developer.visa.com/capabilities/trusted-agent-protocol"]
+    type: html
+    expected_title: "Trusted Agent Protocol"
+    effective_date: "2025-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G10]
+    notes: "Agent authentication at the merchant edge: signed HTTP messages (Web Bot Auth) identify trusted agents, carry consumer recognition and payment container data"
+
+  - id: g20-011
+    label: "Visa — Intelligent Commerce: enabling AI agents to buy securely"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.visa.com/en-us/solutions/intelligent-commerce"
+    alt_urls: ["https://corporate.visa.com/en/products/intelligent-commerce.html"]
+    type: html
+    expected_title: "Enabling AI agents to buy securely and seamlessly"
+    effective_date: "2025-04"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Visa's agentic programme: AI-ready tokenised credentials, passkey authentication, consumer-set spending controls, payment signals to issuers"
+
+  - id: g20-012
+    label: "Visa Consulting & Analytics — Agentic Commerce: Designing for autonomous payments"
+    source: "Visa Consulting & Analytics"
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://corporate.visa.com/content/dam/VCOM/corporate/services/documents/vca-10-payment-priorities-agentic-commerce.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Agentic Commerce: Designing for autonomous payments"
+    effective_date: "2026"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G21]
+    notes: "Ten payment priorities for issuers/acquirers in agent-initiated commerce: agent identity, consent and mandates, tokenisation, risk and disputes"
+
+  - id: g20-013
+    label: "Mastercard — Agent Pay and the Agent Pay Acceptance Framework (agentic tokens)"
+    source: "Mastercard"
+    regulator: MASTERCARD
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1A"
+    url: "https://www.mastercard.com/global/en/news-and-trends/stories/2025/agentic-commerce-framework.html"
+    alt_urls: []
+    type: html
+    expected_title: "Agent Pay"
+    effective_date: "2025"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G04]
+    notes: "mastercard.com returns 403 to datacenter IPs — link-only stub. Agent registration/verification (Web Bot Auth), agentic tokens with transaction-level controls, purchase-intent data for merchants"
+
+  - id: g20-014
+    label: "EMVCo — How EMVCo is working to enable secure, interoperable and scalable card-based agentic payments (2026)"
+    source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.emvco.com/news-publications/how-emvco-is-working-to-enable-secure-interoperable-and-scalable-card-based-agentic-payments/"
+    alt_urls: ["https://www.emvco.com/resources/emv-agentic-payments-framework-for-specifications-v1-0-draft-comment-period-ends-30-sept-2026/"]
+    type: html
+    expected_title: "Card-Based Agentic Payments"
+    effective_date: "2026-09"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Explains the EMV Agentic Payments Framework for Specifications v1.0 draft (Sept 2026): Intent Services, Know Your Agent, agentic transaction indicators, impact on 3DS/tokenisation/SRC"
+
+  - id: g20-015
+    label: "IETF — HTTP Message Signatures for automated traffic: Architecture (Web Bot Auth, Internet-Draft)"
+    source: "Internet Engineering Task Force"
+    regulator: IETF
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://datatracker.ietf.org/doc/draft-meunier-web-bot-auth-architecture/"
+    alt_urls: []
+    type: html
+    expected_title: "HTTP Message Signatures for automated traffic Architecture"
+    effective_date: ""
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Cryptographic agent identification used by Visa TAP and Mastercard Agent Pay to let merchants/CDNs verify legitimate AI agents; draft, revisions continue"
+
+  # ── Tier 2 — BIS research on AI agents and AI for financial crime in payments ──
+
+  - id: g20-016
+    label: "BIS Working Paper No 1310 — AI agents for cash management in payment systems (Nov 2025)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/working-paper-1310-ai-agents-cash-management-payment-systems.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "AI agents for cash management in payment systems"
+    effective_date: "2025-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Experiments with a GenAI agent managing intraday liquidity in an RTGS-style system: buffers, payment prioritisation, need for safeguards and human oversight"
+
+  - id: g20-017
+    label: "BIS Innovation Hub — Project Agenti (agentic AI payment simulator)"
+    source: "Bank for International Settlements — Innovation Hub"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "2"
+    url: "https://www.bis.org/project/agenti"
+    alt_urls: []
+    type: html
+    expected_title: "Project Agenti"
+    effective_date: "2026"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Ongoing BISIH Swiss/Toronto, Bank of Canada and SNB project using agentic AI to study payment timing, liquidity use and gridlock risk in wholesale payment systems"
+
+  - id: g20-018
+    label: "BIS Innovation Hub — Project Hertha: identifying financial crime patterns in real-time retail payment systems (June 2025)"
+    source: "Bank for International Settlements — Innovation Hub London Centre, Bank of England"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/project-hertha-identifying-financial-crime-patterns-real-time-retail-payment-systems.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Identifying financial crime patterns in real-time retail payment systems"
+    effective_date: "2025-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02, G10]
+    notes: "System-level ML analytics on synthetic RTP data: 12% more illicit accounts found, 26% better detection of novel behaviour — AI for fraud/AML at the payment-system layer"
+
+  # ── Tier 1A — Singapore (MAS): FEAT, Veritas, AI model risk, MindForge ───
+
+  - id: g20-019
+    label: "MAS — Principles to Promote Fairness, Ethics, Accountability and Transparency (FEAT) in the use of AI and data analytics (2018, updated Feb 2019)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: framework
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas/news-and-publications/monographs-and-information-papers/feat-principles-updated-7-feb-19.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Principles to Promote Fairness, Ethics, Accountability and Transparency (FEAT)"
+    effective_date: "2019-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Foundational MAS principles for AIDA-driven decisions: justifiable use, internal/external accountability, explainability and disclosure to customers"
+
+  - id: g20-020
+    label: "MAS Veritas — Document 3: FEAT Principles Assessment Methodology (2022)"
+    source: "Monetary Authority of Singapore — Veritas Consortium"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: framework
+    tier: "1B"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/news/media-releases/2022/veritas-document-3---feat-principles-assessment-methodology.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "FEAT Principles Assessment Methodology"
+    effective_date: "2022-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Veritas methodology to assess AI use cases against fairness, ethics, accountability and transparency (detailed in documents 3A–3C); case studies in documents 4 and 6"
+
+  - id: g20-021
+    label: "MAS — Information Paper: Artificial Intelligence Model Risk Management – observations from a thematic review (Dec 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1B"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/publications/monographs-or-information-paper/imd/2024/information-paper-on-ai-risk-management-final.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Artificial Intelligence Model Risk Management"
+    effective_date: "2024-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Good practices seen at banks: AI inventories, risk materiality, development/validation/monitoring, GenAI and third-party AI controls"
+
+  - id: g20-022
+    label: "MAS — Response to Feedback Received on Guidelines on Artificial Intelligence Risk Management (P017-2025, Oct 2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2025/response-to-feedback-received-on-guidelines-on-artificial-intelligence-risk-management.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Response to Feedback Received on Guidelines on Artificial Intelligence Risk Management"
+    effective_date: "2026-10-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "MAS responses to consultation comments clarifying how the final AI RM Guidelines (in G13) apply — scope, proportionality, AI inventory and risk materiality; read alongside the guidelines"
+
+  - id: g20-023
+    label: "MAS Project MindForge — AI Risk Management: Operationalisation Handbook (Jan 2026)"
+    source: "Monetary Authority of Singapore — Project MindForge consortium"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/schemes-and-initiatives/ftig/project-mindforge/mindforge-ai-risk-management-operationalisation-handbook.pdf"
+    alt_urls: ["https://www.mas.gov.sg/-/media/mas-media-library/schemes-and-initiatives/ftig/project-mindforge/mindforge-ai-risk-management-executive-handbook.pdf"]
+    type: pdf
+    expected_title: "AI Risk Management: Operationalisation Handbook"
+    effective_date: "2026-01"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Industry handbook mapping MAS AI RM expectations to practice for traditional, generative and agentic AI (oversight, lifecycle, enablers); part of MAS AI risk toolkit"
+
+  - id: g20-024
+    label: "MAS — Information Paper: Cyber Risks Associated with Generative Artificial Intelligence (July 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1B"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/circulars/trpd/cyber-risks-associated-with-generative-artificial-intelligence.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Cyber Risks Associated with Generative Artificial Intelligence"
+    effective_date: "2024-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G18, G10]
+    notes: "Deepfakes, AI-enabled phishing/social engineering, prompt injection and data leakage risks; mitigations for FIs incl. payment authentication"
+
+  # ── Tier 1A — UAE (CBUAE) ────────────────────────────────────────────────
+
+  - id: g20-025
+    label: "CBUAE — Guidance Note on Consumer Protection and Responsible Adoption and Use of AI and Machine Learning by LFIs (Feb 2026)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: guideline
+    tier: "1A"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_6958_VER1.pdf"
+    alt_urls: ["https://rulebook.centralbank.ae/en/rulebook/guidance-note-consumer-protection-and-responsible-adoption-and-use-artificial-intelligence"]
+    type: pdf
+    expected_title: "Responsible Adoption and Use of Artificial Intelligence and Machine Learning"
+    effective_date: "2026-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Applies to banks, insurers, exchange houses, finance companies and PSPs: AI governance, fairness, transparency/disclosure, human oversight, third-party AI accountability"
+
+  # ── Tier 1A — European Union ─────────────────────────────────────────────
+
+  - id: g20-026
+    label: "EU — Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)"
+    source: "European Parliament and Council / Official Journal of the EU"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "harmonised rules on artificial intelligence"
+    effective_date: "2024-08-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Risk-based AI regime: prohibited practices, high-risk systems (credit scoring; fraud detection is explicitly excluded), GPAI obligations, transparency; amended by Reg. 2026/1744"
+
+  - id: g20-027
+    label: "EU — Regulation (EU) 2026/1744 amending the AI Act (Digital Omnibus on AI)"
+    source: "European Parliament and Council / Official Journal of the EU"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "Digital Omnibus on AI"
+    effective_date: "2026-07-27"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Postpones Annex III high-risk obligations to 2 Dec 2027 (Annex I to 2 Aug 2028), adjusts AI literacy and other duties — read with the AI Act"
+
+  - id: g20-028
+    label: "EBA — Letter on outcome of the AI Act mapping exercise against EU banking and payments law (Nov 2025)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: report
+    tier: "1B"
+    url: "https://www.eba.europa.eu/sites/default/files/2025-11/2019d1b5-59f8-4149-ad3b-23cfcd4388a1/EBA%20Chair%20letter%20to%20Mr%20Berrigan%20and%20Mr%20Viola%20on%20outcome%20of%20EBA%E2%80%99s%20AI%20Act%20mapping%20exercise.pdf"
+    alt_urls: ["https://www.eba.europa.eu/sites/default/files/2025-11/d8b999ce-a1d9-4964-9606-971bbc2aaf89/AI%20Act%20implications%20for%20the%20EU%20banking%20sector.pdf"]
+    type: pdf
+    expected_title: "AI Act mapping exercise"
+    effective_date: "2025-11-21"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "No contradictions found between the AI Act and CRD/PSD2/DORA; overlaps on governance, data, cybersecurity; payment institutions covered; no new EBA guidelines planned"
+
+  # ── Tier 1B — United Kingdom ─────────────────────────────────────────────
+
+  - id: g20-029
+    label: "Bank of England & FCA — Artificial intelligence in UK financial services (2024 survey)"
+    source: "Bank of England and Financial Conduct Authority"
+    regulator: BOE
+    jurisdiction: UK
+    doc_type: report
+    tier: "2"
+    url: "https://www.bankofengland.co.uk/report/2024/artificial-intelligence-in-uk-financial-services-2024"
+    alt_urls: []
+    type: html
+    expected_title: "Artificial intelligence in UK financial services - 2024"
+    effective_date: "2024-11-21"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G21]
+    notes: "Third BoE/FCA survey (118 firms): 75% use AI; use cases incl. fraud and AML, third-party model dependence, explainability, perceived regulatory constraints"
+
+  # ── Tier 1C — India (RBI) ────────────────────────────────────────────────
+
+  - id: g20-030
+    label: "RBI — Report of the Committee on the Framework for Responsible and Ethical Enablement of AI (FREE-AI) (Aug 2025)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: framework
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/FREEAIR130820250A24FF2D4578453F824C72ED9F5D5851.PDF"
+    alt_urls: []
+    type: pdf
+    expected_title: "Building a Responsible and Ethical AI Framework"
+    effective_date: "2025-08-13"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "7 Sutras, 6 pillars and 26 recommendations for Indian REs: board AI policy, AI inventory, audits, AI incident reporting form, sandboxes; AI-specific changes to RBI master directions"
+
+  # ── Tier 1B/2 — Standards and frameworks (NIST, ISO, WEF) ────────────────
+
+  - id: g20-031
+    label: "NIST — AI 100-1 Artificial Intelligence Risk Management Framework (AI RMF 1.0) (Jan 2023)"
+    source: "National Institute of Standards and Technology"
+    regulator: NIST
+    jurisdiction: US
+    doc_type: framework
+    tier: "1B"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+    effective_date: "2023-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G18]
+    notes: "Govern/Map/Measure/Manage functions and trustworthy-AI characteristics (valid, safe, secure, explainable, fair, accountable); widely cited by FS supervisors"
+
+  - id: g20-032
+    label: "NIST — AI 600-1 AI RMF: Generative Artificial Intelligence Profile (July 2024)"
+    source: "National Institute of Standards and Technology"
+    regulator: NIST
+    jurisdiction: US
+    doc_type: framework
+    tier: "1B"
+    url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Generative Artificial Intelligence Profile"
+    effective_date: "2024-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "GenAI-specific risks (confabulation, information security, value chain) and suggested actions mapped to the AI RMF — relevant to LLM-based agents"
+
+  - id: g20-033
+    label: "ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system"
+    source: "International Organization for Standardization / IEC"
+    regulator: ISO
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.iso.org/standard/81230.html"
+    alt_urls: []
+    type: html
+    expected_title: "ISO/IEC 42001:2023"
+    effective_date: "2023-12"
+    status: in-force
+    licence: restricted
+    access: blocked
+    also_in: []
+    notes: "Paid standard (iso.org also returns 403 to datacenter IPs) — link-only stub. Certifiable AI management system: AI policy, risk and impact assessment, lifecycle controls"
+
+  - id: g20-034
+    label: "WEF — Artificial Intelligence in Financial Services (white paper, Jan 2025)"
+    source: "World Economic Forum (with Accenture)"
+    regulator: WEF
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://reports.weforum.org/docs/WEF_Artificial_Intelligence_in_Financial_Services_2025.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Artificial Intelligence in Financial Services"
+    effective_date: "2025-01"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G21]
+    notes: "AI Governance Alliance view of AI value pools, use cases (payments, fraud, operations, customer service), agentic AI and responsible-adoption roadmap"
+
+  - id: g20-035
+    label: "MAS Project MindForge — Emerging Risks and Opportunities of Generative AI for Banks: A Singapore Perspective (2023)"
+    source: "Monetary Authority of Singapore — Project MindForge consortium"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: framework
+    tier: "2"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/schemes-and-initiatives/ftig/project-mindforge/emerging-risks-and-opportunities-of-generative-ai-for-banks.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Emerging Risks and Opportunities of Generative AI for Banks"
+    effective_date: "2023-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Phase-1 MindForge white paper: GenAI risk framework for banks and use cases across customer service, operations and risk functions"

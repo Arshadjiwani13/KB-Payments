@@ -151,7 +151,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G13]
+    also_in: [G13, G18]
     notes: "Consolidated MAS incident reporting — notification then template via MAS-Tx from Feb 2026; annex lists all reporting obligations"
 
   - id: g14-021
@@ -185,7 +185,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G13]
+    also_in: [G13, G18]
     notes: "DORA incident reporting content, templates and timelines (initial 4h/24h, intermediate 72h, final 1 month); replaced PSD2 major incident GL"
 
   - id: g14-023
@@ -202,7 +202,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G13, G16]
+    also_in: [G13, G16, G18]
     notes: "First DORA Art. 22 aggregate incident report — incident types, root causes, payment-sector share"
 
   - id: g14-024

@@ -92,25 +92,8 @@ documents:
     status: in-force
     licence: public
     access: blocked
-    also_in: [G11, G14]
+    also_in: [G11, G14, G18]
     notes: "DORA full text — ICT risk management, incident reporting, resilience testing (TLPT), ICT third-party and CTPP oversight (EUR-Lex returns a bot challenge from this host)"
-
-  - id: g13-009
-    label: "EBA — Guidelines on ICT and security risk management (EBA/GL/2019/04, amended 2025)"
-    source: "European Banking Authority"
-    regulator: EBA
-    jurisdiction: EU
-    doc_type: guideline
-    tier: "1A"
-    url: "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-ict-and-security-risk-management"
-    type: html
-    expected_title: "Guidelines on ICT and security risk management"
-    effective_date: "2025-02"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G11]
-    notes: "EBA ICT guidelines, amended in 2025 to align with DORA; scope now mainly PSPs outside DORA — page links final report and all language versions"
 
   - id: g13-010
     label: "EBA — Guidelines on the sound management of third-party risk regarding non-ICT services (EBA/GL/2026/09)"
@@ -126,7 +109,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G11]
+    also_in: [G11, G18]
     notes: "Replaces the 2019 EBA outsourcing guidelines for non-ICT services (ICT third-party risk now sits under DORA)"
 
   # ── Tier 1C — Singapore (MAS) ──────────────────────────────────────────
@@ -145,7 +128,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10, G11]
+    also_in: [G10, G11, G18]
     notes: "MAS TRM Guidelines — cloud, APIs, DevSecOps, cryptography and key management, resilience testing, cyber surveillance"
 
   - id: g13-012
@@ -162,7 +145,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G14]
+    also_in: [G14, G18]
     notes: "Binding TRM notice under FSMA (replaced Notice 644) — 4-hour max unscheduled downtime for critical systems, 1-hour incident notification"
 
   - id: g13-013
@@ -179,7 +162,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G18]
     notes: "Mandatory cyber hygiene controls — admin accounts, patching, security standards, network perimeter, malware, MFA"
 
   - id: g13-014
@@ -196,7 +179,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G11]
+    also_in: [G11, G18]
     notes: "Outsourcing/cloud risk management for banks, read with Notices 658/1121 — due diligence, cloud, sub-contracting, exit, register"
 
   - id: g13-015
@@ -213,7 +196,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G14]
+    also_in: [G14, G18]
     notes: "Service-centric BCM — critical business services, service recovery time objectives, end-to-end dependency mapping, testing"
 
   - id: g13-016
@@ -230,7 +213,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10, G16]
+    also_in: [G10, G16, G20]
     notes: "MAS supervisory expectations for AI (incl. gen AI and agents) — board oversight, AI inventory, lifecycle controls, proportionality"
 
   # ── Tier 1C — UAE / Saudi Arabia / India ───────────────────────────────
@@ -249,7 +232,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G11]
+    also_in: [G11, G18]
     notes: "UAE bank outsourcing rules — non-objection for material outsourcing, data protection, offshoring, agreements; rulebook page links standards and PDF"
 
   - id: g13-018
@@ -300,7 +283,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G11]
+    also_in: [G11, G18]
     notes: "Consolidated Indian IT governance rules — IT/infosec risk, cryptographic and access controls, BCP/DR, IS audit"
 
   - id: g13-021
@@ -317,7 +300,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G11]
+    also_in: [G11, G18]
     notes: "Indian IT/cloud outsourcing rules — materiality, cloud computing annex, data localisation, exit strategy, concentration risk"
 
   # ── Tier 1A — Cryptography, key management, HSM, tokenisation ──────────
@@ -391,7 +374,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G10, G16]
+    also_in: [G10, G16, G20]
     notes: "BIS view on gen AI/LLMs in finance and payments — fraud detection, KYC, operational use cases, data governance"
 
   - id: g13-029

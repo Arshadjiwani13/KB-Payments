@@ -545,7 +545,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G11, G13]
+    also_in: [G11, G13, G18]
     notes: "Seven principles: governance, op-risk management, BCP, mapping interconnections, third-party, incident management, ICT/cyber"
 
   - id: g10-032
@@ -579,5 +579,5 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G16]
+    also_in: [G16, G20]
     notes: "Tests network analytics, ML and privacy-enhancing tech for payment-flow AML monitoring across institutions and borders (instant-payment relevant)"

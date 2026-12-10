@@ -125,7 +125,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10, G13]
+    also_in: [G10, G13, G18]
     notes: "Cyber guidance supplementing PFMI 17: governance, identification, protection, detection, response/recovery (2-hour RTO), testing"
 
   - id: g11-008
@@ -142,7 +142,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G18]
     notes: "Latest practical toolkit for FMIs implementing the 2016 cyber guidance and operational resilience expectations"
 
   - id: g11-009

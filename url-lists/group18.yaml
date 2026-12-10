@@ -1,0 +1,607 @@
+group: G18
+group_title: "Operational Resilience, Technology & Third-Party Risk"
+folder: G18-operational-resilience
+last_reviewed: "2026-12-10"
+# Central documents already held in other groups (not repeated here — see those manifests):
+#   G13: MAS Technology Risk Management Guidelines (2021), MAS Notices FSM-N05 / FSM-N06 (banks, TRM & cyber hygiene),
+#        MAS Guidelines on Outsourcing (Banks), MAS Guidelines on Business Continuity Management (2022),
+#        CBUAE Outsourcing Regulation for Banks, CBUAE/SCA/DFSA/FSRA Enabling Technologies Guidelines (2021),
+#        EU DORA Regulation (EU) 2022/2554, EBA Guidelines on ICT and security risk management,
+#        EBA Guidelines on third-party risk management (EBA/GL/2026/09, replaces the 2019 EBA outsourcing guidelines),
+#        FSB third-party risk toolkit (2023), RBI Master Directions on IT governance (2023) and IT outsourcing (2023).
+#   G10/G13: BCBS Principles for Operational Resilience (2021).
+#   G11/G13: CPMI-IOSCO Guidance on cyber resilience for FMIs (2016) and Cyber Resilience Toolkit (2026);
+#        G11: CPMI-IOSCO FMIs' reliance on third-party service providers (2026).
+#   G14: MAS Circular on FI incident reporting (MAS/TCRS/2025/08) and incident notification instructions;
+#        ESAs final RTS/ITS on major ICT-related incident reporting (JC 2024 33); ESAs 2025 major ICT incidents report.
+documents:
+
+  # ── Tier 1A — Singapore (MAS): operational risk, third-party risk, payment-sector TRM/cyber notices ──────
+
+  - id: g18-001
+    label: "MAS — Consultation Paper on Updated Guidelines on Operational Risk Management (P003-2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/consultation-paper-on-updated-guidelines-on-operational-risk-management.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Consultation Paper on Updated Guidelines on Operational Risk Management"
+    effective_date: "2026-03"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G10, G14]
+    notes: "Proposed replacement of the 2013 ORM guidelines; aligns with BCBS revised op-risk principles, incl. operational resilience, critical operations and BCM linkages (closed 20 Apr 2026)"
+
+  - id: g18-002
+    label: "MAS — Consultation Paper on Proposed Guidelines on Third-Party Risk Management (P004-2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/bd/2026/consultation-paper---tprmg.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Consultation Paper on Proposed Guidelines on Third-Party Risk Management"
+    effective_date: "2026-03"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Would supersede both MAS outsourcing guidelines and extend expectations to all third-party arrangements (register, due diligence, contracting, exit, concentration); final not yet issued at review date"
+
+  - id: g18-003
+    label: "MAS — Guidelines on Risk Management Practices: Operational Risk (2013, current until replaced)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas/resource/bd-regs/guidelines-on-risk-management-practices--operational-risk.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Guidelines on Risk Management Practices – Operational Risk"
+    effective_date: "2013"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Existing MAS baseline for the operational risk framework, BCM and outsourcing; to be replaced by the updated ORM guidelines consulted on in P003-2026"
+
+  - id: g18-004
+    label: "MAS — Guidelines on Outsourcing (Financial Institutions other than Banks) (updated Jan 2025)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing--financial-institutions-other-than-banks-updated.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Guidelines on Outsourcing (Financial Institutions other than Banks)"
+    effective_date: "2025-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Outsourcing expectations applying to payment service licensees and other non-bank FIs: materiality, due diligence, cloud, sub-contracting, BCM, audit and termination"
+
+  - id: g18-005
+    label: "MAS — Notice 658 on Management of Outsourced Relevant Services (banks, Dec 2023)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/bd/notice-658/mas-notice-658---4.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Management Of Outsourced Relevant Services"
+    effective_date: "2024-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Binding bank requirements for outsourced relevant services: register, notification to MAS, contractual clauses, audit and access rights, sub-contracting"
+
+  - id: g18-006
+    label: "MAS — Notice FSM-N13 on Technology Risk Management (DPS operators/settlement institutions, DPT service providers, 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n13/mas-notice-fsm-n13.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Notice on Technology Risk Management"
+    effective_date: "2024-05-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11, G13]
+    notes: "Payment-sector TRM notice under FSMA 2022 (replaced PSN05/PSOA-N05): critical system availability, recovery time objective, incident notification for designated payment systems"
+
+  - id: g18-007
+    label: "MAS — Notice FSM-N14 on Cyber Hygiene (payment services licensees and designated payment systems, 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n14/mas-notice-fsm-n14.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Notice on Cyber Hygiene"
+    effective_date: "2024-05-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Mandatory cyber hygiene controls (admin accounts, patching, security standards, network perimeter, malware, MFA) for all PSA licensees — replaced PSN06"
+
+  - id: g18-008
+    label: "MAS — Information Paper: Operational Risk Management – Management of Third Party Arrangements (Aug 2022)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1B"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/publications/monographs-or-information-paper/imd/2022/operational-risk-management---management-of-third-party-arrangements.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Management of Third Party Arrangements"
+    effective_date: "2022-08"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Thematic inspection findings and supervisory expectations on outsourcing and other third-party arrangements, incl. intragroup and cloud dependencies"
+
+  # ── Tier 1A — UAE (CBUAE) ────────────────────────────────────────────────
+
+  - id: g18-009
+    label: "CBUAE — Operational Risk Management Regulation (Circular 1/2026, effective 14 Sep 2026)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1A"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_7267_VER1.pdf"
+    alt_urls: ["https://rulebook.centralbank.ae/en/rulebook/operational-risk-management-regulation"]
+    type: pdf
+    expected_title: "Operational Risk Management Regulation"
+    effective_date: "2026-09-14"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G14]
+    notes: "Applies to all LFIs; replaces Circular 163/2018 ORR and standards. Standalone operational-resilience, BCM/DR testing, ICT & cyber risk, third-party/cloud and incident notification obligations"
+
+  # ── Tier 1A — EU: DORA level-2 RTS/ITS, CTPP oversight, TLPT ──────────────
+
+  - id: g18-010
+    label: "EU — Commission Delegated Regulation (EU) 2024/1774: RTS on ICT risk management framework (DORA)"
+    source: "European Commission / Official Journal of the EU"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/dc25b21e-328d-11ef-a61b-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "Commission Delegated Regulation (EU) 2024/1774"
+    effective_date: "2025-01-17"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Detailed ICT risk management tools, methods, processes and policies (security, access, encryption, ICT BCM, response & recovery) plus the simplified framework for small entities"
+
+  - id: g18-011
+    label: "EU — Commission Delegated Regulation (EU) 2024/1772: RTS on classification of ICT-related incidents and cyber threats (DORA)"
+    source: "European Commission / Official Journal of the EU"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/fa35ec94-328d-11ef-a61b-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "Commission Delegated Regulation (EU) 2024/1772"
+    effective_date: "2025-01-17"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Criteria and materiality thresholds (clients, duration, geographical spread, data losses, criticality, economic impact) that make an ICT incident 'major' and reportable"
+
+  - id: g18-012
+    label: "EU — Commission Delegated Regulation (EU) 2024/1773: RTS on contractual arrangements for ICT services supporting critical or important functions (DORA)"
+    source: "European Commission / Official Journal of the EU"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/67edcd9e-328d-11ef-a61b-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "Commission Delegated Regulation (EU) 2024/1773"
+    effective_date: "2025-01-17"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Required content of the ICT third-party policy: pre-contract due diligence, contractual terms, monitoring, exit strategies for ICT services supporting critical or important functions"
+
+  - id: g18-013
+    label: "EU — Commission Delegated Regulation (EU) 2025/532: RTS on subcontracting ICT services supporting critical or important functions (DORA)"
+    source: "European Commission / Official Journal of the EU"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/931c24dd-570a-11f0-a9d0-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "Commission Delegated Regulation (EU) 2025/532"
+    effective_date: "2025"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "What financial entities must assess and contract for when ICT providers subcontract services that support critical or important functions (chain risk, notification of material changes)"
+
+  - id: g18-014
+    label: "EU — Commission Implementing Regulation (EU) 2024/2956: ITS on standard templates for the register of information (DORA)"
+    source: "European Commission / Official Journal of the EU"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/504165c2-b050-11ef-acb1-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "Commission Implementing Regulation (EU) 2024/2956"
+    effective_date: "2024-12-22"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G16]
+    notes: "Templates for the register of all ICT third-party contractual arrangements — the data source used by ESAs to identify critical ICT third-party providers"
+
+  - id: g18-015
+    label: "EU — Commission Delegated Regulation (EU) 2024/1502: criteria for designating critical ICT third-party service providers (DORA)"
+    source: "European Commission / Official Journal of the EU"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/c4af9503-1e21-11ef-a251-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "Commission Delegated Regulation (EU) 2024/1502"
+    effective_date: "2024-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Quantitative and qualitative criteria (systemic impact, substitutability, reliance by G-SIIs) for CTPP designation under the DORA oversight framework"
+
+  - id: g18-016
+    label: "ESAs — List of designated critical ICT third-party service providers under DORA (Nov 2025)"
+    source: "European Supervisory Authorities (EBA, EIOPA, ESMA)"
+    regulator: ESAs
+    jurisdiction: EU
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.eba.europa.eu/sites/default/files/2025-11/e388451b-356b-408a-bbf2-b8e425865d75/List%20of%20designated%20CTPPs.pdf"
+    alt_urls: ["https://www.esma.europa.eu/sites/default/files/2025-11/List_of_designated_CTPPs.pdf"]
+    type: pdf
+    expected_title: "list of designated critical ICT third-party service providers"
+    effective_date: "2025-11-18"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "First CTPP list (19 providers incl. hyperscalers, FIS and other payment-relevant processors) now under direct ESA oversight — concentration-risk reference"
+
+  - id: g18-017
+    label: "EU — Commission Delegated Regulation (EU) 2025/1190: RTS on threat-led penetration testing (TLPT) (DORA)"
+    source: "European Commission / Official Journal of the EU"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/34cef789-4bdd-11f0-85ba-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: []
+    type: pdf
+    expected_title: "Commission Delegated Regulation (EU) 2025/1190"
+    effective_date: "2025-07-08"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Which entities must run TLPT, scope, threat intelligence and red-team requirements, purple teaming, use of internal testers and mutual recognition"
+
+  - id: g18-018
+    label: "ECB — TIBER-EU Framework (2025 update aligned with DORA TLPT)"
+    source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: framework
+    tier: "1B"
+    url: "https://www.ecb.europa.eu/pub/pdf/other/ecb.tiber_eu_framework_2025~b32eff9a10.en.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "How to implement the European framework for Threat Intelligence-Based Ethical Red teaming"
+    effective_date: "2025-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Operational playbook for intelligence-led red-team tests; a TIBER-EU test conducted per this version satisfies DORA TLPT requirements"
+
+  - id: g18-019
+    label: "ECB — Guide on outsourcing cloud services to cloud service providers (July 2025)"
+    source: "European Central Bank — Banking Supervision"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.supervisory_guides202507.en.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "ECB Guide on outsourcing cloud services to cloud service providers"
+    effective_date: "2025-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Supervisory good practice for cloud under DORA: governance, concentration, data security, resilience/DR testing, exit strategies for all cloud services"
+
+  # ── Tier 1A — UK: operational resilience, outsourcing, critical third parties, incident reporting ──
+
+  - id: g18-020
+    label: "PRA — SS1/21 Operational resilience: Impact tolerances for important business services (March 2022 update)"
+    source: "Bank of England — Prudential Regulation Authority"
+    regulator: PRA
+    jurisdiction: UK
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2021/ss121-march-22.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Operational resilience: Impact tolerances for important business services"
+    effective_date: "2022-03-31"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Core UK model: identify important business services, set impact tolerances, map resources, scenario-test severe but plausible disruptions; full compliance required by March 2025"
+
+  - id: g18-021
+    label: "FCA — PS21/3 Building operational resilience: feedback and final rules (March 2021)"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: UK
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.fca.org.uk/publication/policy/ps21-3-operational-resilience.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Building operational resilience"
+    effective_date: "2022-03-31"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "FCA rules (SYSC 15A) applying the resilience framework to payment and e-money institutions too: important business services, impact tolerances, mapping, testing, self-assessment, communications"
+
+  - id: g18-022
+    label: "PRA — SS2/21 Outsourcing and third party risk management (March 2026 update, effective 18 March 2027)"
+    source: "Bank of England — Prudential Regulation Authority"
+    regulator: PRA
+    jurisdiction: UK
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2026/ss221-march-2026-update.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Outsourcing and third party risk management"
+    effective_date: "2027-03-18"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Materiality, due diligence, contracts, data/cloud, sub-outsourcing, business continuity and exit planning; 2026 update adds material third-party arrangement notifications (PS7/26)"
+
+  - id: g18-023
+    label: "PRA/FCA — PS16/24 Operational resilience: Critical third parties to the UK financial sector (Nov 2024)"
+    source: "Bank of England, PRA and FCA"
+    regulator: PRA
+    jurisdiction: UK
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/policy-statement/2024/november/ps16-24-operational-resilience-critical-third-parties-to-the-uk-financial-sector.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Critical third parties to the UK financial sector"
+    effective_date: "2025-01-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Final rules for HMT-designated CTPs: fundamental rules, operational risk and resilience requirements, incident notification, scenario testing and information sharing with customer firms"
+
+  - id: g18-024
+    label: "FCA — PS26/2 Operational incident and third party reporting (March 2026, effective March 2027)"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: UK
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.fca.org.uk/publication/policy/ps26-2.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Operational Incident and Third Party Reporting"
+    effective_date: "2027-03-18"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Harmonised FCA/PRA (PS7/26) regime: incident thresholds, initial/intermediate/final reports, material third-party arrangement register and notifications; aligned to FSB FIRE"
+
+  # ── Tier 1C — India (RBI) ────────────────────────────────────────────────
+
+  - id: g18-025
+    label: "RBI — Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank PSOs (consolidated Nov 2026)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF"
+    alt_urls: []
+    type: pdf
+    expected_title: "Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators"
+    effective_date: "2026-11-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G13]
+    notes: "Consolidates the July 2024 directions: board IS policy, cyber crisis plan, cloud and API security, incident reporting, mobile/card/PPI payment controls; phased deadlines by PSO size"
+
+  # ── Tier 0/1B — Global standards (BCBS, FSB, BIS FSI) ─────────────────────
+
+  - id: g18-026
+    label: "BCBS — Revisions to the Principles for the Sound Management of Operational Risk (March 2021)"
+    source: "Bank for International Settlements — Basel Committee on Banking Supervision"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "0"
+    url: "https://www.bis.org/publications/202103-guidelines-revisions-principles-sound-management-operational-risk.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Revisions to the Principles for the Sound Management of Operational Risk"
+    effective_date: "2021-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "12 principles incl. ICT risk, change management, business continuity and disclosure — the op-risk foundation beneath the operational resilience principles (G10)"
+
+  - id: g18-027
+    label: "BCBS — Principles for the sound management of third-party risk (December 2025)"
+    source: "Bank for International Settlements — Basel Committee on Banking Supervision"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "0"
+    url: "https://www.bis.org/publications/202512-guidelines-principles-sound-management-third-party-risk.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Principles for the sound management of third-party risk"
+    effective_date: "2025-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Replaces the 2005 Joint Forum outsourcing paper: full lifecycle TPRM (risk assessment, due diligence, contracting, onboarding, monitoring, termination), supply-chain and concentration risk"
+
+  - id: g18-028
+    label: "FSB — Format for Incident Reporting Exchange (FIRE): Final report (April 2025)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.fsb.org/uploads/P150425-1.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Format for Incident Reporting Exchange (FIRE)"
+    effective_date: "2025-04-15"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Common data elements and phases for operational/cyber incident reports to authorities (XBRL taxonomy v1.0.1); basis for UK PS26/2 and other national regimes"
+
+  - id: g18-029
+    label: "FSB — Recommendations to Achieve Greater Convergence in Cyber Incident Reporting: Final Report (April 2023)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.fsb.org/uploads/P130423-1.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Recommendations to Achieve Greater Convergence in Cyber Incident Reporting"
+    effective_date: "2023-04-13"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "16 recommendations on incident reporting criteria, timelines, common terminology (Cyber Lexicon) and supervisory information sharing; precursor of FIRE"
+
+  - id: g18-030
+    label: "BIS FSI Insights No 53 — Managing cloud risk: oversight of critical cloud service providers in the financial sector (Nov 2023)"
+    source: "Bank for International Settlements — Financial Stability Institute"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/fsi-insight-53-managing-cloud-risk-some-considerations-oversight-critical-cloud-service-providers-financial-sector.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Managing cloud risk"
+    effective_date: "2023-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Cloud concentration and systemic risk; compares direct-oversight regimes for critical CSPs (DORA CTPP, UK CTP) with indirect oversight via regulated firms"
+
+  # ── Tier 1A/1B — United States ───────────────────────────────────────────
+
+  - id: g18-031
+    label: "Fed/FDIC/OCC — Interagency Guidance on Third-Party Relationships: Risk Management (June 2023)"
+    source: "Board of Governors of the Federal Reserve System, FDIC, OCC"
+    regulator: FED
+    jurisdiction: US
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.federalreserve.gov/supervisionreg/srletters/SR2304a1.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Interagency Guidance on Third-Party Relationships: Risk Management"
+    effective_date: "2023-06-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "US lifecycle TPRM expectations for banking organisations (planning, due diligence, contracts, oversight, termination) — relevant to BaaS, processor and fintech partnerships"
+
+  - id: g18-032
+    label: "NIST — The NIST Cybersecurity Framework (CSF) 2.0 (Feb 2024)"
+    source: "National Institute of Standards and Technology"
+    regulator: NIST
+    jurisdiction: US
+    doc_type: framework
+    tier: "1B"
+    url: "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "The NIST Cybersecurity Framework (CSF) 2.0"
+    effective_date: "2024-02-26"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Govern/Identify/Protect/Detect/Respond/Recover functions incl. cyber supply-chain risk management; common control taxonomy referenced by many FS cyber regimes"
