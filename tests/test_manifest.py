@@ -15,8 +15,8 @@ def _write(tmp_path: Path, body: str) -> Path:
     return p
 
 
-def test_taxonomy_has_16_groups():
-    assert [g for g in GROUPS] == [f"G{i:02d}" for i in range(1, 17)]
+def test_taxonomy_has_21_groups():
+    assert [g for g in GROUPS] == [f"G{i:02d}" for i in range(1, 22)]
 
 
 def test_valid_entry(tmp_path):

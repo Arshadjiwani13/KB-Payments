@@ -1,4 +1,4 @@
-"""The 16-group taxonomy, loaded from taxonomy.yaml (single source of truth)."""
+"""The payments taxonomy, loaded from taxonomy.yaml (single source of truth)."""
 
 from __future__ import annotations
 

@@ -1,7 +1,9 @@
-# Canonical 16-group payments taxonomy (v5, 6 layers).
+# Canonical 21-group payments taxonomy (v6, 7 layers).
+# v6 adds G17–G21 to cover the Harada-map topics (licensing & conduct, operational resilience,
+# merchant acquiring performance, AI & agentic payments, strategy & market intelligence).
 # Single source of truth: read by main.py (kb_builder) and discover.py.
 # Edit here only; README tables are generated from this file.
-version: v5
+version: v6
 layers:
   1: Payment rails & instruments
   2: Standards, digital & open banking
@@ -9,6 +11,7 @@ layers:
   4: Technology & operations
   5: User experience & channels
   6: Data, analytics & reporting
+  7: Strategy, product & market intelligence
 groups:
 - id: G01
   layer: 1
@@ -137,3 +140,48 @@ groups:
   subtopics: Payments Data Platform (PDP) · MI reports · regulatory data (RFD) · regulatory reporting frameworks
     · payment data warehouse & governance · payment activity tracking · reconciliation engine · Payments inquiry
     API · analytics · KPIs · BI dashboards · transaction monitoring data · CCAR/DFAST · Basel III reporting
+- id: G17
+  layer: 3
+  folder: G17-licensing-conduct
+  title: Payments Licensing, Safeguarding, Conduct & Consumer Protection
+  schemes: MAS PSA, CBUAE RPSCS/SVF, EU PSD3/PSR/EMD2, UK PSRs/EMRs, RBI PSS Act/PA rules, Reg E, data protection
+  subtopics: licence map by market & activity · MAS Payment Services Act & notices · CBUAE Retail Payment Services
+    & Card Schemes Regulation · CBUAE Stored Value Facilities · payment token services · EU PSD3/PSR · EMD2 · UK
+    PSRs 2017 / EMRs 2011 · safeguarding of customer funds · RBI PSS Act & payment aggregator rules · US money transmitter
+    & Regulation E · consumer duty · APP scam reimbursement · dispute & reimbursement journeys · E-Payments User
+    Protection · complaint handling · privacy & data protection (GDPR, PDPA, UAE PDPL, DPDP Act)
+- id: G18
+  layer: 4
+  folder: G18-operational-resilience
+  title: Operational Resilience, Technology & Third-Party Risk
+  schemes: DORA, MAS TRM/BCM, MAS outsourcing, CBUAE operational resilience, RBI IT/outsourcing, UK op resilience
+  subtopics: important business services · impact tolerances · scenario testing · incident management & reporting
+    · outage communication · business continuity · ICT risk management · cloud & third-party/outsourcing risk · concentration
+    risk · cyber resilience · technology risk management · resilience testing (TLPT) · critical third parties · BIS
+    principles for operational resilience
+- id: G19
+  layer: 5
+  folder: G19-acquiring-performance
+  title: Merchant Acquiring, Checkout Performance & Payment Orchestration
+  schemes: authorization rates, decline codes, network tokens, payment orchestration, payouts, refunds, disputes
+  subtopics: authorization vs checkout conversion · decline reason codes & retries · issuer/BIN segmentation · smart
+    routing & orchestration · network tokenization uplift · account updater · merchant onboarding & underwriting · reserves
+    & payout deductions · settlement & payout timing · refunds & reversals · chargeback/dispute rules · fraud vs false
+    declines · processor SLAs · idempotent payment APIs & safe retries · payment status models
+- id: G20
+  layer: 2
+  folder: G20-ai-agentic-payments
+  title: AI in Payments & Agentic Commerce
+  schemes: Agent Payments Protocol (AP2), Agentic Commerce Protocol, Visa Intelligent Commerce, Mastercard Agent Pay, MAS/EU AI rules
+  subtopics: delegated / agent-initiated payments · agent authentication & mandates · tokenised agent credentials ·
+    agentic commerce protocols · AI for fraud & AML detection · AI exception triage · model risk management · MAS FEAT
+    & AI risk management guidelines · EU AI Act · FSB/BIS AI in finance · explainability · responsible AI
+- id: G21
+  layer: 7
+  folder: G21-strategy-market-intelligence
+  title: Payments Strategy, Market Intelligence & Product Craft
+  schemes: industry reports, annual reports, payment statistics, remittance prices, product strategy references
+  subtopics: global payments revenue pools · market sizing · market ranking by demand & right to win · competitor teardowns
+    (Adyen, Stripe, Wise, Visa, Mastercard, PayPal, Airwallex) · annual reports & shareholder letters · central-bank
+    payment statistics · digital payment adoption (Global Findex) · transaction-banking P&L · build/buy/partner ·
+    product strategy, discovery & prioritisation references · payments product KPIs
