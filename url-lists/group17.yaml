@@ -1,0 +1,680 @@
+group: G17
+group_title: "Payments Licensing, Safeguarding, Conduct & Consumer Protection"
+folder: G17-licensing-conduct
+last_reviewed: "2026-12-10"
+# Central documents already held in other groups (not repeated here):
+#   G11 — Singapore Payment Services Act 2019 (SSO); CBUAE Retail Payment Systems Regulation; RBI PSS Act 2007
+#   G04/G16 — CBUAE Retail Payment Services and Card Schemes Regulation (Circular 15/2021)
+#   G08 — CBUAE Payment Token Services Regulation (2024); MAS stablecoin consultations; MiCA; GENIUS Act;
+#         BIS FSI Insights 33 (regulating digital payment services and e-money)
+#   G09 — PSD2; Council PSD3 / PSR final compromise texts (ST 8222/26, ST 8221/26, Apr 2026)
+#   G10 — MAS E-Payments User Protection Guidelines; MAS/IMDA Shared Responsibility Framework; MAS PSN01;
+#         UK PSR PS25/5 APP scams reimbursement
+#   G15 — CBUAE Consumer Protection Regulation & Standards; FCA PS22/9 Consumer Duty rules; OECD/G20 FCP principles;
+#         World Bank Good Practices for Financial Consumer Protection (2017)
+#   G16 — Singapore PDPA 2012; UAE data protection overview (u.ae); India DPDP Act 2023
+documents:
+
+  # ── Tier 0 — Global context: PSP licensing and consumer protection principles ──
+
+  - id: g17-001
+    label: "FSB — Recommendations for Regulating and Supervising Bank and Non-bank PSPs Offering Cross-border Payment Services (Dec 2024)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "0"
+    url: "https://www.fsb.org/uploads/P121224-2.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Regulating and Supervising Bank and Non-bank Payment Service Providers"
+    effective_date: "2024-12-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05, G10]
+    notes: "G20 roadmap recommendations for same-activity/same-risk licensing, supervision and safeguarding of non-bank PSPs in cross-border payments"
+
+  - id: g17-002
+    label: "World Bank — Financial Consumer Protection and Fintech: New Manifestations of Consumer Risks and Emerging Regulatory Approaches (2022)"
+    source: "World Bank / IFC — Fintech and the Future of Finance"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://documents1.worldbank.org/curated/en/099735204212299868/pdf/P17300605103480e90baef084f653576421.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Financial Consumer Protection and Fintech"
+    effective_date: "2022"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Consumer risks in e-money and digital payments (fraud, business failure, safeguarding of funds, disclosure) and regulatory responses"
+
+  - id: g17-003
+    label: "World Bank — The Global State of Financial Inclusion & Consumer Protection (2023)"
+    source: "World Bank"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://documents1.worldbank.org/curated/en/099013124180517721/pdf/P16239315d0da60591bd9c1b6325ce5c6ef.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "The Global State of Financial Inclusion & Consumer Protection"
+    effective_date: "2023"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12, G15]
+    notes: "Global survey of FCP regimes: complaint handling, disclosure, licensing of non-bank and DFS providers, supervisory practice"
+
+  # ── Tier 1A — Singapore (MAS) ──────────────────────────────────────────────
+
+  - id: g17-004
+    label: "MAS — Guidelines on Licensing for Payment Service Providers [PS-G01] (last revised 30 Nov 2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g01-guidelines-on-licensing-for-payment-service-providers/guidelines-on-licensing-for-payment-service-providers-psg01-wef-30-november-2026.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Guidelines on Licensing for Payment Service Providers"
+    effective_date: "2026-11-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Licence map for the 7 PSA payment services: money-changing, SPI and MPI licences, admission criteria, base capital, security, application process"
+
+  - id: g17-005
+    label: "MAS — Payment Services Regulations 2019 (Singapore Statutes Online, current version)"
+    source: "Attorney-General's Chambers Singapore / Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1A"
+    url: "https://sso.agc.gov.sg/SL/PSA2019-S810-2019"
+    alt_urls: []
+    type: html
+    expected_title: "Payment Services Regulations 2019"
+    effective_date: "2025-12-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Subsidiary legislation under the PSA: safeguarding methods for relevant money (trust account, guarantee, insurance), security deposits, e-money caps, licence conditions"
+
+  - id: g17-006
+    label: "MAS — Notice PSN07 on Conduct (amended 2 Apr 2024, effective 4 Oct 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/pso/psn07-notice-on-conduct/notice-psn07.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Notice on Conduct"
+    effective_date: "2024-10-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Business conduct obligations for licensees incl. safeguarding of DPT customer assets, segregation, statutory trust and reconciliation"
+
+  - id: g17-007
+    label: "MAS — Notice PSN08 on Disclosures and Communications (amended 2 Apr 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/pso/psn08-notice-on-disclosures-and-communications/psn08---phase-2.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Notice on Disclosures and Communications"
+    effective_date: "2024-04-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Mandatory customer disclosures by payment licensees: not-a-bank statements, safeguarding status of funds, DPT risk warnings"
+
+  - id: g17-008
+    label: "MAS — Guidelines on Consumer Protection Safeguards by DPT Service Providers [PS-G03] (revised 19 Sep 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g03-guidelines-on-consumer-protection-measures-by-digital-payment-token-service-providers/guidelines-on-provision-of-consumer-protection-safeguards-by-digital-payment-token-service-providers.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Consumer Protection Safeguards by Digital Payment Token Service Providers"
+    effective_date: "2024-09-19"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "DPT-service measures: retail customer access/knowledge assessment, segregation and custody of customer assets, conflicts of interest, business conduct"
+
+  - id: g17-009
+    label: "MAS — Guidelines on Provision of Digital Payment Token Services to the Public [PS-G02] (2022)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/ps-g02-guidelines-on-provision-of-digital-payment-token-services-to-the-public/guidelines-on-provision-of-digital-payment-token-services-to-the-public-ps-g02.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Guidelines on Provision of Digital Payment Token Services to the Public"
+    effective_date: "2022-01-17"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Restricts marketing of DPT services to the general public in Singapore (public transport, social media, ATMs)"
+
+  - id: g17-010
+    label: "MAS — Circular on Anti-scam Measures by MPIs Issuing Personal Payment Accounts containing E-money (Oct 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/circulars/pd/circular-on-anti-scam-measures/circular-on-anti-scam-measures-by-major-payment-institutions-issuing-e-wallets.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Anti-scam measures by major payment institutions"
+    effective_date: "2024-10-25"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G15]
+    notes: "Conditions for e-wallet stock/flow caps of S$30k/S$100k: default limits, cooling-off, real-time alerts, kill switch; attestation to MAS"
+
+  - id: g17-011
+    label: "MAS — Consultation Paper P017-2026 on Expanding FIDReC Membership to Payment Service Providers (Oct 2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: framework
+    tier: "1B"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2026/oct2026_consultation-paper-on-expanding-fidrec-membership-to-psps/16oct2026_consultation-paper-on-expanding-fidrec-membership-to-psps.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Expanding FIDReC Membership to Payment Service Providers"
+    effective_date: "2026-10-16"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Proposes mandatory FIDReC (financial ombudsman) membership for MPIs and SPIs — external dispute resolution for payment complaints; comments closed 30 Nov 2026"
+
+  # ── Tier 1A — UAE (CBUAE, ADGM) ───────────────────────────────────────────
+
+  - id: g17-012
+    label: "CBUAE — Stored Value Facilities (SVF) Regulation (Circular 6/2020)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1A"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1531_VER1.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Stored Value Facilities (SVF) Regulation"
+    effective_date: "2020-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Licensing of SVF issuers (wallets, prepaid), capital, float safeguarding in escrow, redemption, wallet limits, consumer protection; replaced 2017 SVEPS"
+
+  - id: g17-013
+    label: "UAE — Federal Decree-Law No. 6 of 2025 regarding the Central Bank, Regulation of Financial Institutions and Activities, and Insurance Business"
+    source: "UAE Legislation portal"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.uaelegislation.gov.ae/en/legislations/3284/download"
+    alt_urls: []
+    type: pdf
+    expected_title: "Regarding the Central Bank, Regulation of Financial Institutions and Activities"
+    effective_date: "2025-09-16"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G11]
+    notes: "New CBUAE law replacing Decretal Federal Law 14/2018: licensed financial activities (incl. payment services, SVF, virtual-asset payments), enforcement, consumer protection; transition to 16 Sep 2026. Cloudflare 403 to scripts — URL confirmed via search; drop file in _manual/"
+
+  - id: g17-014
+    label: "UAE — Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL)"
+    source: "UAE Legislation portal"
+    regulator: UAE-DO
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1A"
+    url: "https://uaelegislation.gov.ae/en/legislations/1972/download"
+    alt_urls: []
+    type: pdf
+    expected_title: "Protection of Personal Data"
+    effective_date: "2022-01-02"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G16]
+    notes: "Federal data protection law (consent, data-subject rights, breach notification, cross-border transfer); not applicable in DIFC/ADGM. Cloudflare 403 to scripts — overview page is in G16"
+
+  - id: g17-015
+    label: "ADGM FSRA — Enhancements to the regulatory framework for Providing Money Services (Nov 2020)"
+    source: "Abu Dhabi Global Market — Financial Services Regulatory Authority"
+    regulator: FSRA
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.adgm.com/media/announcements/fsra-introduces-enhancements-to-the-regulatory-framework-for-providing-money-services"
+    alt_urls: []
+    type: html
+    expected_title: "FSRA introduces enhancements to the regulatory framework for Providing Money Services"
+    effective_date: "2020-11-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "ADGM free-zone regime: payment accounts and stored-value issuance as Providing Money Services, new COBS conduct and safeguarding rules, risk-based capital"
+
+  # ── Tier 1A — European Union ──────────────────────────────────────────────
+
+  - id: g17-016
+    label: "EU — Directive 2009/110/EC on electronic money institutions (EMD2, as adopted)"
+    source: "Official Journal of the EU (via legislation.gov.uk EU-exit archive)"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.legislation.gov.uk/eudr/2009/110/pdfs/eudr_20090110_adopted_en.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Directive 2009/110/EC electronic money institutions"
+    effective_date: "2009-09-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "E-money issuance, EMI authorisation, initial capital EUR 350k, safeguarding by reference to PSD2, redeemability at par; to be merged into PSD3"
+
+  - id: g17-017
+    label: "EBA — Guidelines on authorisation and registration under PSD2 (EBA/GL/2017/09, final report)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.eba.europa.eu/sites/default/files/documents/10180/1904583/f0e94433-f59b-4c24-9cec-2d6a2277b62c/Final%20Guidelines%20on%20Authorisations%20of%20Payment%20Institutions%20%28EBA-GL-2017-09%29.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "information to be provided for the authorisation of payment institutions and e-money institutions"
+    effective_date: "2018-01-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "Application content for PI/EMI authorisation and AISP registration: programme of operations, business plan, safeguarding measures, governance, security policy"
+
+  - id: g17-018
+    label: "EBA — Follow-up peer review report on authorisation under PSD2 (EBA/REP/2025/39, Dec 2025)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: report
+    tier: "1B"
+    url: "https://www.eba.europa.eu/sites/default/files/2025-12/31b327d1-09ef-4ede-a5ec-40ea833fca4d/Follow-up%20peer%20review%20report%20on%20authorisations%20under%20PSD2.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Peer review follow-up report on authorisation under PSD2"
+    effective_date: "2025-12-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Supervisory convergence on PI/EMI authorisation 2022-2024: local substance, governance, internal control, AML/CFT; follow-up to EBA/REP/2023/01"
+
+  - id: g17-019
+    label: "EBA/ESAs — Joint Committee Guidelines on complaints-handling extended to PIs and EMIs (JC 2018 35)"
+    source: "European Banking Authority — Joint Committee of the ESAs"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.eba.europa.eu/sites/default/files/documents/10180/2298559/b71d60e8-1ee2-4baa-844d-26760f11c80d/Extension%20of%20the%20Joint%20Committee%20Guidelines%20on%20complaints-handling%20%28JC%202018%2035%29.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Joint Committee Guidelines on complaints-handling"
+    effective_date: "2018-07-31"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Complaints-management policy, function, registration, reporting and internal follow-up, applied to payment and e-money institutions under PSD2"
+
+  - id: g17-020
+    label: "EU — Regulation (EU) 2016/679 General Data Protection Regulation (GDPR, as adopted)"
+    source: "Official Journal of the EU (via legislation.gov.uk EU-exit archive)"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.legislation.gov.uk/eur/2016/679/pdfs/eur_20160679_adopted_en.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "General Data Protection Regulation"
+    effective_date: "2018-05-25"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09, G16]
+    notes: "Lawful basis, data-subject rights, DPIA, breach notification and transfers for payment data; interplay with PSD2/PSD3 explicit consent"
+
+  # ── Tier 1A — United Kingdom ──────────────────────────────────────────────
+
+  - id: g17-021
+    label: "UK — The Payment Services Regulations 2017 (SI 2017/752, as made)"
+    source: "legislation.gov.uk"
+    regulator: HMT
+    jurisdiction: UK
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.legislation.gov.uk/uksi/2017/752/pdfs/uksi_20170752_en.pdf"
+    alt_urls: ["https://www.legislation.gov.uk/uksi/2017/752/contents"]
+    type: pdf
+    expected_title: "The Payment Services Regulations 2017"
+    effective_date: "2018-01-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09, G10]
+    notes: "UK PSRs: authorisation/registration of PIs, safeguarding (reg. 23), conduct of business, unauthorised transactions and refunds; revised text on the contents page"
+
+  - id: g17-022
+    label: "UK — The Electronic Money Regulations 2011 (SI 2011/99, as made)"
+    source: "legislation.gov.uk"
+    regulator: HMT
+    jurisdiction: UK
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.legislation.gov.uk/uksi/2011/99/pdfs/uksi_20110099_en.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "The Electronic Money Regulations 2011"
+    effective_date: "2011-04-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "UK EMI authorisation, capital, safeguarding (reg. 20-24), redemption; revised text at legislation.gov.uk/uksi/2011/99/contents"
+
+  - id: g17-023
+    label: "FCA — Payment Services and Electronic Money: Our Approach (version 8, May 2026)"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: UK
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.fca.org.uk/publication/finalised-guidance/payment-services-electronic-money-approach.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Payment Services and Electronic Money – Our Approach"
+    effective_date: "2026-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09, G10]
+    notes: "FCA's guide to PSRs/EMRs: perimeter, authorisation, capital, safeguarding (aligned to CASS 15), conduct, complaints, reporting"
+
+  - id: g17-024
+    label: "FCA — PS25/12 Changes to the safeguarding regime for payments and e-money firms (Aug 2025)"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: UK
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.fca.org.uk/publication/policy/ps25-12.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Changes to the safeguarding regime for payments and e-money firms"
+    effective_date: "2026-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Interim CASS 15 rules: daily reconciliation, monthly safeguarding returns, annual safeguarding audit, resolution packs; follows CP24/20"
+
+  - id: g17-025
+    label: "FCA — FG22/5 Final non-Handbook Guidance for firms on the Consumer Duty (July 2022)"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: UK
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.fca.org.uk/publication/finalised-guidance/fg22-5.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Final non-Handbook Guidance for firms on the Consumer Duty"
+    effective_date: "2023-07-31"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "How to meet the Consumer Duty outcomes (products, price/value, understanding, support) — applies to PIs and EMIs; rules (PS22/9) are in G15"
+
+  # ── Tier 1A — India (RBI, MeitY) ──────────────────────────────────────────
+
+  - id: g17-026
+    label: "RBI — Master Direction on Regulation of Payment Aggregators (Sep 2025, updated 11 Nov 2026)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896"
+    alt_urls: []
+    type: html
+    expected_title: "Master Direction on Regulation of Payment Aggregator"
+    effective_date: "2025-09-15"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G05]
+    notes: "Consolidated PA-Online, PA-Physical and PA-Cross Border rules: authorisation, net worth, escrow safeguarding, merchant due diligence, dispute management"
+
+  - id: g17-027
+    label: "RBI — Master Directions on Prepaid Payment Instruments (PPIs) (updated 30 Sep 2026)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156"
+    alt_urls: []
+    type: html
+    expected_title: "Master Directions on Prepaid Payment Instruments"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Wallet/PPI licensing, net worth, escrow of outstanding balances, KYC tiers, interoperability, customer protection and limited liability for PPI holders"
+
+  - id: g17-028
+    label: "RBI — (Commercial Banks – Responsible Business Conduct) Directions, 2025 (updated 1 Oct 2026)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+    alt_urls: []
+    type: html
+    expected_title: "Responsible Business Conduct) Directions, 2025"
+    effective_date: "2026-10-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G15]
+    notes: "Consolidated conduct rules incl. limiting customer liability in unauthorised electronic banking transactions (rewritten by Third Amendment, from 1 Jul 2026), grievance redress"
+
+  - id: g17-029
+    label: "RBI — Harmonisation of TAT and customer compensation for failed transactions using authorised payment systems (2019)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1B"
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693&Mode=0"
+    alt_urls: []
+    type: html
+    expected_title: "Harmonisation of Turn Around Time (TAT) and customer compensation"
+    effective_date: "2019-10-15"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02, G04]
+    notes: "Reversal TATs and automatic Rs 100/day compensation for failed UPI, IMPS, card, ATM, PPI transactions — the Indian dispute/reimbursement journey baseline"
+
+  - id: g17-030
+    label: "India — Digital Personal Data Protection Rules, 2025 (G.S.R. 846(E), 13 Nov 2025)"
+    source: "Ministry of Electronics and Information Technology (Gazette of India; third-party mirror)"
+    regulator: MEITY
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.dpdpa.com/DPDP_Rules_2025_English_only.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Digital Personal Data Protection Rules, 2025"
+    effective_date: "2025-11-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G16]
+    notes: "Gazette text (unofficial mirror; meity.gov.in page is JS-only): notice and consent, consent managers, security safeguards, breach intimation; phased to May 2027. Act itself is in G16"
+
+  # ── Tier 1A — United States ───────────────────────────────────────────────
+
+  - id: g17-031
+    label: "CFPB — 12 CFR Part 1005 Electronic Fund Transfers (Regulation E) with official interpretations"
+    source: "Consumer Financial Protection Bureau"
+    regulator: CFPB
+    jurisdiction: US
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.consumerfinance.gov/rules-policy/regulations/1005/"
+    alt_urls: []
+    type: html
+    expected_title: "12 CFR Part 1005 - Electronic Fund Transfers (Regulation E)"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G05, G10]
+    notes: "US consumer EFT rules: disclosures, consumer liability caps for unauthorised EFTs, error resolution timelines, prepaid accounts and remittance transfer rule"
+
+  - id: g17-032
+    label: "CFPB — Electronic Fund Transfers FAQs (Regulation E compliance)"
+    source: "Consumer Financial Protection Bureau"
+    regulator: CFPB
+    jurisdiction: US
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.consumerfinance.gov/compliance/compliance-resources/deposit-accounts-resources/electronic-fund-transfers/electronic-fund-transfers-faqs/"
+    alt_urls: []
+    type: html
+    expected_title: "Electronic Fund Transfers FAQs"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "CFPB staff FAQs on Reg E coverage, unauthorised EFTs (incl. fraud-induced transfers), error resolution and P2P payments"
+
+  - id: g17-033
+    label: "CSBS — Model Money Transmission Modernization Act (MTMA)"
+    source: "Conference of State Bank Supervisors"
+    regulator: CSBS
+    jurisdiction: US
+    doc_type: framework
+    tier: "1A"
+    url: "https://www.csbs.org/sites/default/files/2023-08/CSBS%20Money%20Transmission%20Modernization%20Act.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Model Money Transmission Modernization Act"
+    effective_date: "2021"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05, G08]
+    notes: "Single nationwide standard for state money transmitter licensing: net worth, surety bond, permissible investments (safeguarding), control changes, agents"
+
+  - id: g17-034
+    label: "FinCEN — Money Services Businesses (MSB registration and BSA obligations)"
+    source: "Financial Crimes Enforcement Network"
+    regulator: FINCEN
+    jurisdiction: US
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.fincen.gov/money-services-businesses"
+    alt_urls: []
+    type: html
+    expected_title: "Money Services Businesses"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Federal MSB definition, registration (FinCEN Form 107), AML programme and reporting duties that sit alongside state money transmitter licences"
+
+  # ── Tier 1C — Qatar ───────────────────────────────────────────────────────
+
+  - id: g17-035
+    label: "QCB — Payment Services Regulations (Circular 23/2021)"
+    source: "Qatar Central Bank"
+    regulator: QCB
+    jurisdiction: QA
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.qcb.gov.qa/en/Pages/default.aspx"
+    alt_urls: []
+    type: html
+    expected_title: "Payment Services Regulations"
+    effective_date: "2021-09-15"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G02, G04]
+    notes: "QCB PSP licensing categories, capital, safeguarding and data-localisation rules (updated PSP business rules reported May 2024); qcb.gov.qa fails TLS verification — landing page only, drop text in _manual/"
+
+  - id: g17-036
+    label: "Al Tamimi & Company — Qatar Central Bank issues the Payment Services Regulations"
+    source: "Al Tamimi & Company"
+    regulator: QCB
+    jurisdiction: QA
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.tamimi.com/news/qatar-central-bank-issues-the-payment-services-regulations"
+    alt_urls: []
+    type: html
+    expected_title: "Qatar Central Bank Issues the Payment Services Regulations"
+    effective_date: "2021"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Open summary of QCB Circular 23/2021: licensable payment services, licence requirements and timelines — substitute while QCB site is unreachable"

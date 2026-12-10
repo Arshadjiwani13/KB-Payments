@@ -301,7 +301,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G02]
+    also_in: [G02, G17]
     notes: "Consolidates PS23/3, PS23/4 and later changes: mandatory 50:50 sending/receiving PSP reimbursement of APP fraud on Faster Payments/CHAPS since 7 Oct 2024"
 
   - id: g10-018
@@ -335,7 +335,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G02, G15]
+    also_in: [G02, G15, G17]
     notes: "Singapore phishing-scam loss-sharing waterfall between FIs and telcos; duties on cooling-off, alerts, kill switch, fraud surveillance"
 
   - id: g10-020
@@ -352,7 +352,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G02, G04, G15]
+    also_in: [G02, G04, G15, G17]
     notes: "Liability allocation for unauthorised/erroneous e-payments, transaction notifications and FI duties; companion to the SRF"
 
   # ── Tier 1C — AML/CFT rules for payment providers (SG, AE, SA, IN) ──

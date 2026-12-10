@@ -367,7 +367,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G02]
+    also_in: [G02, G17]
     notes: "Part 3 empowers MAS to designate and regulate payment systems (successor to the Payment Systems (Oversight) Act)"
 
   - id: g11-022
@@ -401,7 +401,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G02]
+    also_in: [G02, G17]
     notes: "Licensing, designation and oversight of retail payment systems (incl. systemically important ones) in the UAE (bilingual EN/AR)"
 
   - id: g11-025
@@ -435,7 +435,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G02]
+    also_in: [G02, G17]
     notes: "Statutory basis for RBI authorisation, regulation and oversight of payment systems and settlement finality (full text HTML; rbidocs PDF WAF-blocked)"
 
   # ── Tier 2 — Assessments ─────────────────────────────────────────────

@@ -389,7 +389,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G09]
+    also_in: [G09, G17]
     notes: "Official consolidated PDPA text: consent, purpose limitation, breach notification, data portability"
 
   - id: g16-027
@@ -406,7 +406,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: []
+    also_in: [G17]
     notes: "Regulator overview of PDPA obligations relevant to payment data platforms"
 
   - id: g16-028
@@ -423,7 +423,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G09]
+    also_in: [G09, G17]
     notes: "Overview of UAE PDPL plus DIFC/ADGM regimes; uaelegislation.gov.ae full text is Cloudflare-blocked here"
 
   - id: g16-029
@@ -440,5 +440,5 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G09]
+    also_in: [G09, G17]
     notes: "India DPDP Act — consent, data fiduciary duties, cross-border transfer; applies to payment data analytics"

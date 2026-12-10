@@ -198,7 +198,7 @@ documents:
     status: in-force
     licence: public
     access: blocked
-    also_in: [G10]
+    also_in: [G10, G17]
     notes: "Updated global FCP principles incl. digitalisation, scams, access and inclusion; oecd.org returns Cloudflare 403 here"
 
   - id: g15-018
@@ -215,7 +215,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G17]
     notes: "Replaces dead WB brief: disclosure, fair treatment, redress, data protection incl. retail payment services chapter"
 
   # ── Accessibility ────────────────────────────────────────────────────
@@ -287,7 +287,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G17]
     notes: "UAE consumer protection regulation for LFIs (disclosure, fair treatment, complaints, data protection)"
 
   - id: g15-025
@@ -304,7 +304,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G17]
     notes: "Detailed standards under the regulation: digital channels, disclosure, complaints handling, accessibility, fraud"
 
   - id: g15-026
@@ -321,7 +321,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G17]
     notes: "Saudi consolidated conduct rules for banks, finance and payment companies — disclosure, complaints, digital channels"
 
   - id: g15-027
@@ -374,7 +374,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G17]
     notes: "Outcomes-based conduct rules (products, price/value, understanding, support) applying to UK payment firms"
 
   - id: g15-030

@@ -313,7 +313,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01, G11, G16]
+    also_in: [G01, G11, G16, G17]
     notes: "Licensing and conduct regime for UAE PSPs and card schemes (bilingual EN/AR full text, 91 pp)"
 
   - id: g04-020

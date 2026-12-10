@@ -81,7 +81,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01, G11]
+    also_in: [G01, G11, G17]
     notes: "Official Journal text via EU Publications Office (EUR-Lex bot challenge); XS2A, AIS/PIS, SCA"
   - id: g09-006
     label: "EU — Commission Delegated Regulation (EU) 2018/389 RTS on SCA and common and secure communication"
@@ -129,7 +129,7 @@ documents:
     status: consultation
     licence: public
     access: open
-    also_in: [G01, G11]
+    also_in: [G01, G11, G17]
     notes: "Agreed PSD3 text (licensing, e-money merger) pending formal adoption and OJ publication"
   - id: g09-009
     label: "Council of the EU — Payment Services Regulation (PSR) final compromise text (ST 8221/26, Apr 2026)"
@@ -145,7 +145,7 @@ documents:
     status: consultation
     licence: public
     access: open
-    also_in: [G01, G10]
+    also_in: [G01, G10, G17]
     notes: "Agreed PSR text: open banking API rules, permission dashboards, IBAN/name check, fraud liability; pending OJ publication"
   - id: g09-010
     label: "European Commission — Proposal for a Regulation on a framework for Financial Data Access (FIDA) (COM(2023) 360)"

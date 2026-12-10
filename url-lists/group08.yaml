@@ -273,7 +273,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G11, G10]
+    also_in: [G10, G11, G17]
     notes: "UAE licensing of AED payment token issuance, conversion, custody and transfer; foreign stablecoin limits"
   - id: g08-018
     label: "CBUAE — Digital Dirham: a primer on the UAE's central bank digital currency (Policy Paper 1/2025)"
