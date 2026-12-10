@@ -27,7 +27,7 @@ from pathlib import Path
 from kb_builder.config import load_config
 
 
-def _setup_logging(kb_root: Path, verbose: bool) -> None:
+def _setup_logging(kb_root: Path, verbose: bool, command: str) -> None:
     fmt = logging.Formatter("%(asctime)s %(levelname)-7s %(message)s", "%H:%M:%S")
     root = logging.getLogger()
     root.setLevel(logging.DEBUG if verbose else logging.INFO)
@@ -36,7 +36,7 @@ def _setup_logging(kb_root: Path, verbose: bool) -> None:
     root.addHandler(sh)
     log_dir = kb_root / "_logs"
     log_dir.mkdir(parents=True, exist_ok=True)
-    fh = logging.FileHandler(log_dir / "last-run.log", mode="w", encoding="utf-8")
+    fh = logging.FileHandler(log_dir / f"last-{command}.log", mode="w", encoding="utf-8")
     fh.setFormatter(fmt)
     root.addHandler(fh)
     for noisy in ("urllib3", "trafilatura", "htmldate", "charset_normalizer"):
@@ -148,7 +148,7 @@ def main(argv=None) -> int:
     if args.output:
         from kb_builder.config import resolve
         cfg["_paths"]["kb_root"] = resolve(args.output)
-    _setup_logging(cfg["_paths"]["kb_root"], args.verbose)
+    _setup_logging(cfg["_paths"]["kb_root"], args.verbose, args.command)
 
     from kb_builder.pipeline import Builder
     builder = Builder(cfg)
