@@ -1,0 +1,610 @@
+group: G01
+group_title: "Retail Low-Value Payments"
+folder: G01-retail-low-value
+last_reviewed: "2026-12-10"
+documents:
+
+  # ── Tier 0 — Global context / glossary ─────────────────────────────────
+
+  - id: g01-001
+    label: "Wikipedia — Automated clearing house (glossary)"
+    source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: glossary
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Automated_clearing_house"
+    type: html
+    expected_title: "Automated clearing house - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Plain-language overview of ACH systems worldwide; glossary context only"
+
+  - id: g01-002
+    label: "BIS CPSS — Clearing and Settlement Arrangements for Retail Payments in Selected Countries (2000)"
+    source: "Bank for International Settlements — Committee on Payment and Settlement Systems"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.bis.org/publications/clearing-and-settlement-arrangements-retail-payments-selected-countries.pdf"
+    type: pdf
+    expected_title: "Clearing and Settlement Arrangements for Retail Payments"
+    effective_date: "2000-09"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Foundational CPSS study of ACH/retail clearing models (batch, netting, settlement); old but still the reference taxonomy"
+
+  - id: g01-003
+    label: "World Bank — Developing a Comprehensive National Retail Payments Strategy (2012)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "0"
+    url: "https://documents1.worldbank.org/curated/en/839121469729131991/pdf/84076-REPLACEMENT-FILE-PUBLIC-Developing-comprehensive-national-retail-payments-strategy.pdf"
+    type: pdf
+    expected_title: "Comprehensive National Retail Payments Strategy"
+    effective_date: "2012-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G11, G12]
+    notes: "World Bank framework for national retail payment infrastructure (ACH, direct debit, credit transfer) policy and strategy"
+
+  # ── Tier 1A — Primary scheme rules, rulebooks and standards ─────────────
+
+  - id: g01-004
+    label: "EPC — SEPA Credit Transfer Scheme Rulebook (2025 v1.2)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC125-05%202025%20SCT%20Rulebook%20version%201.2.pdf"
+    type: pdf
+    expected_title: "SEPA Credit Transfer Scheme Rulebook"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "Current SCT rulebook (EPC125-05, 2025 v1.2): batch credit transfer rules, timelines, R-transactions (reject/return/recall)"
+
+  - id: g01-005
+    label: "EPC — SEPA Direct Debit Core Scheme Rulebook (2025 v1.2)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC016-06%202025%20SDD%20Core%20Rulebook%20version%201.2.pdf"
+    type: pdf
+    expected_title: "SEPA Direct Debit Core Scheme Rulebook"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "Current SDD Core rulebook (EPC016-06): mandate lifecycle, pre-notification, D-1 timelines, refunds and R-transactions"
+
+  - id: g01-006
+    label: "EPC — SEPA Direct Debit Business-to-Business Scheme Rulebook (2025 v1.2)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC222-07%202025%20SDD%20B2B%20Rulebook%20version%201.2.pdf"
+    type: pdf
+    expected_title: "SEPA Direct Debit Business-To-Business Scheme Rulebook"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "SDD B2B rulebook (EPC222-07): no refund right, debtor-bank mandate verification, business-only collections"
+
+  - id: g01-007
+    label: "EPC — SDD Core Customer-to-PSP Implementation Guidelines (2025 v1.0)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: specification
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC130-08%20SDD%20Core%20C2PSP%20IG%202025%20V1.0.pdf"
+    type: pdf
+    expected_title: "SEPA Direct Debit Core Scheme Customer-to-PSP Implementation Guidelines"
+    effective_date: "2025-10-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "ISO 20022 (2019) pain.008 collection file and pain.002 status report usage rules for SDD Core; bulk/batch booking fields"
+
+  - id: g01-008
+    label: "EPC — SDD Core Inter-PSP Implementation Guidelines (2025 v1.0)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: specification
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC114-06%20SDD%20Core%20Inter-PSP%20IG%202025%20V1.0.pdf"
+    type: pdf
+    expected_title: "SEPA Direct Debit Core Scheme Inter-PSP Implementation Guidelines"
+    effective_date: "2025-10-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "Interbank pacs.003 collection, pacs.002 reject, pacs.004 return/refund, pacs.007 reversal and camt.056 mapping for SDD Core"
+
+  - id: g01-009
+    label: "EPC — SEPA Credit Transfer Customer-to-PSP Implementation Guidelines (2025 v1.0)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: specification
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf"
+    type: pdf
+    expected_title: "SEPA Credit Transfer Scheme Customer-to-PSP Implementation Guidelines"
+    effective_date: "2025-10-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "ISO 20022 pain.001 bulk credit transfer initiation and pain.002 status usage rules for SCT"
+
+  - id: g01-010
+    label: "EPC — Guidance on Reason Codes for SCT R-transactions (EPC135-18 v6.1, 2026)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC135-18%20v6.1%20Guidance%20on%20Reason%20Codes%20for%20SCT%20R-transactions.pdf"
+    type: pdf
+    expected_title: "Guidance On Reason Codes For SCT R-transactions"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Authoritative mapping of ISO reason codes (AC01, AM04, MS03 ...) to SCT rejects, returns and recalls"
+
+  - id: g01-011
+    label: "EPC — Guidance on Reason Codes for SDD R-transactions (EPC173-14 v8.1, 2026)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC173-14%20v8.1%20Guidance%20on%20Reason%20Codes%20for%20SDD%20R-transactions.pdf"
+    type: pdf
+    expected_title: "Guidance On Reason Codes for SDD R-transactions"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Reason codes for SDD rejects, refusals, returns, refunds (MD01, MD06, AM04 ...) and reversals"
+
+  - id: g01-012
+    label: "Federal Reserve Banks — Operating Circular No. 4: Automated Clearing House Items (2026)"
+    source: "Federal Reserve Financial Services"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.frbservices.org/wp-content/uploads/010526-operating-circular-4.pdf"
+    type: pdf
+    expected_title: "Operating Circular No. 4 Automated Clearing House Items"
+    effective_date: "2026-01-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Legal terms for FedACH origination/receipt, settlement, returns; incorporates Nacha Rules for FedACH participants"
+
+  - id: g01-013
+    label: "Nacha — Nacha Operating Rules (landing page; rules licence-only)"
+    source: "Nacha"
+    regulator: NACHA
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.nacha.org/newrules"
+    type: html
+    expected_title: "Nacha Operating Rules - New Rules"
+    effective_date: ""
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: [G09]
+    notes: "Public summaries of new/upcoming ACH rule changes (fraud monitoring, SEC codes, returns); full Rules book is purchase-only"
+
+  - id: g01-014
+    label: "Payments Canada — Rule F1: Rules Applicable to AFT Transactions (2026)"
+    source: "Payments Canada (Canadian Payments Association)"
+    regulator: PAYCA
+    jurisdiction: CA
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.payments.ca/sites/default/files/f1eng.pdf"
+    type: pdf
+    expected_title: "Rules Applicable to Automated Funds Transfer"
+    effective_date: "2026"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "ACSS rule for AFT (CPA-005) credits and debits: exchange, returns, tracing and settlement"
+
+  - id: g01-015
+    label: "Payments Canada — Rule F4: AFT Transactions Exchanged Using ISO 20022 Messages (2026)"
+    source: "Payments Canada (Canadian Payments Association)"
+    regulator: PAYCA
+    jurisdiction: CA
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.payments.ca/sites/default/files/f4eng.pdf"
+    type: pdf
+    expected_title: "Exchanged Using ISO 20022 Messages"
+    effective_date: "2026"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "Rule governing ISO 20022 (pacs.008/pacs.003/pacs.004) AFT exchange in ACSS"
+
+  - id: g01-016
+    label: "Payments Canada — Standard 005: Exchange of Financial Data on AFT Files (2026)"
+    source: "Payments Canada (Canadian Payments Association)"
+    regulator: PAYCA
+    jurisdiction: CA
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.payments.ca/sites/default/files/standard005eng.pdf"
+    type: pdf
+    expected_title: "Standards for the Exchange of Financial Data on AFT Files"
+    effective_date: "2026"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "CPA-005 fixed-length AFT file format (header, logical records, transaction codes, returns)"
+
+  - id: g01-017
+    label: "AusPayNet — BECS Regulations v028 (Bulk Electronic Clearing System, CS2)"
+    source: "Australian Payments Network"
+    regulator: AUSPAYNET
+    jurisdiction: AU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://auspaynet.com.au/sites/default/files/2026-10/BECS_Regulations%20Version%20028%20-%20Effective%201%20October%202026_0.pdf"
+    type: pdf
+    expected_title: "Bulk Electronic Clearing System Framework"
+    effective_date: "2026-10-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Governing regulations for Australia's Direct Entry (BECS/CS2) clearing system, membership and obligations"
+
+  - id: g01-018
+    label: "AusPayNet — BECS Procedures v E072 (Direct Entry)"
+    source: "Australian Payments Network"
+    regulator: AUSPAYNET
+    jurisdiction: AU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://auspaynet.com.au/sites/default/files/2026-10/BECS%20Procedures%20-%20Version%20E072%20-%20Effective%201%20October%202026%20-%20public_0.pdf"
+    type: pdf
+    expected_title: "BECS Procedures - Version E072"
+    effective_date: "2026-10-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Operational procedures: DE file format (ABA), exchange times, returns/claims, direct debit request rules"
+
+  - id: g01-019
+    label: "Bacs — Service User's Guide and Rules to the Direct Debit Scheme (landing; PDF login-only)"
+    source: "Bacs Payment Schemes Limited (Pay.UK)"
+    regulator: BACS
+    jurisdiction: GB
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.bacs.co.uk/sugr"
+    type: html
+    expected_title: "Guide and Rules to the Direct Debit Scheme"
+    effective_date: ""
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "UK Direct Debit scheme rules (DDI, advance notice, Direct Debit Guarantee, indemnity claims); full PDF needs Bacs login"
+
+  - id: g01-020
+    label: "NPCI — NACH Procedural Guidelines (v6)"
+    source: "National Payments Corporation of India"
+    regulator: NPCI
+    jurisdiction: IN
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.npci.org.in/PDF/nach/notofied-document/NACH-Procedural-Guidelines-V.6.pdf"
+    type: pdf
+    expected_title: "NACH Procedural Guidelines"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: []
+    notes: "India NACH credit/debit and Mandate Management System (MMS) rules; NPCI WAF returns 403 from this machine"
+
+  - id: g01-021
+    label: "RBI — Master Direction: Digital Payments – E-mandate Framework, 2026"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374"
+    type: html
+    expected_title: "Master Directions"
+    effective_date: "2026-04-21"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G10]
+    notes: "Consolidated RBI rules for recurring e-mandates on cards/PPI/UPI: registration, pre-debit notice, AFA limits, revocation"
+
+  # ── Tier 1B — Supporting operational / implementation guidance ──────────
+
+  - id: g01-022
+    label: "Payments Canada — ISO 20022 AFT Usage Guidelines Part B: FI-to-FI Customer Debit Transfers"
+    source: "Payments Canada"
+    regulator: PAYCA
+    jurisdiction: CA
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.payments.ca/sites/default/files/2022-08/part_b_of_5_fitofi_customer_debit_transfers.pdf"
+    type: pdf
+    expected_title: "FITOFI Customer Debit Transfers Usage Guidelines"
+    effective_date: "2022-08"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "pacs.003 usage rules for Canadian pre-authorized debits over ACSS"
+
+  - id: g01-023
+    label: "Payments Canada — ISO 20022 AFT Usage Guidelines Part C: Payment Return"
+    source: "Payments Canada"
+    regulator: PAYCA
+    jurisdiction: CA
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.payments.ca/sites/default/files/2022-08/part_c_of_5_payment_return.pdf"
+    type: pdf
+    expected_title: "Payment Return Usage Guidelines"
+    effective_date: "2022-08"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07, G14]
+    notes: "pacs.004 return message usage and return reason codes for ISO AFT"
+
+  - id: g01-024
+    label: "AusPayNet — Guidelines for Establishing Direct Debit Requests Electronically or by Telephone (v3, 2025)"
+    source: "Australian Payments Network"
+    regulator: AUSPAYNET
+    jurisdiction: AU
+    doc_type: guideline
+    tier: "1B"
+    url: "https://auspaynet.com.au/sites/default/files/2025-09/Guidelines%20for%20Establishing%20Direct%20Debit%20Requests%20Electronically%20or%20by%20Telephone%20V3_Effective%201%20September%202025_0.pdf"
+    type: pdf
+    expected_title: "Establishing Direct Debit Requests Electronically"
+    effective_date: "2025-09-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Mandate (DDR) capture rules for online/phone authorisation in BECS direct debits"
+
+  - id: g01-025
+    label: "Bacs — AUDDIS (Automated Direct Debit Instruction Service) Service Guide (v1.1, 2021)"
+    source: "Bacs Payment Schemes Limited (Pay.UK)"
+    regulator: BACS
+    jurisdiction: GB
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.bacs.co.uk/media/4tpm0bar/auddis_service_guide.pdf"
+    type: pdf
+    expected_title: "Automated Direct Debit Instruction Service"
+    effective_date: "2021-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Electronic lodgement, amendment and cancellation of UK Direct Debit Instructions (mandate lifecycle) and ADDACS/AUDDIS reports"
+
+  - id: g01-026
+    label: "Nacha — ACH Developer Guide: How ACH Works"
+    source: "Nacha"
+    regulator: NACHA
+    jurisdiction: US
+    doc_type: specification
+    tier: "1B"
+    url: "https://achdevguide.nacha.org/how-ach-works"
+    type: html
+    expected_title: "How ACH Works"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G13]
+    notes: "Free Nacha developer guide to ACH flows, NACHA file format, SEC codes and return codes; Cloudflare 403 from this machine"
+
+  # ── Tier 1C — Country / regional (SG, AE, SA) ─────────────────────────
+
+  - id: g01-027
+    label: "ABS — GIRO (Interbank GIRO) overview and guidelines"
+    source: "The Association of Banks in Singapore"
+    regulator: ABS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://abs.org.sg/e-payments/giro"
+    type: html
+    expected_title: "GIRO"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Official ABS page on Singapore GIRO/IBG direct debit and credit: roles of billing organisations, banks, customers; links to forms and limits"
+
+  - id: g01-028
+    label: "ABS — Guidelines on Operating a GIRO (revised May 2009)"
+    source: "The Association of Banks in Singapore"
+    regulator: ABS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://abs.org.sg/docs/library/abs_guidelines_operatinggiro_may09.pdf"
+    type: pdf
+    expected_title: "ABS Guidelines on Operating a GIRO"
+    effective_date: "2009-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Rules for GIRO direct debit authorisations (DDA), billing organisations, limits, termination and dispute handling in Singapore"
+
+  - id: g01-029
+    label: "ABS — eGIRO (electronic Direct Debit Authorisation)"
+    source: "The Association of Banks in Singapore"
+    regulator: ABS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://abs.org.sg/e-payments/egiro"
+    type: html
+    expected_title: "eGIRO"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "Industry eGIRO service for online setup of GIRO direct debit mandates; participating banks and process"
+
+  - id: g01-030
+    label: "CBUAE — UAE Direct Debit System (UAEDDS)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://centralbank.ae/en/our-operations/payments-and-settlements/uae-direct-debit-system-uaedds/"
+    type: html
+    expected_title: "CBUAE | UAEDDS"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Official description of UAEDDS electronic mandate/direct debit system, participation and UAEDDS Rules adherence"
+
+  - id: g01-031
+    label: "SAMA — Rules, Procedures and Instructions Regulating Saudi Payment Systems (incl. SARIE Direct Debit Guide)"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/en/rules-procedures-and-instructions-regulating-saudi-payment-systems"
+    type: html
+    expected_title: "Rules, Procedures and Instructions Regulating Saudi Payment Systems"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "SAMA decision incorporating SARIE operating rules, SADAD agreements and the SARIE Direct Debit Service Guide into payment-system regulation"
+
+  - id: g01-032
+    label: "BIS CPSS / SAMA — Payment Systems in Saudi Arabia (Red Book, 2003)"
+    source: "Bank for International Settlements — Committee on Payment and Settlement Systems"
+    regulator: BIS-CPMI
+    jurisdiction: SA
+    doc_type: report
+    tier: "1C"
+    url: "https://www.bis.org/publications/payment-systems-saudi-arabia.pdf"
+    type: pdf
+    expected_title: "Payment systems in Saudi Arabia"
+    effective_date: "2003-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Only CPMI Red Book for a GCC market: SARIE, SADAD, cheque clearing and retail instruments; historical baseline"
+
+  # ── Tier 2 — Research / statistics ─────────────────────────────────────
+
+  - id: g01-033
+    label: "World Bank — Global Payment Systems Survey 6th Iteration (GPSS 2021, data tables)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://documents1.worldbank.org/curated/en/099011624132041136/pdf/P178703114634102b1982b1b6cd958b9cde.pdf"
+    type: pdf
+    expected_title: "Global Payment Systems Survey"
+    effective_date: "2023-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03, G05, G11]
+    notes: "Latest GPSS data: retail payment systems and instruments (ACH, direct debit) by country incl. GCC, SG, IN"
+
+  - id: g01-034
+    label: "Federal Reserve — Federal Reserve Payments Study (FRPS)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.federalreserve.gov/paymentsystems/fr-payments-study.htm"
+    type: html
+    expected_title: "Federal Reserve Payments Study"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G16]
+    notes: "Triennial US non-cash payment volumes incl. ACH credit/debit trends"
+
+  - id: g01-035
+    label: "Payments Canada — Clearing and Settlement Systems from Around the World: A Qualitative Analysis (2016)"
+    source: "Payments Canada / Bank of Canada"
+    regulator: PAYCA
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.payments.ca/sites/default/files/2016-qualitative-analysis.pdf"
+    type: pdf
+    expected_title: "Clearing and Settlement Systems from Around the World"
+    effective_date: "2016-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Comparative analysis of ACH/retail and LVPS clearing models across jurisdictions"

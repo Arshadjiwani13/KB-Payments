@@ -1,248 +1,131 @@
-# Payments Knowledge Base Builder — PRD v1.0
+# KB-Payments — Payments Knowledge Library Builder
 
-A Python script that downloads payment-system reference documents and converts them into a structured Markdown knowledge base across a canonical 16-group taxonomy.
+A curated, **verified** library of payments reference documents (scheme rulebooks, regulations,
+standards, central-bank and BIS/CPMI publications) organised into a 16-group domain taxonomy,
+**downloaded and stored in this GitHub repository** under [`knowledge-base/`](knowledge-base/).
 
-Designed as a RAG context store for Claude Cowork, Dify + Pinecone, and direct Claude API usage.
+- Every source is listed in a reviewed manifest in [`url-lists/`](url-lists/).
+- A GitHub Action downloads each document, **checks it is the document the manifest claims**,
+  converts it to Markdown (headings, tables and page numbers kept), stores the original PDF next to it,
+  and commits the result. It re-runs weekly and only rewrites documents that changed.
+- Output is browsable on GitHub and ready for search/RAG tools (chunked JSONL with full metadata).
 
----
+## Repository layout
 
-## Quick Start
+```
+taxonomy.yaml            16-group taxonomy (single source of truth)
+url-lists/groupNN.yaml   curated source list per group
+config.yaml              builder settings
+main.py                  command-line entry point
+kb_builder/              the builder (fetch · verify · convert · chunk · index)
+discover.py              optional web-search helper that proposes candidate sources
+knowledge-base/          the library (generated, committed)
+  README.md              library overview and status
+  GNN-<name>/README.md   group index — one row per document
+  GNN-<name>/docs/       one Markdown file per document (YAML front-matter)
+  GNN-<name>/originals/  original PDFs
+  _export/chunks/*.jsonl retrieval chunks (~900 tokens, heading-aware, with metadata)
+  _export/catalog.csv    every document with retrieval status
+  _reports/              build report (what needs attention)
+  _manual/               drop files here that sites block from automated download
+  _state/state.json      change-tracking state (ETag, hash, dates)
+.github/workflows/       build-knowledge-base.yml (library) · ci.yml (tests)
+reports/                 one-off review reports
+legacy/                  superseded first-generation builder (kept for reference)
+```
 
-### 1. Install dependencies
+## The 16 groups
+
+| ID | Group | Layer |
+|---|---|---|
+| G01 | Retail Low-Value Payments (ACH, SEPA SCT/SDD, Bacs, BECS, NACH, GIRO) | 1 · Rails & instruments |
+| G02 | Faster & Real-Time Payments (UPI, FedNow, Pix, FPS, SCT Inst, PayNow, FAWRAN, Aani) | 1 |
+| G03 | Wholesale & Large-Value Payment Systems (RTGS, Fedwire, CHAPS, T2, MEPS+, UAEFTS, SARIE) | 1 |
+| G04 | Card Payments (EMV, 3DS, tokenisation, PCI DSS, schemes) | 1 |
+| G05 | Cross-Border Payments (G20 roadmap, correspondent banking, Nexus, mBridge, CLS) | 1 |
+| G06 | Trade Finance Payments (LCs, ICC rules, digital trade, TBML) | 1 |
+| G07 | Payment Messaging Standards (ISO 20022, CBPR+, HVPS+, ISO 8583) | 2 · Standards, digital & open banking |
+| G08 | Digital & Emerging Payments (CBDC, stablecoins, tokenisation, wallets, QR) | 2 |
+| G09 | Open Banking & APIs (PSD2/PSD3, UK OB, Berlin Group, AA, CDR, UAE/SA open finance) | 2 |
+| G10 | Payment Risk, Fraud, Screening & Compliance (FATF, sanctions, APP fraud) | 3 · Governance, risk & economics |
+| G11 | FMI Governance & Regulation (PFMI, oversight, recovery) | 3 |
+| G12 | Payment Economics & Business Models (interchange, pricing, remittance costs) | 3 |
+| G13 | Payment Technology Stack (hubs, HSM, cloud, cyber, resilience) | 4 · Technology & operations |
+| G14 | Payment Operations (STP, exceptions, returns, reconciliation, cut-offs) | 4 |
+| G15 | Payment User Experience & Channels (SCA, corporate channels, consumer protection) | 5 · UX & channels |
+| G16 | Payments Data, Analytics & Reporting (statistics, BCBS 239, regulatory data) | 6 · Data & reporting |
+
+Full scope and sub-topics: [`taxonomy.yaml`](taxonomy.yaml).
+
+## How the library is built on GitHub
+
+Workflow: [`.github/workflows/build-knowledge-base.yml`](.github/workflows/build-knowledge-base.yml)
+
+| Trigger | What happens |
+|---|---|
+| Weekly (Mon 02:17 UTC) | Conditional re-check of every source; only changed documents are re-downloaded and committed |
+| Push to `main` changing `url-lists/`, `kb_builder/`, `taxonomy.yaml`, `config.yaml` or `knowledge-base/_manual/` | Build runs and commits the result |
+| **Actions → Build knowledge base → Run workflow** | On demand; choose groups (`G02 G05` or `ALL`) and optionally *force* a full rebuild |
+
+The workflow needs **Settings → Actions → General → Workflow permissions → Read and write** so it can commit.
+
+## Running locally
 
 ```bash
-cd payments-kb-builder
 pip install -r requirements.txt
 ```
 
-> **macOS note for PDF table extraction (optional):**
-> ```bash
-> brew install ghostscript
-> pip install camelot-py[cv]
-> ```
-> Then uncomment the `camelot-py` line in `requirements.txt`. The script runs without it — tables are extracted via pdfminer instead.
-
-### 2. Set your output path
-
-Edit `config.yaml` and set `kb_root` to wherever you want the knowledge base:
-
-```yaml
-kb_root: "~/Documents/payments-kb"
+```bash
+python main.py validate                     # check the source lists
 ```
-
-### 3. Run the builder
 
 ```bash
-python main.py --group G01
+python main.py build --group G02            # build one group (or omit --group for all)
 ```
 
-That's it. On first run, all 16 group folders are scaffolded. Group 1 documents are downloaded and converted to `.md`.
+Other commands: `build --dry-run`, `build --force`, `build --offline` (re-convert committed originals),
+`check-links`, `export` (rebuild indexes/chunks), `discover --group G03` (web-search candidates into
+`url-lists/candidates/` for review — never overwrites curated lists).
 
----
-
-## Command Reference
-
-```
-python main.py [OPTIONS]
-
-Options:
-  --group, -g          Group to process: G01, G02, …, G16, or ALL (default: G01)
-  --output, -o         KB root output directory (overrides config.yaml kb_root)
-  --config             Path to a custom config.yaml
-  --group-yaml         Path to a specific group YAML manifest
-  --download-only      Only download, skip conversion phase
-  --convert-only       Only convert (uses existing raw/ files, no network)
-  --incremental        Skip already-downloaded files
-  --dry-run            Preview what would happen without downloading or writing
-```
-
-### Examples
-
-```bash
-# Download and convert Group 1
-python main.py --group G01
-
-# Download only (no conversion)
-python main.py --group G01 --download-only
-
-# Convert already-downloaded files without re-downloading
-python main.py --group G01 --convert-only
-
-# Process all groups (only processes groups with a manifest in url-lists/)
-python main.py --group ALL
-
-# Incremental — skip already-downloaded files, add new ones
-python main.py --group G01 --incremental
-
-# Use a specific output folder
-python main.py --group G01 --output ~/Dropbox/payments-kb
-
-# Use a custom manifest file
-python main.py --group G02 --group-yaml url-lists/group02.yaml
-
-# Dry run — see what would happen
-python main.py --group G01 --dry-run
-```
-
----
-
-## Output Structure
-
-```
-payments-kb/
-├── G01-retail-low-value/
-│   ├── raw/                         ← downloaded source files (PDFs, HTML)
-│   └── md/
-│       ├── g01-G1-wikipedia-...-converted.md
-│       ├── g01-D2-epc-sdd-core-...-converted.md
-│       ├── g01-D9-bis-cpmi-...-part1.md   ← auto-chunked if >80 pages
-│       ├── g01-D9-bis-cpmi-...-part2.md
-│       └── group-index.md                 ← per-group navigation index
-├── G02-faster-rtp/
-│   ├── raw/
-│   └── md/
-├── G03-swift-wire-hvps/
-│   ├── raw/
-│   └── md/
-│   ... (G04 through G15 follow identical pattern)
-├── G16-financial-inclusion/
-│   ├── raw/
-│   └── md/
-├── _logs/
-│   └── run-YYYYMMDD-HHMMSS.log      ← timestamped run log per session
-├── _index/
-│   └── master-index.md              ← auto-updated master navigation index
-└── config.yaml                      ← operator config (copied here on first run)
-```
-
----
-
-## Markdown File Format
-
-Every `.md` file starts with a YAML front-matter block:
+## Source list schema (`url-lists/groupNN.yaml`)
 
 ```yaml
----
-document_id: g01-D2
-title: "EPC SDD Core 2025 Rulebook v1.0"
-source: "European Payments Council"
-source_url: "https://..."
-version: "1.0"
-effective_date: "5 October 2025"
-download_date: "2026-04-06"
-group: "G01 — Retail Low-Value Payments (ACH/BACS/NACH/GIRO)"
-tier: "1A"
-page_count: 87
-chunk: 1           # only present for chunked documents
-total_chunks: 2    # only present for chunked documents
-status: "CONVERTED_OK"
-tags: [EPC, SEPA, SDD, rulebook, g01]
----
-```
-
-Followed by:
-
-- **Document Content** — full extracted body text, headings preserved
-- **Extracted Tables** — all tables as GitHub-Flavored Markdown
-- **Diagrams and Flowcharts** — numbered step sequences
-- **System Architecture Components** — component + connection descriptions
-- **Footnotes** — preserved as `> footnote:` blockquotes
-
----
-
-## Adding Groups 2–16
-
-1. Create a YAML manifest file in `url-lists/`:
-   ```bash
-   cp url-lists/group01.yaml url-lists/group02.yaml
-   # Edit group02.yaml: change group, group_title, folder, and all document entries
-   ```
-
-2. Run with the new group:
-   ```bash
-   python main.py --group G02
-   ```
-
-The folder for G02 already exists from the first run. Documents slot straight in.
-
----
-
-## YAML Manifest Schema
-
-Each `url-lists/groupNN.yaml` file follows this schema:
-
-```yaml
-group: G01
-group_title: "Retail Low-Value Payments (ACH / BACS / NACH / GIRO)"
-folder: G01-retail-low-value
-
+group: G02
+group_title: "Faster & Real-Time Payments"
+folder: G02-faster-rtp
+last_reviewed: "2026-12-10"
 documents:
-  - id: g01-001              # Unique ID: gNN-XXX
-    label: "Document Title"
-    source: "Source Organisation"
-    tier: "1A"               # 0, 1A, 1B, 1C, 2, etc.
-    url: "https://..."
-    type: pdf                # pdf | html | redirect-page
-    notes: "Optional notes"
+  - id: g02-001                  # unique, gNN-…
+    label: "EPC — SEPA Instant Credit Transfer Rulebook 2025 v1.2"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU             # ISO country code, EU, GCC or GLOBAL
+    doc_type: rulebook           # regulation | rulebook | guideline | standard | specification | framework | report | statistics | overview | glossary
+    tier: "1A"                   # 0 context · 1A primary rules · 1B supporting · 1C country/regional · 2 research/statistics
+    url: "https://…"             # direct PDF where possible
+    alt_urls: []                 # optional mirrors tried in order if the main URL fails
+    type: pdf                    # pdf | html
+    expected_title: "SEPA Instant Credit Transfer"   # must appear in the document — guards against wrong/moved URLs
+    effective_date: "2025-10"
+    status: in-force             # in-force | superseded | consultation | reference
+    licence: public              # public | restricted (paywalled/licensed: catalogued as a link only)
+    access: open                 # open | blocked (site refuses bots; add file under knowledge-base/_manual/)
+    also_in: [G05]               # other groups the document is relevant to (no duplicate entries)
+    notes: "Why it matters"
 ```
 
----
+## What the builder guarantees
 
-## 16-Group Taxonomy
-
-| Group | Folder | Title |
-|-------|--------|-------|
-| G01 | G01-retail-low-value | Retail Low-Value Payments (ACH/BACS/NACH/GIRO) |
-| G02 | G02-faster-rtp | Faster & Real-Time Payments (RTP) |
-| G03 | G03-swift-wire-hvps | SWIFT / Wire / HVPS |
-| G04 | G04-cards-iso8583 | Cards & ISO 8583 |
-| G05 | G05-cross-border-fx | Cross-Border & FX |
-| G06 | G06-open-banking-finance | Open Banking & Open Finance |
-| G07 | G07-messaging-standards | Payment Messaging Standards |
-| G08 | G08-compliance-aml | Compliance, AML & Sanctions |
-| G09 | G09-regulatory-frameworks | Regulatory Frameworks & Oversight |
-| G10 | G10-scheme-rules-ops | Scheme Rules & Operational Procedures |
-| G11 | G11-clearing-settlement | Clearing & Settlement |
-| G12 | G12-fraud-risk | Fraud, Risk & Dispute Management |
-| G13 | G13-architecture-tech | Payments Architecture & Technology |
-| G14 | G14-cbdc-digital-assets | CBDC & Digital Assets |
-| G15 | G15-vendor-platforms | Vendor Platforms & Ecosystem |
-| G16 | G16-financial-inclusion | Financial Inclusion & Development |
-
----
-
-## Paywalled / Restricted Documents
-
-| Document | Status | Script Action |
-|----------|--------|---------------|
-| NACHA Operating Rules (nacha.org/rules) | PAYWALLED ($65–$99) | Skipped — Dev Guide (free) used instead |
-| BACS Direct Debit/Credit Guide (bacs.co.uk) | Registration required | Attempted; logs `SKIPPED_AUTH` + creates stub `.md` |
-
-For any document logged as `SKIPPED_AUTH`, a stub `.md` file is created with front-matter and the error reason, so the master index remains complete.
-
----
-
-## Config Reference
-
-Key settings in `config.yaml`:
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| `kb_root` | `~/Documents/payments-kb` | Output folder root |
-| `url_list_dir` | `url-lists` | Folder containing group YAML files |
-| `download.retry_count` | `3` | Max retries per document |
-| `download.timeout_seconds` | `30` | Per-request timeout |
-| `download.respect_robots_txt` | `true` | Honour robots.txt |
-| `conversion.chunk_size_pages` | `80` | Pages per chunk for large PDFs |
-| `conversion.pdf_engine` | `pdfminer` | `pdfminer` or `pymupdf` |
-| `run_mode.incremental` | `false` | Skip existing downloads |
-| `run_mode.download_only` | `false` | Skip conversion phase |
-| `run_mode.convert_only` | `false` | Skip download phase |
-
----
+- **Verified content** — a document whose text does not contain its `expected_title` is rejected as
+  `TITLE_MISMATCH` instead of being filed under the wrong name.
+- **Moved PDFs followed** — when a PDF URL now opens a landing page, the page's matching PDF link is fetched.
+- **Polite and fast** — robots.txt honoured, one request per second per host, parallel across hosts,
+  retries only for timeouts/429/5xx (404s fail immediately), `Retry-After` respected.
+- **Incremental** — ETag/Last-Modified and SHA-256 tracking; unchanged documents cost one request and no commit.
+- **Never loses content** — if a previously captured source later fails, the last good copy is kept and flagged *stale*.
+- **Licensing** — `licence: restricted` sources (e.g. ICC rules, Nacha Operating Rules) are never downloaded;
+  only their catalogue entry and link are stored. Publishers retain all rights in their documents.
 
 ## Requirements
 
-- Python 3.11+
-- See `requirements.txt` for all packages
-- Optional: ghostscript (for PDF table extraction via camelot)
+Python 3.11+ · see [`requirements.txt`](requirements.txt). PyMuPDF / pymupdf4llm are AGPL-licensed.

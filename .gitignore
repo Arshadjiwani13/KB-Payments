@@ -1,2 +1,8 @@
 __pycache__/
 *.pyc
+.venv/
+.pytest_cache/
+# build scratch — never committed
+knowledge-base/.cache/
+knowledge-base/_logs/
+url-lists/candidates/

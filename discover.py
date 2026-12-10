@@ -7,16 +7,16 @@ Given a group ID (e.g. "G03"), this module:
   2. Searches the web using DuckDuckGo (free, no API key needed)
   3. Scores results by authority (trusted domain) + relevance (keywords)
   4. Presents a numbered review table for the user to approve/reject
-  5. Saves approved URLs as a YAML manifest (same format as group01.yaml)
+  5. Saves approved URLs as a candidates file for review (never overwrites url-lists/groupNN.yaml)
 
 Standalone usage:
     python discover.py --group G03
-    python discover.py --group G03 --max-results 30 --output url-lists/
+    python discover.py --group G03 --max-results 30
 
-Called from main.py via --auto-discover flag.
+Also available as:  python main.py discover --group G03
 
 Requirements:
-    pip install duckduckgo-search
+    pip install ddgs
 """
 
 import argparse
@@ -30,10 +30,14 @@ from urllib.parse import urlparse
 import yaml
 
 try:
-    from duckduckgo_search import DDGS
+    from ddgs import DDGS                      # current package name
     HAS_DDG = True
 except ImportError:
-    HAS_DDG = False
+    try:
+        from duckduckgo_search import DDGS     # legacy package name
+        HAS_DDG = True
+    except ImportError:
+        HAS_DDG = False
 
 # ---------------------------------------------------------------------------
 # Group metadata — v5 taxonomy (6 layers · 16 groups)
@@ -46,229 +50,10 @@ except ImportError:
 # Layer 5 — User experience & channels (G15)
 # Layer 6 — Data, analytics & reporting (G16)
 
-GROUPS = [
-    # ── Layer 1: Payment rails & instruments ─────────────────────────────
-    {
-        "id": "G01", "layer": 1,
-        "folder": "G01-retail-low-value",
-        "title": "Retail Low-Value Payments",
-        "schemes": "ACH, BACS, SEPA SCT/SDD, NACHA, BECS, NACH, GIRO, direct debit",
-        "subtopics": (
-            "individual/bulk/batch booking · mandate lifecycle · PAIN.003 · "
-            "return codes · EPC scheme rules · future-dated scheduling · "
-            "SEPA SCT/SDD · NACHA ACH · BACS direct credit/debit · "
-            "NACH India · BECS Australia · GIRO Singapore"
-        ),
-    },
-    {
-        "id": "G02", "layer": 1,
-        "folder": "G02-faster-rtp",
-        "title": "Faster & Real-Time Payments",
-        "schemes": "UPI, FedNow, Pix, FPS, SEPA Instant, PayNow, FAWRAN, QPAY",
-        "subtopics": (
-            "R2P · pain.013/014 · EPC R2P · proxy/alias · beneficiary lookup · "
-            "scheme membership check · throttling · scheme config · "
-            "UPI India · FedNow US · Pix Brazil · FPS UK · "
-            "SEPA SCT Inst · PayNow Singapore · FAWRAN Qatar · "
-            "NPP Australia · PromptPay Thailand"
-        ),
-    },
-    {
-        "id": "G03", "layer": 1,
-        "folder": "G03-wholesale-lvps",
-        "title": "Wholesale & Large-Value Payment Systems (LVPS)",
-        "schemes": "RTGS, Fedwire, CHAPS, TARGET2/T2, CHIPS, MEPS+, SARIE",
-        "subtopics": (
-            "intraday liquidity · LSM · gridlock resolution · VAM · GLCM · "
-            "ear marking · NSF / pay-no-pay check · "
-            "scheme/clearing/settlement cutoffs · SWIFT MT/MX · "
-            "TARGET2 ECB · Fedwire Federal Reserve · CHAPS Bank of England · "
-            "CHIPS clearing house · MEPS+ Singapore · SARIE Saudi Arabia"
-        ),
-    },
-    {
-        "id": "G04", "layer": 1,
-        "folder": "G04-card-payments",
-        "title": "Card Payments",
-        "schemes": "Visa, Mastercard, Amex, RuPay, EMV, PCI DSS, 3DS, ISO 8583",
-        "subtopics": (
-            "EMV chip · contactless · CNP · interchange · PCI DSS · "
-            "3D Secure · chargebacks · network tokenization · "
-            "auth/clearing/settlement cycle · ISO 8583 · "
-            "acquiring · issuing · scheme fees · dispute management"
-        ),
-    },
-    {
-        "id": "G05", "layer": 1,
-        "folder": "G05-cross-border",
-        "title": "Cross-Border Payments",
-        "schemes": "SWIFT gpi, CLS, Nexus, mBridge, G20 roadmap, correspondent banking",
-        "subtopics": (
-            "correspondent banking · FX mechanics · CLS · G20 roadmap · "
-            "Nexus · mBridge · remittances · nostro/vostro · PvP · de-risking · "
-            "gateway selection · copy service · currency cutoff · time zone cutoff · "
-            "SWIFT gpi · CBPR+ · cross-border interoperability"
-        ),
-    },
-    {
-        "id": "G06", "layer": 1,
-        "folder": "G06-trade-finance",
-        "title": "Trade Finance Payments",
-        "schemes": "LC, UCP 600, URDG 758, MT700/760/767/798, SCF, collections",
-        "subtopics": (
-            "letters of credit · collections · bank guarantees · standby LC · "
-            "supply chain finance · SCF · MT700/760/767/798 series · "
-            "UCP 600 · URDG 758 · open account · receivables finance · "
-            "documentary credit · forfaiting · factoring · trade credit insurance"
-        ),
-    },
-
-    # ── Layer 2: Standards, digital & open banking ────────────────────────
-    {
-        "id": "G07", "layer": 2,
-        "folder": "G07-messaging-standards",
-        "title": "Payment Messaging Standards",
-        "schemes": "ISO 20022 pain/pacs/camt, SWIFT MT Cat 1–9, ISO 8583, CBPR+, HVPS+",
-        "subtopics": (
-            "ISO 20022 pain · pacs · camt · SWIFT MT Cat 1–9 all families · "
-            "ISO 8583 card messages · CBPR+ · HVPS+ · CGI-MP · "
-            "UETR · MT↔MX mapping · statements · advices · PAIN.003 · "
-            "local/domestic scheme formats · message translation framework"
-        ),
-    },
-    {
-        "id": "G08", "layer": 2,
-        "folder": "G08-digital-emerging",
-        "title": "Digital & Emerging Payments",
-        "schemes": "CBDC, stablecoins, mobile wallets, BNPL, QR, A2A, embedded finance",
-        "subtopics": (
-            "mobile wallets · NFC · CBDC retail & wholesale · stablecoins · "
-            "crypto payment rails · BNPL · QR code payments · "
-            "embedded finance · A2A payments · super app ecosystems · "
-            "global digital wallet management · tokenised deposits · "
-            "Project mBridge · digital euro · e-CNY"
-        ),
-    },
-    {
-        "id": "G09", "layer": 2,
-        "folder": "G09-open-banking-apis",
-        "title": "Open Banking & APIs",
-        "schemes": "PSD2/PSD3, UK Open Banking, OBIE, VRP, Berlin Group, Account Aggregator",
-        "subtopics": (
-            "PSD2/PSD3 EU directive · UK Open Banking · OBIE · "
-            "AIS · PISP · ASPSP roles · variable recurring payments VRP · "
-            "Berlin Group NextGenPSD2 · Account Aggregator India · "
-            "CDR Australia · open finance · API interoperability standards · "
-            "consent management · screen scraping ban · SCA"
-        ),
-    },
-
-    # ── Layer 3: Governance, risk & economics ────────────────────────────
-    {
-        "id": "G10", "layer": 3,
-        "folder": "G10-risk-fraud-compliance",
-        "title": "Payment Risk, Fraud, Screening & Compliance",
-        "schemes": "FATF R16, OFAC, Wolfsberg, PCI DSS, AML/CFT, sanctions screening",
-        "subtopics": (
-            "credit/liquidity/operational/legal/systemic risk taxonomy · "
-            "sanctions screening · OFAC · Wolfsberg · FATF R16 · "
-            "SWIFT Sanctions Screening · AML/CFT monitoring · "
-            "APP fraud · CNP fraud · FinCrime integration · "
-            "PCI DSS · block & freeze · RFI screening · "
-            "sanctions case lifecycle · ID rules"
-        ),
-    },
-    {
-        "id": "G11", "layer": 3,
-        "folder": "G11-fmi-governance",
-        "title": "FMI Governance & Regulation",
-        "schemes": "PFMI 24 principles, BIS CPMI, IOSCO, central bank oversight",
-        "subtopics": (
-            "PFMI 24 principles · BIS CPMI · IOSCO · "
-            "payment system law · central bank oversight · "
-            "systemic importance · access policy · "
-            "non-bank PSP access · competition rules · "
-            "oversight framework · recovery & resolution · "
-            "designation criteria · tiered access"
-        ),
-    },
-    {
-        "id": "G12", "layer": 3,
-        "folder": "G12-payment-economics",
-        "title": "Payment Economics & Business Models",
-        "schemes": "interchange, acquiring P&L, scheme fees, network effects, billing",
-        "subtopics": (
-            "interchange · acquiring P&L · processor revenue · "
-            "scheme fees · network effects · open/closed loop · "
-            "billing framework · fees lookup · billing tariff · "
-            "scheme commercial models · issuer economics · "
-            "four-party model · payment value chain economics"
-        ),
-    },
-
-    # ── Layer 4: Technology & operations ─────────────────────────────────
-    {
-        "id": "G13", "layer": 4,
-        "folder": "G13-technology-stack",
-        "title": "Payment Technology Stack",
-        "schemes": "payment hubs, HSM, tokenization, cloud, microservices, STP engines",
-        "subtopics": (
-            "payment processing engines & hubs · switching · routing · "
-            "settlement engines · HSM · key management · EMV chip · "
-            "tokenization · gateway architecture · cloud · microservices · "
-            "STP engines · translation engine · enrichment · "
-            "bank routing · maker-checker · event streaming · certification frameworks"
-        ),
-    },
-    {
-        "id": "G14", "layer": 4,
-        "folder": "G14-payment-operations",
-        "title": "Payment Operations",
-        "schemes": "STP, SWIFT gpi, UETR, investigations, nostro recon, mandate ops",
-        "subtopics": (
-            "STP · enrichment · repair · prioritisation · "
-            "SWIFT gpi · UETR lifecycle · recalls/returns · "
-            "investigations · camt.110/111 · "
-            "nostro/VAM recon · statement recon · "
-            "mandate ops · future-dated queue · "
-            "payment activity tracking · inquiry service · "
-            "copy archive service · account posting · "
-            "bank internal/interim/final cutoffs"
-        ),
-    },
-
-    # ── Layer 5: User experience & channels ──────────────────────────────
-    {
-        "id": "G15", "layer": 5,
-        "folder": "G15-ux-channels",
-        "title": "Payment User Experience & Channels",
-        "schemes": "internet banking, corporate portals, ERP H2H, POS, PSP gateway",
-        "subtopics": (
-            "internet & mobile banking UX · corporate banking portals · "
-            "ERP system H2H integration · branch · IVR · ATM channels · "
-            "standing orders · payment method selection · "
-            "POS terminal · merchant checkout · "
-            "PSP gateway & checkout UX · in-app & messaging app payments · "
-            "market infrastructure connectivity · "
-            "customer cutoff · same-day deadlines"
-        ),
-    },
-
-    # ── Layer 6: Data, analytics & reporting ─────────────────────────────
-    {
-        "id": "G16", "layer": 6,
-        "folder": "G16-data-analytics",
-        "title": "Payments Data Platform, Analytics & Reporting",
-        "schemes": "PDP, MI reports, regulatory data, data warehouse, reconciliation",
-        "subtopics": (
-            "Payments Data Platform (PDP) · MI reports · regulatory data (RFD) · "
-            "regulatory reporting frameworks · payment data warehouse & governance · "
-            "payment activity tracking · reconciliation engine · "
-            "Payments inquiry API · analytics · KPIs · BI dashboards · "
-            "transaction monitoring data · CCAR/DFAST · Basel III reporting"
-        ),
-    },
-]
+# Loaded from taxonomy.yaml — the single source of truth shared with kb_builder.
+_TAXONOMY = Path(__file__).resolve().parent / "taxonomy.yaml"
+with open(_TAXONOMY, encoding="utf-8") as _fh:
+    GROUPS = yaml.safe_load(_fh)["groups"]
 
 GROUP_BY_ID = {g["id"]: g for g in GROUPS}
 
@@ -280,7 +65,7 @@ TRUSTED_DOMAINS = {
     "G01": [
         "nacha.org", "europeanpaymentscouncil.eu", "bundesbank.de",
         "bis.org", "worldbank.org", "auspaynet.com.au", "npci.org.in",
-        "bacs.co.uk", "paymentscanada.ca", "mas.gov.sg", "sama.gov.sa",
+        "bacs.co.uk", "payments.ca", "mas.gov.sg", "sama.gov.sa",
         "centralbank.ae", "federalreserve.gov", "frbservices.org",
         "eba.europa.eu", "ecb.europa.eu", "rbi.org.in",
     ],
@@ -730,8 +515,8 @@ def search_ddg(query: str, max_results: int = 10) -> list:
     Each dict has: title, href, body.
     """
     if not HAS_DDG:
-        print("[ERROR] duckduckgo-search is not installed.")
-        print("        Run: pip install duckduckgo-search")
+        print("[ERROR] ddgs (DuckDuckGo search) is not installed.")
+        print("        Run: pip install ddgs")
         return []
     try:
         with DDGS() as ddgs:
@@ -1058,7 +843,7 @@ def _infer_source(candidate: dict) -> str:
         "cfpb.gov": "CFPB",
         "bcb.gov.br": "BCB",
         "auspaynet.com.au": "AusPayNet",
-        "paymentscanada.ca": "Payments Canada",
+        "payments.ca": "Payments Canada",
         "cls-group.com": "CLS Group",
         "gsma.com": "GSMA",
         "iso.org": "ISO",
@@ -1098,26 +883,31 @@ def _infer_source(candidate: dict) -> str:
 
 
 def build_manifest(approved: list, group_id: str) -> dict:
-    """Build a YAML-ready manifest dict from approved candidates."""
+    """Build a candidate manifest (same schema as url-lists/groupNN.yaml) for review."""
     group_meta = GROUP_BY_ID[group_id.upper()]
-    gnum = group_id.lstrip("Gg").lstrip("0") or "1"
-
+    gnum = int(group_id.upper().lstrip("G"))
     documents = []
     for i, c in enumerate(approved, 1):
-        doc_id = f"g{gnum.zfill(2)}-auto-{i:03d}"
         source = _infer_source(c)
-        doc_type = _infer_doc_type(c)
-
         documents.append({
-            "id": doc_id,
+            "id": f"g{gnum:02d}-cand-{i:03d}",
             "label": c["title"] or f"{source} — {group_meta['title']}",
             "source": source,
-            "tier": "auto",
+            "regulator": "",
+            "jurisdiction": "",
+            "doc_type": "report",
+            "tier": "2",
             "url": c["url"],
-            "type": doc_type,
-            "notes": f"Auto-discovered. Score: {c['score']}. Query: {c['query_source'][:80]}",
+            "type": _infer_doc_type(c),
+            "expected_title": c["title"] or "",
+            "effective_date": "",
+            "status": "reference",
+            "licence": "public",
+            "access": "open",
+            "also_in": [],
+            "notes": f"CANDIDATE — verify before moving into group{gnum:02d}.yaml. Score {c['score']}; "
+                     f"query: {c['query_source'][:80]}",
         })
-
     return {
         "group": group_id.upper(),
         "group_title": group_meta["title"],
@@ -1127,23 +917,18 @@ def build_manifest(approved: list, group_id: str) -> dict:
 
 
 def save_manifest(manifest: dict, output_dir: Path) -> Path:
-    """Write manifest to a YAML file. Returns the file path."""
-    group_id = manifest["group"]
-    gnum = group_id.lstrip("G").zfill(2)
+    """Write candidates to <output_dir>/groupNN-candidates-<timestamp>.yaml.
+
+    Curated manifests in url-lists/ are never overwritten: review the candidates,
+    then copy the good entries (with a verified expected_title) into groupNN.yaml.
+    """
+    from datetime import datetime
+    gnum = int(manifest["group"].lstrip("G"))
     output_dir.mkdir(parents=True, exist_ok=True)
-    out_path = output_dir / f"group{gnum}.yaml"
-
-    # If file already exists, back it up
-    if out_path.exists():
-        backup = out_path.with_suffix(".yaml.bak")
-        out_path.rename(backup)
-        print(f"  [backup] Existing manifest backed up → {backup.name}")
-
+    out_path = output_dir / f"group{gnum:02d}-candidates-{datetime.now():%Y%m%d-%H%M%S}.yaml"
     with open(out_path, "w", encoding="utf-8") as fh:
-        yaml.dump(manifest, fh, default_flow_style=False,
-                  allow_unicode=True, sort_keys=False, width=120)
-
-    print(f"  [saved] Manifest written → {out_path}")
+        yaml.safe_dump(manifest, fh, allow_unicode=True, sort_keys=False, width=120)
+    print(f"  [saved] Candidates written → {out_path}")
     return out_path
 
 
@@ -1159,8 +944,8 @@ def run_discovery(group_id: str, output_dir: Path,
     Returns the saved manifest path, or None if user chose 'none'.
     """
     if not HAS_DDG:
-        print("\n[ERROR] duckduckgo-search is required for auto-discovery.")
-        print("        Install it with:  pip install duckduckgo-search\n")
+        print("\n[ERROR] ddgs (DuckDuckGo search) is required for auto-discovery.")
+        print("        Install it with:  pip install ddgs\n")
         return None
 
     group_id = group_id.upper()
@@ -1193,8 +978,9 @@ def run_discovery(group_id: str, output_dir: Path,
     manifest = build_manifest(approved, group_id)
     out_path = save_manifest(manifest, output_dir)
 
-    print(f"\n  {len(approved)} document(s) saved to manifest.")
-    print(f"  You can now run:  python main.py --group {group_id}\n")
+    print(f"\n  {len(approved)} candidate(s) saved for review.")
+    print(f"  Review them, move verified entries into url-lists/group{int(group_id[1:]):02d}.yaml,")
+    print(f"  then run:  python main.py validate && python main.py build --group {group_id}\n")
     return out_path
 
 
@@ -1212,8 +998,8 @@ Examples:
     )
     parser.add_argument("--group", "-g", required=True,
                         help="Group to discover: G01–G16 or ALL")
-    parser.add_argument("--output", "-o", default="url-lists",
-                        help="Directory to save YAML manifests (default: url-lists/)")
+    parser.add_argument("--output", "-o", default="url-lists/candidates",
+                        help="Directory for candidate YAML files (default: url-lists/candidates/)")
     parser.add_argument("--max-results", type=int, default=8,
                         help="Max DuckDuckGo results per query (default: 8)")
     parser.add_argument("--min-score", type=int, default=1,

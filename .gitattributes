@@ -1,0 +1,3 @@
+*.pdf binary
+knowledge-base/** linguist-documentation
+knowledge-base/_export/** linguist-generated

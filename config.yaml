@@ -1,49 +1,36 @@
-# Payments KB Builder — Configuration File
+# Payments KB Builder — configuration
 # ============================================================
-# Edit this file before running main.py.
-# All paths can be absolute or relative to your home directory (~).
+# Relative paths are resolved against the repository root, so the same
+# file works on a laptop and inside GitHub Actions.
 # ============================================================
 
-# ── Paths ───────────────────────────────────────────────────
-kb_root: "~/Documents/payments-kb"      # Absolute or ~ path to KB root
-url_list_dir: "url-lists"               # Directory containing group YAML files
-                                        # (relative to this script, or absolute)
+kb_root: "knowledge-base"          # where the library is written (committed to GitHub)
+url_list_dir: "url-lists"          # curated source manifests (groupNN.yaml)
+taxonomy_file: "taxonomy.yaml"     # 16-group taxonomy (single source of truth)
 
-# ── Download Settings ────────────────────────────────────────
 download:
-  retry_count: 3
-  retry_backoff_seconds: [5, 15, 45]    # Seconds between retries
-  timeout_seconds: 30                   # Per-request connection timeout
-  rate_limit_wait_seconds: 60           # Wait time on HTTP 429
-  user_agent: "PaymentsKB-Builder/1.0 (research; contact: payments-kb@example.com)"
-  respect_robots_txt: false              # Set to false for known-public regulatory domains
+  # Identifies the bot honestly, with a link back to this repository.
+  user_agent: "Mozilla/5.0 (compatible; KB-Payments-Builder/2.0; +https://github.com/Arshadjiwani13/KB-Payments)"
+  timeout_seconds: 60
+  retries: 3                       # only for timeouts, 429 and 5xx (404/403 fail fast)
+  backoff_factor: 2                # 2s, 4s, 8s … ; Retry-After is honoured
+  workers: 6                       # parallel downloads across hosts
+  per_host_delay_seconds: 1.0      # politeness: min gap between requests to one host
+  respect_robots_txt: true
+  max_file_mb: 80                  # refuse larger responses
+  follow_pdf_from_landing_page: true
 
-# ── Conversion Settings ──────────────────────────────────────
+verification:
+  min_title_overlap: 0.75          # share of expected_title words that must appear in the fetched document
+
+storage:
+  keep_original_pdfs: true         # commit original PDFs next to the Markdown
+  max_original_mb: 40              # larger originals are not committed (Markdown still is)
+
 conversion:
-  chunk_size_pages: 80                  # PDFs > this page count are split into chunks
-  pdf_engine: "pdfminer"               # pdfminer | pymupdf
-  html_engine: "beautifulsoup"
-  preserve_tables: true                 # Extract and convert tables to GFM markdown
-  describe_visuals: true                # Generate diagram/architecture description blocks
-  strip_repeated_headers: true          # Remove repeating page headers/footers
+  workers: 4                       # parallel PDF conversion processes
 
-# ── Run Mode ─────────────────────────────────────────────────
-run_mode:
-  download_only: false    # true = download phase only, skip conversion
-  convert_only: false     # true = conversion phase only, skip download
-  incremental: false      # true = skip already-downloaded files
-  groups: ["ALL"]         # Groups to process when no --group flag given; use ["ALL"] for all
-
-# ── Auto-Discovery Settings ──────────────────────────────────
-# Used when running with --auto-discover or --rediscover flags.
-discovery:
-  max_results_per_query: 8             # DuckDuckGo results fetched per search query
-  min_score: 1                         # Minimum relevance score to show in review table
-                                        # (0 = show everything, 3 = trusted domains only)
-  delay_seconds: 1.5                   # Pause between queries (polite rate limiting)
-
-# ── Logging ──────────────────────────────────────────────────
-logging:
-  log_dir: "_logs"                      # Relative to kb_root
-  log_level: "INFO"                     # DEBUG | INFO | WARNING | ERROR
-  print_summary: true                   # Print per-group summary tables to console
+chunking:                          # retrieval-ready JSONL export
+  target_tokens: 900
+  max_tokens: 1400
+  overlap_tokens: 120

@@ -1,0 +1,139 @@
+# Canonical 16-group payments taxonomy (v5, 6 layers).
+# Single source of truth: read by main.py (kb_builder) and discover.py.
+# Edit here only; README tables are generated from this file.
+version: v5
+layers:
+  1: Payment rails & instruments
+  2: Standards, digital & open banking
+  3: Governance, risk & economics
+  4: Technology & operations
+  5: User experience & channels
+  6: Data, analytics & reporting
+groups:
+- id: G01
+  layer: 1
+  folder: G01-retail-low-value
+  title: Retail Low-Value Payments
+  schemes: ACH, BACS, SEPA SCT/SDD, NACHA, BECS, NACH, GIRO, direct debit
+  subtopics: individual/bulk/batch booking · mandate lifecycle · PAIN.003 · return codes · EPC scheme rules · future-dated
+    scheduling · SEPA SCT/SDD · NACHA ACH · BACS direct credit/debit · NACH India · BECS Australia · GIRO Singapore
+- id: G02
+  layer: 1
+  folder: G02-faster-rtp
+  title: Faster & Real-Time Payments
+  schemes: UPI, FedNow, Pix, FPS, SEPA Instant, PayNow, FAWRAN, QPAY
+  subtopics: R2P · pain.013/014 · EPC R2P · proxy/alias · beneficiary lookup · scheme membership check · throttling
+    · scheme config · UPI India · FedNow US · Pix Brazil · FPS UK · SEPA SCT Inst · PayNow Singapore · FAWRAN Qatar
+    · NPP Australia · PromptPay Thailand
+- id: G03
+  layer: 1
+  folder: G03-wholesale-lvps
+  title: Wholesale & Large-Value Payment Systems (LVPS)
+  schemes: RTGS, Fedwire, CHAPS, TARGET2/T2, CHIPS, MEPS+, SARIE
+  subtopics: intraday liquidity · LSM · gridlock resolution · VAM · GLCM · ear marking · NSF / pay-no-pay check
+    · scheme/clearing/settlement cutoffs · SWIFT MT/MX · TARGET2 ECB · Fedwire Federal Reserve · CHAPS Bank of England
+    · CHIPS clearing house · MEPS+ Singapore · SARIE Saudi Arabia
+- id: G04
+  layer: 1
+  folder: G04-card-payments
+  title: Card Payments
+  schemes: Visa, Mastercard, Amex, RuPay, EMV, PCI DSS, 3DS, ISO 8583
+  subtopics: EMV chip · contactless · CNP · interchange · PCI DSS · 3D Secure · chargebacks · network tokenization
+    · auth/clearing/settlement cycle · ISO 8583 · acquiring · issuing · scheme fees · dispute management
+- id: G05
+  layer: 1
+  folder: G05-cross-border
+  title: Cross-Border Payments
+  schemes: SWIFT gpi, CLS, Nexus, mBridge, G20 roadmap, correspondent banking
+  subtopics: correspondent banking · FX mechanics · CLS · G20 roadmap · Nexus · mBridge · remittances · nostro/vostro
+    · PvP · de-risking · gateway selection · copy service · currency cutoff · time zone cutoff · SWIFT gpi · CBPR+
+    · cross-border interoperability
+- id: G06
+  layer: 1
+  folder: G06-trade-finance
+  title: Trade Finance Payments
+  schemes: LC, UCP 600, URDG 758, MT700/760/767/798, SCF, collections
+  subtopics: letters of credit · collections · bank guarantees · standby LC · supply chain finance · SCF · MT700/760/767/798
+    series · UCP 600 · URDG 758 · open account · receivables finance · documentary credit · forfaiting · factoring
+    · trade credit insurance
+- id: G07
+  layer: 2
+  folder: G07-messaging-standards
+  title: Payment Messaging Standards
+  schemes: ISO 20022 pain/pacs/camt, SWIFT MT Cat 1–9, ISO 8583, CBPR+, HVPS+
+  subtopics: ISO 20022 pain · pacs · camt · SWIFT MT Cat 1–9 all families · ISO 8583 card messages · CBPR+ · HVPS+
+    · CGI-MP · UETR · MT↔MX mapping · statements · advices · PAIN.003 · local/domestic scheme formats · message
+    translation framework
+- id: G08
+  layer: 2
+  folder: G08-digital-emerging
+  title: Digital & Emerging Payments
+  schemes: CBDC, stablecoins, mobile wallets, BNPL, QR, A2A, embedded finance
+  subtopics: mobile wallets · NFC · CBDC retail & wholesale · stablecoins · crypto payment rails · BNPL · QR code
+    payments · embedded finance · A2A payments · super app ecosystems · global digital wallet management · tokenised
+    deposits · Project mBridge · digital euro · e-CNY
+- id: G09
+  layer: 2
+  folder: G09-open-banking-apis
+  title: Open Banking & APIs
+  schemes: PSD2/PSD3, UK Open Banking, OBIE, VRP, Berlin Group, Account Aggregator
+  subtopics: PSD2/PSD3 EU directive · UK Open Banking · OBIE · AIS · PISP · ASPSP roles · variable recurring payments
+    VRP · Berlin Group NextGenPSD2 · Account Aggregator India · CDR Australia · open finance · API interoperability
+    standards · consent management · screen scraping ban · SCA
+- id: G10
+  layer: 3
+  folder: G10-risk-fraud-compliance
+  title: Payment Risk, Fraud, Screening & Compliance
+  schemes: FATF R16, OFAC, Wolfsberg, PCI DSS, AML/CFT, sanctions screening
+  subtopics: credit/liquidity/operational/legal/systemic risk taxonomy · sanctions screening · OFAC · Wolfsberg
+    · FATF R16 · SWIFT Sanctions Screening · AML/CFT monitoring · APP fraud · CNP fraud · FinCrime integration ·
+    PCI DSS · block & freeze · RFI screening · sanctions case lifecycle · ID rules
+- id: G11
+  layer: 3
+  folder: G11-fmi-governance
+  title: FMI Governance & Regulation
+  schemes: PFMI 24 principles, BIS CPMI, IOSCO, central bank oversight
+  subtopics: PFMI 24 principles · BIS CPMI · IOSCO · payment system law · central bank oversight · systemic importance
+    · access policy · non-bank PSP access · competition rules · oversight framework · recovery & resolution · designation
+    criteria · tiered access
+- id: G12
+  layer: 3
+  folder: G12-payment-economics
+  title: Payment Economics & Business Models
+  schemes: interchange, acquiring P&L, scheme fees, network effects, billing
+  subtopics: interchange · acquiring P&L · processor revenue · scheme fees · network effects · open/closed loop
+    · billing framework · fees lookup · billing tariff · scheme commercial models · issuer economics · four-party
+    model · payment value chain economics
+- id: G13
+  layer: 4
+  folder: G13-technology-stack
+  title: Payment Technology Stack
+  schemes: payment hubs, HSM, tokenization, cloud, microservices, STP engines
+  subtopics: payment processing engines & hubs · switching · routing · settlement engines · HSM · key management
+    · EMV chip · tokenization · gateway architecture · cloud · microservices · STP engines · translation engine
+    · enrichment · bank routing · maker-checker · event streaming · certification frameworks
+- id: G14
+  layer: 4
+  folder: G14-payment-operations
+  title: Payment Operations
+  schemes: STP, SWIFT gpi, UETR, investigations, nostro recon, mandate ops
+  subtopics: STP · enrichment · repair · prioritisation · SWIFT gpi · UETR lifecycle · recalls/returns · investigations
+    · camt.110/111 · nostro/VAM recon · statement recon · mandate ops · future-dated queue · payment activity tracking
+    · inquiry service · copy archive service · account posting · bank internal/interim/final cutoffs
+- id: G15
+  layer: 5
+  folder: G15-ux-channels
+  title: Payment User Experience & Channels
+  schemes: internet banking, corporate portals, ERP H2H, POS, PSP gateway
+  subtopics: internet & mobile banking UX · corporate banking portals · ERP system H2H integration · branch · IVR
+    · ATM channels · standing orders · payment method selection · POS terminal · merchant checkout · PSP gateway
+    & checkout UX · in-app & messaging app payments · market infrastructure connectivity · customer cutoff · same-day
+    deadlines
+- id: G16
+  layer: 6
+  folder: G16-data-analytics
+  title: Payments Data Platform, Analytics & Reporting
+  schemes: PDP, MI reports, regulatory data, data warehouse, reconciliation
+  subtopics: Payments Data Platform (PDP) · MI reports · regulatory data (RFD) · regulatory reporting frameworks
+    · payment data warehouse & governance · payment activity tracking · reconciliation engine · Payments inquiry
+    API · analytics · KPIs · BI dashboards · transaction monitoring data · CCAR/DFAST · Basel III reporting

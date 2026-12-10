@@ -1,30 +1,14 @@
-# Payments KB Builder — PRD v1.0 Dependencies
-# Install with: pip install -r requirements.txt
-#
-# Note on camelot-py:
-#   macOS: pip install camelot-py[cv]
-#   Also requires ghostscript: brew install ghostscript
-#   If camelot fails to install, the script runs without it (tables use pdfminer extraction instead)
-#
-# Note on PyMuPDF:
-#   Installs as 'fitz' module: pip install PyMuPDF
+# Payments KB Builder — runtime dependencies (tested versions as lower bounds)
+# Install:  pip install -r requirements.txt
+requests>=2.32,<3
+urllib3>=2.2,<3
+PyYAML>=6.0,<7
+PyMuPDF>=1.26            # PDF parsing (imported as `pymupdf`)
+pymupdf4llm>=0.0.27      # PDF → Markdown with headings and tables
+trafilatura>=2.0,<3      # HTML main-content → Markdown
+beautifulsoup4>=4.12,<5
+lxml>=5.0
+html2text>=2024.2.26     # HTML fallback converter
 
-requests>=2.31.0
-PyYAML>=6.0
-tqdm>=4.66.0
-
-# PDF engines
-pdfminer.six>=20221105
-PyMuPDF>=1.23.0
-
-# HTML engines
-beautifulsoup4>=4.12.3
-html2text>=2020.1.16
-lxml>=4.9.0
-
-# Table extraction
-tabulate>=0.9.0
-# camelot-py[cv]>=0.11.0   # Uncomment after installing ghostscript: brew install ghostscript
-
-# Auto-discovery (Option C hybrid search)
-duckduckgo-search>=6.0
+# Optional: web-search discovery (python main.py discover)
+ddgs>=9.0
