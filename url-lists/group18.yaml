@@ -465,16 +465,16 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF"
-    alt_urls: []
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13751"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/475MDA65A2A40240B4510BB6301A33C9ECBFE.PDF"]
+    type: html
     expected_title: "Cyber Resilience and Digital Payment Security Controls for non-bank Payment System Operators"
     effective_date: "2026-11-05"
     status: in-force
     licence: public
     access: open
     also_in: [G10, G13]
-    notes: "Consolidates the July 2024 directions: board IS policy, cyber crisis plan, cloud and API security, incident reporting, mobile/card/PPI payment controls; phased deadlines by PSO size"
+    notes: "Consolidates the July 2024 directions: board IS policy, cyber crisis plan, cloud and API security, incident reporting, mobile/card/PPI payment controls; phased deadlines by PSO size. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls. HTML page is RBI/DPSS/2026-27/475 of 5 Nov 2026."
 
   # ── Tier 0/1B — Global standards (BCBS, FSB, BIS FSI) ─────────────────────
 

@@ -277,15 +277,16 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/107MDITGOVERNANCE3303572008604C67AC25B84292D85567.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12562"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/107MDITGOVERNANCE3303572008604C67AC25B84292D85567.PDF"]
+    type: html
     expected_title: "RBI/2023-24/107"
     effective_date: "2024-04-01"
     status: in-force
     licence: public
     access: open
     also_in: [G11, G18]
-    notes: "Consolidated Indian IT governance rules — IT/infosec risk, cryptographic and access controls, BCP/DR, IS audit"
+    notes: "Consolidated Indian IT governance rules — IT/infosec risk, cryptographic and access controls, BCP/DR, IS audit. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."
 
   - id: g13-021
     label: "RBI — Master Direction on Outsourcing of Information Technology Services (2023)"
@@ -294,15 +295,16 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/102MDITSERVICES56B33FD530B1433187D75CB7C06C8F70.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12486"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/102MDITSERVICES56B33FD530B1433187D75CB7C06C8F70.PDF"]
+    type: html
     expected_title: "RBI/2023-24/102"
     effective_date: "2023-10-01"
     status: in-force
     licence: public
     access: open
     also_in: [G11, G18]
-    notes: "Indian IT/cloud outsourcing rules — materiality, cloud computing annex, data localisation, exit strategy, concentration risk"
+    notes: "Indian IT/cloud outsourcing rules — materiality, cloud computing annex, data localisation, exit strategy, concentration risk. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."
 
   # ── Tier 1A — Cryptography, key management, HSM, tokenisation ──────────
 

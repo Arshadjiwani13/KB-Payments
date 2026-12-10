@@ -391,15 +391,16 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1B"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT9967BC52F8F55C4ACB81C548E7EA1FC245.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12759"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT9967BC52F8F55C4ACB81C548E7EA1FC245.PDF"]
+    type: html
     expected_title: "beneficiary bank account name look-up facility"
     effective_date: "2025-04-01"
     status: in-force
     licence: public
     access: open
     also_in: [G03, G10]
-    notes: "India's payee-name verification mandate extended from UPI/IMPS to RTGS/NEFT via NPCI — confirmation-of-payee benchmark (title phrase is on page 1 after the letterhead)"
+    notes: "India's payee-name verification mandate extended from UPI/IMPS to RTGS/NEFT via NPCI — confirmation-of-payee benchmark (title phrase is on page 1 after the letterhead). Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."
 
   # ── Tier 1C — Country / regional systems (India, Singapore, Thailand, GCC) ─
 
@@ -410,15 +411,16 @@ documents:
     jurisdiction: IN
     doc_type: framework
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/PAYMENTSVISION2025844D11300C884DC4ACB8E56B7348F4D4.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1202"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/PAYMENTSVISION2025844D11300C884DC4ACB8E56B7348F4D4.PDF"]
+    type: html
     expected_title: "Payments Vision 2025"
     effective_date: "2022-06"
     status: reference
     licence: public
     access: open
     also_in: [G01, G11]
-    notes: "RBI strategy covering UPI/IMPS growth, UPI internationalisation, fraud and grievance redress — policy context for India's RTP rails"
+    notes: "RBI strategy covering UPI/IMPS growth, UPI internationalisation, fraud and grievance redress — policy context for India's RTP rails. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."
 
   - id: g02-030
     label: "NPCI — UPI operating circulars (index page)"

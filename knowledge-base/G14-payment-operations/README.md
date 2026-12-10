@@ -4,7 +4,7 @@
 
 **Sub-topics:** STP · enrichment · repair · prioritisation · SWIFT gpi · UETR lifecycle · recalls/returns · investigations · camt.110/111 · nostro/VAM recon · statement recon · mandate ops · future-dated queue · payment activity tracking · inquiry service · copy archive service · account posting · bank internal/interim/final cutoffs
 
-Documents: **12** · available **10** · stale **0** · restricted (link only) **0** · missing **2**  
+Documents: **12** · available **11** · stale **0** · restricted (link only) **0** · missing **1**  
 Source list: [`url-lists/group14.yaml`](../../url-lists/group14.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -20,7 +20,7 @@ Source list: [`url-lists/group14.yaml`](../../url-lists/group14.yaml) · last re
 | `g14-021` | [MAS — Instructions on Financial Institutions Incident Notification and Reporting to MAS](docs/g14-021-mas-instructions-on-financial-institutions-incident-notifica.md) | Monetary Authority of Singapore | SG | guideline | 1C | in-force |  | ✅ |  |
 | `g14-022` | [ESAs — Final report on RTS and ITS on major ICT-related incident reporting under DORA (JC 2024 33)](docs/g14-022-esas-final-report-on-rts-and-its-on-major-ict-related-incide.md) | European Supervisory Authorities (EBA, EIOPA, ESMA) — Joint Committee | EU | standard | 1C | in-force | 2024-07-17 | ✅ | [PDF](originals/g14-022-esas-final-report-on-rts-and-its-on-major-ict-related-incide.pdf) |
 | `g14-023` | [ESAs — 2025 Report on major ICT-related incidents (JC 2026 16)](docs/g14-023-esas-2025-report-on-major-ict-related-incidents-jc-2026-16.md) | European Supervisory Authorities (EBA, EIOPA, ESMA) — Joint Committee | EU | statistics | 2 | reference | 2026-06-03 | ✅ | [PDF](originals/g14-023-esas-2025-report-on-major-ict-related-incidents-jc-2026-16.pdf) |
-| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2019-10-15 | ❌ BLOCKED |  |
+| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2019-10-15 | ✅ |  |
 
 ## Also relevant — stored in other groups
 
@@ -50,7 +50,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g07-003` | [ISO 20022 Registration Authority — ISO 20022 Message Definitions (catalogue: pain, pacs, camt, head)](../G07-messaging-standards/docs/g07-003-iso-20022-registration-authority-iso-20022-message-definitio.md) | G07 | GLOBAL | standard | 🔗 source link |
 | `g07-004` | [BIS CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments: updated report (Feb 2026)](../G07-messaging-standards/docs/g07-004-bis-cpmi-harmonised-iso-20022-data-requirements-for-enhancin.md) | G07 | GLOBAL | standard | ✅ |
 | `g11-018` | [Federal Reserve — Policy on Payment System Risk (as amended July 2023)](../G11-fmi-governance/docs/g11-018-federal-reserve-policy-on-payment-system-risk-as-amended-jul.md) | G11 | US | framework | ✅ |
-| `g13-008` | [EU — Regulation (EU) 2022/2554 on digital operational resilience (DORA)](../G13-technology-stack/docs/g13-008-eu-regulation-eu-20222554-on-digital-operational-resilience.md) | G13 | EU | regulation | 🔗 source link |
+| `g13-008` | [EU — Regulation (EU) 2022/2554 on digital operational resilience (DORA)](../G13-technology-stack/docs/g13-008-eu-regulation-eu-20222554-on-digital-operational-resilience.md) | G13 | EU | regulation | ✅ |
 | `g13-012` | [MAS — Notice FSM-N05 on Technology Risk Management (banks, 2024)](../G13-technology-stack/docs/g13-012-mas-notice-fsm-n05-on-technology-risk-management-banks-2024.md) | G13 | SG | regulation | ✅ |
 | `g13-015` | [MAS — Guidelines on Business Continuity Management (June 2022)](../G13-technology-stack/docs/g13-015-mas-guidelines-on-business-continuity-management-june-2022.md) | G13 | SG | guideline | ✅ |
 | `g15-008` | [Swift / CGI-MP — Common Global Implementation Market Practice (ISO 20022 corporate-to-bank)](../G15-ux-channels/docs/g15-008-swift-cgi-mp-common-global-implementation-market-practice-is.md) | G15 | GLOBAL | specification | 🔗 source link |
@@ -67,4 +67,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g19-029` | [Adyen Docs — Reversal (cancel or refund)](../G19-acquiring-performance/docs/g19-029-adyen-docs-reversal-cancel-or-refund.md) | G19 | GLOBAL | guideline | ✅ |
 | `g19-034` | [Stripe Docs — Receive payouts (payout schedules and timing)](../G19-acquiring-performance/docs/g19-034-stripe-docs-receive-payouts-payout-schedules-and-timing.md) | G19 | GLOBAL | guideline | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

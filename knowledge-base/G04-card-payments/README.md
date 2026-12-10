@@ -4,7 +4,7 @@
 
 **Sub-topics:** EMV chip · contactless · CNP · interchange · PCI DSS · 3D Secure · chargebacks · network tokenization · auth/clearing/settlement cycle · ISO 8583 · acquiring · issuing · scheme fees · dispute management
 
-Documents: **32** · available **24** · stale **0** · restricted (link only) **3** · missing **5**  
+Documents: **32** · available **25** · stale **0** · restricted (link only) **3** · missing **4**  
 Source list: [`url-lists/group04.yaml`](../../url-lists/group04.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -34,7 +34,7 @@ Source list: [`url-lists/group04.yaml`](../../url-lists/group04.yaml) · last re
 | `g04-024` | [QNA — QCB enables first fintech direct integration with NAPS and QPay (2025)](docs/g04-024-qna-qcb-enables-first-fintech-direct-integration-with-naps-a.md) | Qatar News Agency (Qatar Central Bank announcement) | QA | overview | 1C | reference | 2025-04-14 | ✅ |  |
 | `g04-025` | [MAS — Payment Systems (incl. NETS EFTPOS designated system)](docs/g04-025-mas-payment-systems-incl-nets-eftpos-designated-system.md) | Monetary Authority of Singapore | SG | overview | 1C | reference |  | ✅ |  |
 | `g04-027` | [MAS — Written reply on credit card fraud liability and dispute resolution (Feb 2026)](docs/g04-027-mas-written-reply-on-credit-card-fraud-liability-and-dispute.md) | Monetary Authority of Singapore | SG | overview | 1C | reference | 2026-02-12 | ✅ |  |
-| `g04-028` | [RBI — Commercial Banks: Credit Cards and Debit Cards (Issuance and Conduct) Directions, 2025](docs/g04-028-rbi-commercial-banks-credit-cards-and-debit-cards-issuance-a.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2025-11-28 | ❌ BLOCKED |  |
+| `g04-028` | [RBI — Commercial Banks: Credit Cards and Debit Cards (Issuance and Conduct) Directions, 2025](docs/g04-028-rbi-commercial-banks-credit-cards-and-debit-cards-issuance-a.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2025-11-28 | ✅ |  |
 | `g04-029` | [NPCI — RuPay product overview](docs/g04-029-npci-rupay-product-overview.md) | National Payments Corporation of India | IN | overview | 1C | reference |  | ❌ ROBOTS_DISALLOWED |  |
 | `g04-030` | [Federal Reserve Payments Study — Detailed NPIPS key findings (CY 2015–24)](docs/g04-030-federal-reserve-payments-study-detailed-npips-key-findings-c.md) | Board of Governors of the Federal Reserve System | US | statistics | 2 | reference |  | ✅ |  |
 | `g04-031` | [ECB — Card payments in Europe: current landscape and future prospects (2019)](docs/g04-031-ecb-card-payments-in-europe-current-landscape-and-future-pro.md) | European Central Bank | EU | report | 2 | reference | 2019-04 | ✅ | [PDF](originals/g04-031-ecb-card-payments-in-europe-current-landscape-and-future-pro.pdf) |
@@ -76,13 +76,13 @@ Each document is stored once; these live in another group but cover this group's
 | `g15-028` | [RBI — Authentication Mechanisms for Digital Payment Transactions Directions, 2025](../G15-ux-channels/docs/g15-028-rbi-authentication-mechanisms-for-digital-payment-transactio.md) | G15 | IN | regulation | ✅ |
 | `g17-026` | [RBI — Master Direction on Regulation of Payment Aggregators (Sep 2025, updated 11 Nov 2026)](../G17-licensing-conduct/docs/g17-026-rbi-master-direction-on-regulation-of-payment-aggregators-se.md) | G17 | IN | regulation | ✅ |
 | `g17-029` | [RBI — Harmonisation of TAT and customer compensation for failed transactions using authorised payment systems (2019)](../G17-licensing-conduct/docs/g17-029-rbi-harmonisation-of-tat-and-customer-compensation-for-faile.md) | G17 | IN | regulation | ✅ |
-| `g17-035` | [QCB — Payment Services Regulations (Circular 23/2021)](../G17-licensing-conduct/docs/g17-035-qcb-payment-services-regulations-circular-232021.md) | G17 | QA | regulation | 🔗 source link |
+| `g17-035` | [QCB — Payment Services Regulations (Circular 23/2021)](../G17-licensing-conduct/docs/g17-035-qcb-payment-services-regulations-circular-232021.md) | G17 | QA | regulation | ✅ |
 | `g19-001` | [Visa — Updates to Rules for Declined Transaction Resubmission and Use of Authorization Response Codes (AI10325, 2020; effective Apr 2021)](../G19-acquiring-performance/docs/g19-001-visa-updates-to-rules-for-declined-transaction-resubmission.md) | G19 | GLOBAL | rulebook | ✅ |
 | `g19-002` | [PayPal Business Resource Center — How to avoid excessive retries penalties (Visa and Mastercard retry programs)](../G19-acquiring-performance/docs/g19-002-paypal-business-resource-center-how-to-avoid-excessive-retri.md) | G19 | GLOBAL | guideline | ✅ |
 | `g19-003` | [Braintree (PayPal) — Merchant Advice Codes reference (Mastercard MAC 01–30, Visa retry advice)](../G19-acquiring-performance/docs/g19-003-braintree-paypal-merchant-advice-codes-reference-mastercard.md) | G19 | GLOBAL | specification | ✅ |
 | `g19-004` | [Mastercard — Transaction Processing Rules (incl. authorization reattempt and MAC rules)](../G19-acquiring-performance/docs/g19-004-mastercard-transaction-processing-rules-incl-authorization-r.md) | G19 | GLOBAL | rulebook | 🔗 source link |
 | `g19-008` | [Visa — Visa Acquirer Monitoring Program (VAMP) overview fact sheet (2025)](../G19-acquiring-performance/docs/g19-008-visa-visa-acquirer-monitoring-program-vamp-overview-fact-she.md) | G19 | GLOBAL | overview | ✅ |
-| `g19-010` | [RBI — Tokenisation – Card Transactions: Permitting Card-on-File Tokenisation (CoFT) Services (Sep 2021)](../G19-acquiring-performance/docs/g19-010-rbi-tokenisation-card-transactions-permitting-card-on-file-t.md) | G19 | IN | regulation | 🔗 source link |
+| `g19-010` | [RBI — Tokenisation – Card Transactions: Permitting Card-on-File Tokenisation (CoFT) Services (Sep 2021)](../G19-acquiring-performance/docs/g19-010-rbi-tokenisation-card-transactions-permitting-card-on-file-t.md) | G19 | IN | regulation | ✅ |
 | `g19-011` | [Visa — Visa Token Service (VTS) product page](../G19-acquiring-performance/docs/g19-011-visa-visa-token-service-vts-product-page.md) | G19 | GLOBAL | overview | ✅ |
 | `g19-012` | [Visa Developer — Visa Account Updater (VAU) documentation](../G19-acquiring-performance/docs/g19-012-visa-developer-visa-account-updater-vau-documentation.md) | G19 | GLOBAL | specification | ✅ |
 | `g19-015` | [Stripe Docs — Declines (issuer, blocked and invalid declines; retry guidance)](../G19-acquiring-performance/docs/g19-015-stripe-docs-declines-issuer-blocked-and-invalid-declines-ret.md) | G19 | GLOBAL | guideline | ✅ |
@@ -104,4 +104,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-010` | [Mastercard — Form 10-K for fiscal year 2025 (filed Feb 2026)](../G21-strategy-market-intelligence/docs/g21-010-mastercard-form-10-k-for-fiscal-year-2025-filed-feb-2026.md) | G21 | US | report | ✅ |
 | `g21-014` | [Network International — Annual Report and Accounts 2023 (last public annual report)](../G21-strategy-market-intelligence/docs/g21-014-network-international-annual-report-and-accounts-2023-last-p.md) | G21 | AE | report | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

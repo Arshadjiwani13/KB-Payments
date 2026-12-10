@@ -244,16 +244,16 @@ documents:
     jurisdiction: AE
     doc_type: regulation
     tier: "1A"
-    url: "https://www.uaelegislation.gov.ae/en/legislations/3284/download"
-    alt_urls: []
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_6185_VER1.pdf"
+    alt_urls: ["https://www.uaelegislation.gov.ae/en/legislations/3284/download"]
     type: pdf
     expected_title: "Regarding the Central Bank, Regulation of Financial Institutions and Activities"
     effective_date: "2025-09-16"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: [G11]
-    notes: "New CBUAE law replacing Decretal Federal Law 14/2018: licensed financial activities (incl. payment services, SVF, virtual-asset payments), enforcement, consumer protection; transition to 16 Sep 2026. Cloudflare 403 to scripts — URL confirmed via search; drop file in _manual/"
+    notes: "New CBUAE law replacing Decretal Federal Law 14/2018: licensed financial activities (incl. payment services, SVF, virtual-asset payments), enforcement, consumer protection; transition to 16 Sep 2026. Alt copy: official English text from the CBUAE Rulebook (linked from centralbank.ae/en/legislation); uaelegislation.gov.ae returns 403; original URL kept in alt_urls."
 
   - id: g17-014
     label: "UAE — Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL)"
@@ -650,16 +650,16 @@ documents:
     jurisdiction: QA
     doc_type: regulation
     tier: "1C"
-    url: "https://www.qcb.gov.qa/en/Pages/default.aspx"
-    alt_urls: []
-    type: html
-    expected_title: "Payment Services Regulations"
+    url: "https://www.qcb.gov.qa/Services/Financial%20Technology/PSR%20Final%20-%20English.pdf"
+    alt_urls: ["https://www.qcb.gov.qa/en/Pages/default.aspx"]
+    type: pdf
+    expected_title: "Payment Services Regulation"
     effective_date: "2021-09-15"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: [G02, G04]
-    notes: "QCB PSP licensing categories, capital, safeguarding and data-localisation rules (updated PSP business rules reported May 2024); qcb.gov.qa fails TLS verification — landing page only, drop text in _manual/"
+    notes: "QCB PSP licensing categories, capital, safeguarding and data-localisation rules (updated PSP business rules reported May 2024). Document URL is the official QCB English PDF; qcb.gov.qa fails TLS verification for the builder, so the PDF (obtained via WebFetch, verified 46 pages) is in knowledge-base/_manual/g17-035.pdf; old landing page kept in alt_urls."
 
   - id: g17-036
     label: "Al Tamimi & Company — Qatar Central Bank issues the Payment Services Regulations"

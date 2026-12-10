@@ -4,7 +4,7 @@
 
 **Sub-topics:** mobile wallets · NFC · CBDC retail & wholesale · stablecoins · crypto payment rails · BNPL · QR code payments · embedded finance · A2A payments · super app ecosystems · global digital wallet management · tokenised deposits · Project mBridge · digital euro · e-CNY
 
-Documents: **33** · available **31** · stale **0** · restricted (link only) **0** · missing **2**  
+Documents: **33** · available **33** · stale **0** · restricted (link only) **0** · missing **0**  
 Source list: [`url-lists/group08.yaml`](../../url-lists/group08.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -31,7 +31,7 @@ Source list: [`url-lists/group08.yaml`](../../url-lists/group08.yaml) · last re
 | `g08-020` | [MAS — Purpose Bound Money (PBM) Technical Whitepaper](docs/g08-020-mas-purpose-bound-money-pbm-technical-whitepaper.md) | Monetary Authority of Singapore | SG | specification | 1C | reference | 2023-06 | ✅ | [PDF](originals/g08-020-mas-purpose-bound-money-pbm-technical-whitepaper.pdf) |
 | `g08-021` | [MAS Project Guardian — Guardian Fixed Income Framework (2025)](docs/g08-021-mas-project-guardian-guardian-fixed-income-framework-2025.md) | Monetary Authority of Singapore | SG | framework | 1C | reference | 2025-11 | ✅ | [PDF](originals/g08-021-mas-project-guardian-guardian-fixed-income-framework-2025.pdf) |
 | `g08-022` | [MAS Project Guardian — Operationalising Tokenised Funds (2025)](docs/g08-022-mas-project-guardian-operationalising-tokenised-funds-2025.md) | Monetary Authority of Singapore | SG | report | 1C | reference | 2025-11 | ✅ | [PDF](originals/g08-022-mas-project-guardian-operationalising-tokenised-funds-2025.pdf) |
-| `g08-023` | [RBI — Concept Note on Central Bank Digital Currency (e-Rupee) (2022)](docs/g08-023-rbi-concept-note-on-central-bank-digital-currency-e-rupee-20.md) | Reserve Bank of India | IN | report | 1C | reference | 2022-10 | ❌ BLOCKED |  |
+| `g08-023` | [RBI — Concept Note on Central Bank Digital Currency (e-Rupee) (2022)](docs/g08-023-rbi-concept-note-on-central-bank-digital-currency-e-rupee-20.md) | Reserve Bank of India | IN | report | 1C | reference | 2022-10 | ✅ |  |
 | `g08-024` | [ECB — Preparation phase of a digital euro: Closing report (2025)](docs/g08-024-ecb-preparation-phase-of-a-digital-euro-closing-report-2025.md) | European Central Bank | EU | report | 1C | reference | 2025-10-30 | ✅ | [PDF](originals/g08-024-ecb-preparation-phase-of-a-digital-euro-closing-report-2025.pdf) |
 | `g08-025` | [European Commission — Proposal for a Regulation on the establishment of the digital euro (COM(2023) 369)](docs/g08-025-european-commission-proposal-for-a-regulation-on-the-establi.md) | European Commission / Publications Office | EU | regulation | 1A | consultation | 2023-06-28 | ✅ | [PDF](originals/g08-025-european-commission-proposal-for-a-regulation-on-the-establi.pdf) |
 | `g08-026` | [GSMA — State of the Industry Report on Mobile Money 2026](docs/g08-026-gsma-state-of-the-industry-report-on-mobile-money-2026.md) | GSMA | GLOBAL | statistics | 2 | reference | 2026 | ✅ | [PDF](originals/g08-026-gsma-state-of-the-industry-report-on-mobile-money-2026.pdf) |
@@ -41,7 +41,7 @@ Source list: [`url-lists/group08.yaml`](../../url-lists/group08.yaml) · last re
 | `g08-030` | [EMVCo — EMV QR Codes overview (merchant- and consumer-presented)](docs/g08-030-emvco-emv-qr-codes-overview-merchant-and-consumer-presented.md) | EMVCo | GLOBAL | standard | 1B | in-force |  | ✅ |  |
 | `g08-031` | [BIS Quarterly Review — Buy now, pay later: a cross-country analysis (Dec 2023)](docs/g08-031-bis-quarterly-review-buy-now-pay-later-a-cross-country-analy.md) | Bank for International Settlements | GLOBAL | report | 2 | reference | 2023-12 | ✅ | [PDF](originals/g08-031-bis-quarterly-review-buy-now-pay-later-a-cross-country-analy.pdf) |
 | `g08-032` | [FATF — Seventh Targeted Update on Implementation of the FATF Standards on Virtual Assets and VASPs (2026)](docs/g08-032-fatf-seventh-targeted-update-on-implementation-of-the-fatf-s.md) | Financial Action Task Force (copy hosted by FIAU Malta) | GLOBAL | report | 1B | reference | 2026-07 | ✅ | [PDF](originals/g08-032-fatf-seventh-targeted-update-on-implementation-of-the-fatf-s.pdf) |
-| `g08-033` | [FATF — Updated Guidance for a Risk-Based Approach to Virtual Assets and VASPs (2021)](docs/g08-033-fatf-updated-guidance-for-a-risk-based-approach-to-virtual-a.md) | Financial Action Task Force | GLOBAL | guideline | 1A | in-force | 2021-10 | ❌ BLOCKED |  |
+| `g08-033` | [FATF — Updated Guidance for a Risk-Based Approach to Virtual Assets and VASPs (2021)](docs/g08-033-fatf-updated-guidance-for-a-risk-based-approach-to-virtual-a.md) | Financial Action Task Force | GLOBAL | guideline | 1A | in-force | 2021-10 | ✅ | [PDF](originals/g08-033-fatf-updated-guidance-for-a-risk-based-approach-to-virtual-a.pdf) |
 
 ## Also relevant — stored in other groups
 
@@ -71,4 +71,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-003` | [Capgemini — World Payments Report 2027: The rise of accelerated intelligent money in B2B payments (Sep 2026)](../G21-strategy-market-intelligence/docs/g21-003-capgemini-world-payments-report-2027-the-rise-of-accelerated.md) | G21 | GLOBAL | report | ✅ |
 | `g21-018` | [MAS — Annual Report 2025/2026: Innovative and Inclusive Financial Centre (payments chapter)](../G21-strategy-market-intelligence/docs/g21-018-mas-annual-report-20252026-innovative-and-inclusive-financia.md) | G21 | SG | report | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

@@ -4,7 +4,7 @@
 
 **Sub-topics:** ISO 20022 pain · pacs · camt · SWIFT MT Cat 1–9 all families · ISO 8583 card messages · CBPR+ · HVPS+ · CGI-MP · UETR · MT↔MX mapping · statements · advices · PAIN.003 · local/domestic scheme formats · message translation framework
 
-Documents: **27** · available **24** · stale **0** · restricted (link only) **0** · missing **3**  
+Documents: **27** · available **25** · stale **0** · restricted (link only) **0** · missing **2**  
 Source list: [`url-lists/group07.yaml`](../../url-lists/group07.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -33,7 +33,7 @@ Source list: [`url-lists/group07.yaml`](../../url-lists/group07.yaml) · last re
 | `g07-024` | [Bank of England — ISO 20022 CHAPS/RTGS change requests (Dec 2025) for November 2026: CHAPS Direct Participants](docs/g07-024-bank-of-england-iso-20022-chapsrtgs-change-requests-dec-2025.md) | Bank of England | GB | specification | 1C | in-force | 2026-11 | ✅ | [PDF](originals/g07-024-bank-of-england-iso-20022-chapsrtgs-change-requests-dec-2025.pdf) |
 | `g07-025` | [MAS / Swift — ISO 20022 Adoption Study for the Monetary Authority of Singapore (MEPS+, 2021)](docs/g07-025-mas-swift-iso-20022-adoption-study-for-the-monetary-authorit.md) | Monetary Authority of Singapore / SWIFT | SG | report | 1C | reference | 2021-06-24 | ✅ | [PDF](originals/g07-025-mas-swift-iso-20022-adoption-study-for-the-monetary-authorit.pdf) |
 | `g07-027` | [CBUAE — CBUAE collaborates with SWIFT to enhance speed and transparency of cross-border payments (UAEFTS gpi/UETR, 2021)](docs/g07-027-cbuae-cbuae-collaborates-with-swift-to-enhance-speed-and-tra.md) | Central Bank of the UAE | AE | overview | 1C | in-force | 2021-05-05 | ✅ | [PDF](originals/g07-027-cbuae-cbuae-collaborates-with-swift-to-enhance-speed-and-tra.pdf) |
-| `g07-028` | [RBI — Adoption of ISO 20022 messaging standard in Next Generation RTGS (NG-RTGS) system (Dec 2012)](docs/g07-028-rbi-adoption-of-iso-20022-messaging-standard-in-next-generat.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2012-12-31 | ❌ BLOCKED |  |
+| `g07-028` | [RBI — Adoption of ISO 20022 messaging standard in Next Generation RTGS (NG-RTGS) system (Dec 2012)](docs/g07-028-rbi-adoption-of-iso-20022-messaging-standard-in-next-generat.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2012-12-31 | ✅ |  |
 | `g07-029` | [BIS CPMI Brief No 11 — The future of financial messaging: navigating the ISO 20022 migration journey (April 2026)](docs/g07-029-bis-cpmi-brief-no-11-the-future-of-financial-messaging-navig.md) | Bank for International Settlements — Committee on Payments and Market Infrastructures | GLOBAL | report | 2 | reference | 2026-04 | ✅ | [PDF](originals/g07-029-bis-cpmi-brief-no-11-the-future-of-financial-messaging-navig.pdf) |
 | `g07-030` | [BIS CPMI — Harmonisation of ISO 20022: partnering with industry for faster, cheaper, more transparent cross-border payments (Sep 2022)](docs/g07-030-bis-cpmi-harmonisation-of-iso-20022-partnering-with-industry.md) | Bank for International Settlements — Committee on Payments and Market Infrastructures | GLOBAL | report | 2 | reference | 2022-09 | ✅ | [PDF](originals/g07-030-bis-cpmi-harmonisation-of-iso-20022-partnering-with-industry.pdf) |
 
@@ -58,7 +58,6 @@ Each document is stored once; these live in another group but cover this group's
 | `g02-023` | [Australian Payments Plus — NPP Payment Initiation Messages: technical guidance v4.0 (2026)](../G02-faster-rtp/docs/g02-023-australian-payments-plus-npp-payment-initiation-messages-tec.md) | G02 | AU | guideline | ✅ |
 | `g03-014` | [Federal Reserve Financial Services — Fedwire Funds Service ISO 20022 Implementation Center](../G03-wholesale-lvps/docs/g03-014-federal-reserve-financial-services-fedwire-funds-service-iso.md) | G03 | US | specification | ✅ |
 | `g03-029` | [MAS — MEPS+ Non-Participant STP Fund Transfer pacs.009 Format (Sept 2026)](../G03-wholesale-lvps/docs/g03-029-mas-meps-non-participant-stp-fund-transfer-pacs009-format-se.md) | G03 | SG | specification | ✅ |
-| `g05-027` | [FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (incl. revised R16, 2025)](../G05-cross-border/docs/g05-027-fatf-international-standards-on-combating-mltfpf-the-fatf-re.md) | G05 | GLOBAL | standard | 🔗 source link |
 | `g06-016` | [ICC Digital Standards Initiative — Key Trade Documents and Data Elements (KTDDE) report (April 2024)](../G06-trade-finance/docs/g06-016-icc-digital-standards-initiative-key-trade-documents-and-dat.md) | G06 | GLOBAL | standard | ✅ |
 | `g06-017` | [ICC / WTO — Standards Toolkit for Cross-border Paperless Trade (2022)](../G06-trade-finance/docs/g06-017-icc-wto-standards-toolkit-for-cross-border-paperless-trade-2.md) | G06 | GLOBAL | guideline | ✅ |
 | `g09-003` | [CPMI — Promoting the harmonisation of APIs to enhance cross-border payments: recommendations and toolkit (2024)](../G09-open-banking-apis/docs/g09-003-cpmi-promoting-the-harmonisation-of-apis-to-enhance-cross-bo.md) | G09 | GLOBAL | standard | ✅ |
@@ -71,4 +70,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g16-020` | [GLEIF — The Legal Entity Identifier (LEI)](../G16-data-analytics/docs/g16-020-gleif-the-legal-entity-identifier-lei.md) | G16 | GLOBAL | overview | ✅ |
 | `g16-021` | [FSB — Implementation of the Legal Entity Identifier: Progress report (Oct 2024)](../G16-data-analytics/docs/g16-021-fsb-implementation-of-the-legal-entity-identifier-progress-r.md) | G16 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

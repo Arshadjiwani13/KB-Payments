@@ -59,4 +59,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-029` | [Bank of England & FCA — Artificial intelligence in UK financial services (2024 survey)](../G20-ai-agentic-payments/docs/g20-029-bank-of-england-fca-artificial-intelligence-in-uk-financial.md) | G20 | UK | report | ✅ |
 | `g20-034` | [WEF — Artificial Intelligence in Financial Services (white paper, Jan 2025)](../G20-ai-agentic-payments/docs/g20-034-wef-artificial-intelligence-in-financial-services-white-pape.md) | G20 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

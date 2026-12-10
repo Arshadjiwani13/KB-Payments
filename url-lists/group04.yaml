@@ -444,15 +444,16 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/155MD.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/155MD.PDF"]
+    type: html
     expected_title: "Credit Cards and Debit Cards: Issuance and Conduct"
     effective_date: "2025-11-28"
     status: in-force
     licence: public
     access: open
     also_in: []
-    notes: "Consolidated RBI card rules (updated to 1 Oct 2026), supersedes 2022 Master Direction; network choice, billing, co-branding"
+    notes: "Consolidated RBI card rules (updated to 1 Oct 2026), supersedes 2022 Master Direction; network choice, billing, co-branding. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls. HTML page is the version updated as on 1 Oct 2026."
 
   - id: g04-029
     label: "NPCI — RuPay product overview"

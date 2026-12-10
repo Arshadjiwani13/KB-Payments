@@ -34,6 +34,6 @@ tags:
 - **Publisher:** The Wolfsberg Group / International Chamber of Commerce / BAFT
 - **Source:** <https://db.wolfsberg-group.org/assets/5c770f68-6277-4443-931b-7750478f08e7/Trade%20Finance%20Principles.pdf>
 - **Detail:** Disallowed by robots.txt
-- **About:** Industry financial-crime control standard for LCs, collections, guarantees and open-account/SCF
+- **About:** Industry financial-crime control standard for LCs, collections, guarantees and open-account/SCF; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g06-019.pdf
 
 **To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g06-019.pdf` (PDF or HTML). The next build converts it automatically.

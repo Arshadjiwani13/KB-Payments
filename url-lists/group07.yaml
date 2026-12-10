@@ -429,15 +429,16 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CISO31122012F.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=7782"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CISO31122012F.PDF"]
+    type: html
     expected_title: "Adoption of ISO 20022 messaging standard"
     effective_date: "2012-12-31"
     status: in-force
     licence: public
     access: open
     also_in: [G03]
-    notes: "RBI circular mandating ISO 20022 in India's RTGS — India was an early ISO 20022 RTGS adopter (2013)"
+    notes: "RBI circular mandating ISO 20022 in India's RTGS — India was an early ISO 20022 RTGS adopter (2013). Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."
 
   # ── Tier 2 — Research and explainers ──────────────────────────────────
 

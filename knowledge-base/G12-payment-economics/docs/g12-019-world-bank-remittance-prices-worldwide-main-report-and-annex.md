@@ -5,6 +5,7 @@ group: G12
 group_title: Payment Economics & Business Models
 also_in:
 - G05
+- G21
 source: World Bank Group
 regulator: WB
 jurisdiction: GLOBAL

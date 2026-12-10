@@ -31,6 +31,6 @@ tags:
 - **Publisher:** The Wolfsberg Group
 - **Source:** <https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf>
 - **Detail:** Disallowed by robots.txt
-- **About:** Industry guidance on customer and transaction screening design, list management, fuzzy matching, tuning and testing
+- **About:** Industry guidance on customer and transaction screening design, list management, fuzzy matching, tuning and testing; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-015.pdf
 
 **To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g10-015.pdf` (PDF or HTML). The next build converts it automatically.

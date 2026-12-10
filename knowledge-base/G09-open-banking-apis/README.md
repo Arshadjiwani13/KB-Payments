@@ -61,7 +61,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g15-010` | [GSMA — Mobile Money API developer portal (specification)](../G15-ux-channels/docs/g15-010-gsma-mobile-money-api-developer-portal-specification.md) | G15 | GLOBAL | specification | ✅ |
 | `g16-026` | [Singapore — Personal Data Protection Act 2012 (Singapore Statutes Online)](../G16-data-analytics/docs/g16-026-singapore-personal-data-protection-act-2012-singapore-statut.md) | G16 | SG | regulation | ✅ |
 | `g16-028` | [UAE Government — Data protection laws (incl. Federal Decree-Law No. 45 of 2021, PDPL)](../G16-data-analytics/docs/g16-028-uae-government-data-protection-laws-incl-federal-decree-law.md) | G16 | AE | overview | ✅ |
-| `g16-029` | [India — The Digital Personal Data Protection Act, 2023](../G16-data-analytics/docs/g16-029-india-the-digital-personal-data-protection-act-2023.md) | G16 | IN | regulation | 🔗 source link |
+| `g16-029` | [India — The Digital Personal Data Protection Act, 2023](../G16-data-analytics/docs/g16-029-india-the-digital-personal-data-protection-act-2023.md) | G16 | IN | regulation | ✅ |
 | `g17-016` | [EU — Directive 2009/110/EC on electronic money institutions (EMD2, as adopted)](../G17-licensing-conduct/docs/g17-016-eu-directive-2009110ec-on-electronic-money-institutions-emd2.md) | G17 | EU | regulation | ✅ |
 | `g17-017` | [EBA — Guidelines on authorisation and registration under PSD2 (EBA/GL/2017/09, final report)](../G17-licensing-conduct/docs/g17-017-eba-guidelines-on-authorisation-and-registration-under-psd2.md) | G17 | EU | guideline | ✅ |
 | `g17-020` | [EU — Regulation (EU) 2016/679 General Data Protection Regulation (GDPR, as adopted)](../G17-licensing-conduct/docs/g17-020-eu-regulation-eu-2016679-general-data-protection-regulation.md) | G17 | EU | regulation | ✅ |
@@ -73,4 +73,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-006` | [OpenAI & Stripe — Agentic Commerce Protocol (ACP) documentation](../G20-ai-agentic-payments/docs/g20-006-openai-stripe-agentic-commerce-protocol-acp-documentation.md) | G20 | GLOBAL | specification | ✅ |
 | `g20-008` | [Google et al. — Universal Commerce Protocol (UCP) specification overview](../G20-ai-agentic-payments/docs/g20-008-google-et-al-universal-commerce-protocol-ucp-specification-o.md) | G20 | GLOBAL | specification | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

@@ -5,6 +5,7 @@ group: G04
 group_title: Card Payments
 also_in:
 - G14
+- G19
 source: Mastercard
 regulator: MASTERCARD
 jurisdiction: GLOBAL

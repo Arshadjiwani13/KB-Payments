@@ -4,7 +4,7 @@
 
 **Sub-topics:** internet & mobile banking UX · corporate banking portals · ERP system H2H integration · branch · IVR · ATM channels · standing orders · payment method selection · POS terminal · merchant checkout · PSP gateway & checkout UX · in-app & messaging app payments · market infrastructure connectivity · customer cutoff · same-day deadlines
 
-Documents: **23** · available **19** · stale **0** · restricted (link only) **0** · missing **4**  
+Documents: **23** · available **21** · stale **0** · restricted (link only) **0** · missing **2**  
 Source list: [`url-lists/group15.yaml`](../../url-lists/group15.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -19,14 +19,14 @@ Source list: [`url-lists/group15.yaml`](../../url-lists/group15.yaml) · last re
 | `g15-010` | [GSMA — Mobile Money API developer portal (specification)](docs/g15-010-gsma-mobile-money-api-developer-portal-specification.md) | GSMA | GLOBAL | specification | 1B | in-force |  | ✅ |  |
 | `g15-014` | [ABS — PayNow (Singapore proxy-based real-time transfers)](docs/g15-014-abs-paynow-singapore-proxy-based-real-time-transfers.md) | The Association of Banks in Singapore | SG | overview | 1C | in-force |  | ✅ |  |
 | `g15-015` | [ABS — PayNow merchant charging prohibition FAQ (June 2026)](docs/g15-015-abs-paynow-merchant-charging-prohibition-faq-june-2026.md) | The Association of Banks in Singapore | SG | guideline | 1C | in-force | 2026-06-05 | ✅ | [PDF](originals/g15-015-abs-paynow-merchant-charging-prohibition-faq-june-2026.pdf) |
-| `g15-017` | [OECD — G20/OECD High-Level Principles on Financial Consumer Protection (2022)](docs/g15-017-oecd-g20oecd-high-level-principles-on-financial-consumer-pro.md) | Organisation for Economic Co-operation and Development | GLOBAL | framework | 1A | in-force | 2022-12 | ❌ BLOCKED |  |
+| `g15-017` | [OECD — G20/OECD High-Level Principles on Financial Consumer Protection (2022)](docs/g15-017-oecd-g20oecd-high-level-principles-on-financial-consumer-pro.md) | Organisation for Economic Co-operation and Development | GLOBAL | framework | 1A | in-force | 2022-12 | ✅ | [PDF](originals/g15-017-oecd-g20oecd-high-level-principles-on-financial-consumer-pro.pdf) |
 | `g15-018` | [World Bank — Good Practices for Financial Consumer Protection (2017 edition)](docs/g15-018-world-bank-good-practices-for-financial-consumer-protection.md) | World Bank | GLOBAL | guideline | 1B | reference | 2017-12 | ✅ | [PDF](originals/g15-018-world-bank-good-practices-for-financial-consumer-protection.pdf) |
 | `g15-019` | [W3C — Web Content Accessibility Guidelines (WCAG) 2.2](docs/g15-019-w3c-web-content-accessibility-guidelines-wcag-22.md) | World Wide Web Consortium | GLOBAL | standard | 1B | in-force | 2023-10 | ✅ |  |
 | `g15-020` | [European Commission — European Accessibility Act (EAA)](docs/g15-020-european-commission-european-accessibility-act-eaa.md) | European Commission | EU | overview | 1C | in-force | 2025-06-28 | ✅ |  |
 | `g15-021` | [ERPB — Proposed follow-up on accessibility to retail payments (ERPB/2024/014)](docs/g15-021-erpb-proposed-follow-up-on-accessibility-to-retail-payments.md) | Euro Retail Payments Board (ECB) | EU | report | 2 | reference | 2024-11-20 | ✅ | [PDF](originals/g15-021-erpb-proposed-follow-up-on-accessibility-to-retail-payments.pdf) |
 | `g15-024` | [CBUAE — Consumer Protection Regulation](docs/g15-024-cbuae-consumer-protection-regulation.md) | Central Bank of the UAE | AE | regulation | 1C | in-force | 2020-12 | ✅ | [PDF](originals/g15-024-cbuae-consumer-protection-regulation.pdf) |
 | `g15-025` | [CBUAE — Consumer Protection Standards](docs/g15-025-cbuae-consumer-protection-standards.md) | Central Bank of the UAE | AE | standard | 1C | in-force | 2021 | ✅ | [PDF](originals/g15-025-cbuae-consumer-protection-standards.pdf) |
-| `g15-026` | [SAMA — Financial Consumer Protection Principles and Rules (1444H/2022)](docs/g15-026-sama-financial-consumer-protection-principles-and-rules-1444.md) | Saudi Central Bank | SA | regulation | 1C | in-force | 2022-08-23 | ❌ ROBOTS_DISALLOWED |  |
+| `g15-026` | [SAMA — Financial Consumer Protection Principles and Rules (1444H/2022)](docs/g15-026-sama-financial-consumer-protection-principles-and-rules-1444.md) | Saudi Central Bank | SA | regulation | 1C | in-force | 2022-08-23 | ✅ | [PDF](originals/g15-026-sama-financial-consumer-protection-principles-and-rules-1444.pdf) |
 | `g15-027` | [RBI — Master Direction on Digital Payment Security Controls (2021)](docs/g15-027-rbi-master-direction-on-digital-payment-security-controls-20.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2021-02-18 | ✅ |  |
 | `g15-028` | [RBI — Authentication Mechanisms for Digital Payment Transactions Directions, 2025](docs/g15-028-rbi-authentication-mechanisms-for-digital-payment-transactio.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2026-04-01 | ✅ |  |
 | `g15-029` | [FCA — PS22/9 A new Consumer Duty (final rules)](docs/g15-029-fca-ps229-a-new-consumer-duty-final-rules.md) | Financial Conduct Authority | GB | regulation | 1C | in-force | 2023-07-31 | ✅ | [PDF](originals/g15-029-fca-ps229-a-new-consumer-duty-final-rules.pdf) |
@@ -56,7 +56,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g12-004` | [CPMI & World Bank — Payment aspects of financial inclusion in the fintech era (2020)](../G12-payment-economics/docs/g12-004-cpmi-world-bank-payment-aspects-of-financial-inclusion-in-th.md) | G12 | GLOBAL | framework | ✅ |
 | `g12-011` | [World Bank — Incentives for Electronic Payment Acceptance (2022)](../G12-payment-economics/docs/g12-011-world-bank-incentives-for-electronic-payment-acceptance-2022.md) | G12 | GLOBAL | guideline | ✅ |
 | `g13-002` | [Wikipedia — Payment gateway](../G13-technology-stack/docs/g13-002-wikipedia-payment-gateway.md) | G13 | GLOBAL | overview | ✅ |
-| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](../G14-payment-operations/docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | G14 | IN | regulation | 🔗 source link |
+| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](../G14-payment-operations/docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | G14 | IN | regulation | ✅ |
 | `g16-008` | [EBA/ECB — 2025 Report on payment fraud (EBA/REP/2025/40)](../G16-data-analytics/docs/g16-008-ebaecb-2025-report-on-payment-fraud-ebarep202540.md) | G16 | EU | report | ✅ |
 | `g17-002` | [World Bank — Financial Consumer Protection and Fintech: New Manifestations of Consumer Risks and Emerging Regulatory Approaches (2022)](../G17-licensing-conduct/docs/g17-002-world-bank-financial-consumer-protection-and-fintech-new-man.md) | G17 | GLOBAL | report | ✅ |
 | `g17-003` | [World Bank — The Global State of Financial Inclusion & Consumer Protection (2023)](../G17-licensing-conduct/docs/g17-003-world-bank-the-global-state-of-financial-inclusion-consumer.md) | G17 | GLOBAL | report | ✅ |
@@ -72,4 +72,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-025` | [CBUAE — Guidance Note on Consumer Protection and Responsible Adoption and Use of AI and Machine Learning by LFIs (Feb 2026)](../G20-ai-agentic-payments/docs/g20-025-cbuae-guidance-note-on-consumer-protection-and-responsible-a.md) | G20 | AE | guideline | ✅ |
 | `g21-019` | [UK Finance — UK Payment Markets Report 2026: Summary (Aug 2026)](../G21-strategy-market-intelligence/docs/g21-019-uk-finance-uk-payment-markets-report-2026-summary-aug-2026.md) | G21 | UK | statistics | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

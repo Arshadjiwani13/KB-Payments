@@ -362,15 +362,16 @@ documents:
     jurisdiction: IN
     doc_type: report
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/CONCEPTNOTEACB531172E0B4DFC9A6E506C2C24FFB6.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1218"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/CONCEPTNOTEACB531172E0B4DFC9A6E506C2C24FFB6.PDF"]
+    type: html
     expected_title: "Concept Note on Central Bank Digital Currency"
     effective_date: "2022-10"
     status: reference
     licence: public
     access: open
     also_in: [G01]
-    notes: "RBI design rationale for e-Rupee retail and wholesale pilots; RBI PDF host intermittently serves a bot-challenge page"
+    notes: "RBI design rationale for e-Rupee retail and wholesale pilots; RBI PDF host intermittently serves a bot-challenge page. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."
   - id: g08-024
     label: "ECB — Preparation phase of a digital euro: Closing report (2025)"
     source: "European Central Bank"

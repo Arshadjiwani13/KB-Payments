@@ -41,7 +41,7 @@ WRONG_TYPE = "EXPECTED_PDF_GOT_HTML"
 # Bot-protection pages returned with HTTP 200 (web application firewalls, CDN challenges).
 _BLOCK_PAGE = re.compile(
     rb"request rejected|the requested url was rejected|access denied|attention required! \| cloudflare|"
-    rb"just a moment\.\.\.|/TSPD/|bobcmn|_Incapsula_Resource|enable javascript and cookies to continue|captcha|bot protection",
+    rb"just a moment\.\.\.|/TSPD/|bobcmn|_Incapsula_Resource|enable javascript and cookies to continue|bot protection",
     re.I)
 
 

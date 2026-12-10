@@ -431,15 +431,16 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NRAR23R16012026C1272B8B66944ED5A53741840B973363.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13277"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NRAR23R16012026C1272B8B66944ED5A53741840B973363.PDF"]
+    type: html
     expected_title: "Export and Import of Goods and Services"
     effective_date: "2026-10-01"
     status: in-force
     licence: public
     access: open
     also_in: [G05]
-    notes: "New Indian FEMA export/import framework (FEMA 23(R)/2026-RB) governing realisation, merchanting trade and AD bank roles"
+    notes: "New Indian FEMA export/import framework (FEMA 23(R)/2026-RB) governing realisation, merchanting trade and AD bank roles. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls. HTML page is amended up to 2 Nov 2026."
 
   - id: g06-026
     label: "US ITA Country Commercial Guide — United Arab Emirates: Trade Financing"

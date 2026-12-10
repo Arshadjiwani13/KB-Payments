@@ -168,16 +168,16 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/DPSSCOFTBA69C3B5B8CC4025AD089456DD857C5F.PDF"
-    alt_urls: []
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12159"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/DPSSCOFTBA69C3B5B8CC4025AD089456DD857C5F.PDF"]
+    type: html
     expected_title: "Card-on-File Tokenisation"
     effective_date: "2021-09-07"
     status: in-force
     licence: public
     access: open
     also_in: [G04, G13]
-    notes: "World's first mandatory merchant card-on-file purge (from 2022) forcing network tokenisation; extended to issuer-level CoFT by RBI/2023-24/91 (Dec 2023)"
+    notes: "World's first mandatory merchant card-on-file purge (from 2022) forcing network tokenisation; extended to issuer-level CoFT by RBI/2023-24/91 (Dec 2023). Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."
 
   # ── Tier 1B — Network tokens & account updater ──────────────────────────────
 

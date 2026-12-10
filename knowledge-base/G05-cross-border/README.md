@@ -4,7 +4,7 @@
 
 **Sub-topics:** correspondent banking · FX mechanics · CLS · G20 roadmap · Nexus · mBridge · remittances · nostro/vostro · PvP · de-risking · gateway selection · copy service · currency cutoff · time zone cutoff · SWIFT gpi · CBPR+ · cross-border interoperability
 
-Documents: **27** · available **24** · stale **0** · restricted (link only) **0** · missing **3**  
+Documents: **26** · available **24** · stale **0** · restricted (link only) **0** · missing **2**  
 Source list: [`url-lists/group05.yaml`](../../url-lists/group05.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -30,7 +30,6 @@ Source list: [`url-lists/group05.yaml`](../../url-lists/group05.yaml) · last re
 | `g05-021` | [BIS/CPMI — Exploring multilateral platforms for cross-border payments (2023)](docs/g05-021-biscpmi-exploring-multilateral-platforms-for-cross-border-pa.md) | Bank for International Settlements | GLOBAL | report | 2 | reference | 2023-01 | ✅ | [PDF](originals/g05-021-biscpmi-exploring-multilateral-platforms-for-cross-border-pa.pdf) |
 | `g05-022` | [BIS Innovation Hub — Nexus: enabling instant cross-border payments (final report, July 2024)](docs/g05-022-bis-innovation-hub-nexus-enabling-instant-cross-border-payme.md) | Bank for International Settlements | GLOBAL | specification | 1B | reference | 2024-07 | ✅ | [PDF](originals/g05-022-bis-innovation-hub-nexus-enabling-instant-cross-border-payme.pdf) |
 | `g05-023` | [Nexus Global Payments — Nexus scheme operator](docs/g05-023-nexus-global-payments-nexus-scheme-operator.md) | Nexus Global Payments | SG | overview | 1C | in-force |  | ✅ |  |
-| `g05-027` | [FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (incl. revised R16, 2025)](docs/g05-027-fatf-international-standards-on-combating-mltfpf-the-fatf-re.md) | Financial Action Task Force | GLOBAL | standard | 1A | in-force | 2025-06 | ❌ BLOCKED |  |
 | `g05-028` | [World Bank — Remittance Prices Worldwide (RPW)](docs/g05-028-world-bank-remittance-prices-worldwide-rpw.md) | World Bank | GLOBAL | statistics | 2 | reference |  | ❌ BLOCKED |  |
 | `g05-029` | [MAS — Cross-border Payment Linkages](docs/g05-029-mas-cross-border-payment-linkages.md) | Monetary Authority of Singapore | SG | overview | 1C | in-force |  | ✅ |  |
 | `g05-030` | [MAS — Launch of Real-time Payments between Singapore and India (PayNow–UPI, Feb 2023)](docs/g05-030-mas-launch-of-real-time-payments-between-singapore-and-india.md) | Monetary Authority of Singapore | SG | overview | 1C | in-force | 2023-02-21 | ✅ |  |
@@ -51,7 +50,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g06-002` | [WTO — Trade finance (overview page)](../G06-trade-finance/docs/g06-002-wto-trade-finance-overview-page.md) | G06 | GLOBAL | overview | ✅ |
 | `g06-003` | [ICC — UCP 600: Uniform Customs and Practice for Documentary Credits (2007 revision)](../G06-trade-finance/docs/g06-003-icc-ucp-600-uniform-customs-and-practice-for-documentary-cre.md) | G06 | GLOBAL | rulebook | 🔗 source link |
 | `g06-022` | [MAS — Guidance on AML/CFT Controls in Trade Finance and Correspondent Banking (2015)](../G06-trade-finance/docs/g06-022-mas-guidance-on-amlcft-controls-in-trade-finance-and-corresp.md) | G06 | SG | guideline | ✅ |
-| `g06-025` | [RBI — Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 (amended to Nov 2026)](../G06-trade-finance/docs/g06-025-rbi-foreign-exchange-management-export-and-import-of-goods-a.md) | G06 | IN | regulation | 🔗 source link |
+| `g06-025` | [RBI — Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 (amended to Nov 2026)](../G06-trade-finance/docs/g06-025-rbi-foreign-exchange-management-export-and-import-of-goods-a.md) | G06 | IN | regulation | ✅ |
 | `g07-004` | [BIS CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments: updated report (Feb 2026)](../G07-messaging-standards/docs/g07-004-bis-cpmi-harmonised-iso-20022-data-requirements-for-enhancin.md) | G07 | GLOBAL | standard | ✅ |
 | `g07-005` | [BIS CPMI — Harmonised ISO 20022 data requirements: technical annex (data models, Feb 2026)](../G07-messaging-standards/docs/g07-005-bis-cpmi-harmonised-iso-20022-data-requirements-technical-an.md) | G07 | GLOBAL | specification | ✅ |
 | `g07-006` | [BIS CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments: original report (Oct 2023)](../G07-messaging-standards/docs/g07-006-bis-cpmi-harmonised-iso-20022-data-requirements-for-enhancin.md) | G07 | GLOBAL | standard | ✅ |
@@ -69,7 +68,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g08-018` | [CBUAE — Digital Dirham: a primer on the UAE's central bank digital currency (Policy Paper 1/2025)](../G08-digital-emerging/docs/g08-018-cbuae-digital-dirham-a-primer-on-the-uaes-central-bank-digit.md) | G08 | AE | report | ✅ |
 | `g08-026` | [GSMA — State of the Industry Report on Mobile Money 2026](../G08-digital-emerging/docs/g08-026-gsma-state-of-the-industry-report-on-mobile-money-2026.md) | G08 | GLOBAL | statistics | ✅ |
 | `g09-003` | [CPMI — Promoting the harmonisation of APIs to enhance cross-border payments: recommendations and toolkit (2024)](../G09-open-banking-apis/docs/g09-003-cpmi-promoting-the-harmonisation-of-apis-to-enhance-cross-bo.md) | G09 | GLOBAL | standard | ✅ |
-| `g10-002` | [FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (2012, updated 2025)](../G10-risk-fraud-compliance/docs/g10-002-fatf-international-standards-on-combating-mltfpf-the-fatf-re.md) | G10 | GLOBAL | standard | 🔗 source link |
+| `g10-002` | [FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (2012, updated 2025)](../G10-risk-fraud-compliance/docs/g10-002-fatf-international-standards-on-combating-mltfpf-the-fatf-re.md) | G10 | GLOBAL | standard | ✅ |
 | `g10-003` | [FATF — Update to Recommendation 16 on Payment Transparency (June 2025)](../G10-risk-fraud-compliance/docs/g10-003-fatf-update-to-recommendation-16-on-payment-transparency-jun.md) | G10 | GLOBAL | standard | 🔗 source link |
 | `g10-012` | [Wolfsberg Group — Financial Crime Principles for Correspondent Banking (2022)](../G10-risk-fraud-compliance/docs/g10-012-wolfsberg-group-financial-crime-principles-for-correspondent.md) | G10 | GLOBAL | standard | 🔗 source link |
 | `g10-013` | [Wolfsberg Group — Payment Transparency Standards (2023)](../G10-risk-fraud-compliance/docs/g10-013-wolfsberg-group-payment-transparency-standards-2023.md) | G10 | GLOBAL | standard | 🔗 source link |
@@ -94,4 +93,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-013` | [Wise — FY26 Results announcement (Jun 2026)](../G21-strategy-market-intelligence/docs/g21-013-wise-fy26-results-announcement-jun-2026.md) | G21 | UK | report | ✅ |
 | `g21-015` | [Airwallex — 2025 End of Year Mission Update (CEO letter)](../G21-strategy-market-intelligence/docs/g21-015-airwallex-2025-end-of-year-mission-update-ceo-letter.md) | G21 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

@@ -4,7 +4,7 @@
 
 **Sub-topics:** R2P · pain.013/014 · EPC R2P · proxy/alias · beneficiary lookup · scheme membership check · throttling · scheme config · UPI India · FedNow US · Pix Brazil · FPS UK · SEPA SCT Inst · PayNow Singapore · FAWRAN Qatar · NPP Australia · PromptPay Thailand
 
-Documents: **34** · available **30** · stale **0** · restricted (link only) **0** · missing **4**  
+Documents: **34** · available **32** · stale **0** · restricted (link only) **0** · missing **2**  
 Source list: [`url-lists/group02.yaml`](../../url-lists/group02.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -31,8 +31,8 @@ Source list: [`url-lists/group02.yaml`](../../url-lists/group02.yaml) · last re
 | `g02-021` | [UK Payment Systems Regulator — Specific Direction 20: FPS APP scam reimbursement requirement (July 2024)](docs/g02-021-uk-payment-systems-regulator-specific-direction-20-fps-app-s.md) | Payment Systems Regulator | GB | regulation | 1B | in-force | 2024-10-07 | ✅ | [PDF](originals/g02-021-uk-payment-systems-regulator-specific-direction-20-fps-app-s.pdf) |
 | `g02-023` | [Australian Payments Plus — NPP Payment Initiation Messages: technical guidance v4.0 (2026)](docs/g02-023-australian-payments-plus-npp-payment-initiation-messages-tec.md) | Australian Payments Plus | AU | guideline | 1B | in-force | 2026-03 | ✅ | [PDF](originals/g02-023-australian-payments-plus-npp-payment-initiation-messages-tec.pdf) |
 | `g02-024` | [ECB — TARGET Instant Payment Settlement (TIPS) overview](docs/g02-024-ecb-target-instant-payment-settlement-tips-overview.md) | European Central Bank | EU | overview | 1B | reference |  | ✅ |  |
-| `g02-025` | [RBI — Beneficiary bank account name look-up facility for RTGS and NEFT (RBI/2024-25/99, Dec 2024)](docs/g02-025-rbi-beneficiary-bank-account-name-look-up-facility-for-rtgs.md) | Reserve Bank of India | IN | regulation | 1B | in-force | 2025-04-01 | ❌ BLOCKED |  |
-| `g02-029` | [RBI — Payments Vision 2025 (June 2022)](docs/g02-029-rbi-payments-vision-2025-june-2022.md) | Reserve Bank of India | IN | framework | 1C | reference | 2022-06 | ❌ BLOCKED |  |
+| `g02-025` | [RBI — Beneficiary bank account name look-up facility for RTGS and NEFT (RBI/2024-25/99, Dec 2024)](docs/g02-025-rbi-beneficiary-bank-account-name-look-up-facility-for-rtgs.md) | Reserve Bank of India | IN | regulation | 1B | in-force | 2025-04-01 | ✅ |  |
+| `g02-029` | [RBI — Payments Vision 2025 (June 2022)](docs/g02-029-rbi-payments-vision-2025-june-2022.md) | Reserve Bank of India | IN | framework | 1C | reference | 2022-06 | ✅ |  |
 | `g02-030` | [NPCI — UPI operating circulars (index page)](docs/g02-030-npci-upi-operating-circulars-index-page.md) | National Payments Corporation of India | IN | rulebook | 1C | in-force |  | ❌ ROBOTS_DISALLOWED |  |
 | `g02-031` | [MAS — About PayNow](docs/g02-031-mas-about-paynow.md) | Monetary Authority of Singapore | SG | overview | 1C | reference |  | ✅ |  |
 | `g02-032` | [ABS — FAST (Fast And Secure Transfers) FAQ (July 2026)](docs/g02-032-abs-fast-fast-and-secure-transfers-faq-july-2026.md) | The Association of Banks in Singapore | SG | overview | 1C | in-force | 2026-07-23 | ✅ | [PDF](originals/g02-032-abs-fast-fast-and-secure-transfers-faq-july-2026.pdf) |
@@ -80,11 +80,11 @@ Each document is stored once; these live in another group but cover this group's
 | `g16-005` | [CPMI Brief No 12 — Tap a card, pay by phone, but cash still holds its own (Red Book commentary 2026)](../G16-data-analytics/docs/g16-005-cpmi-brief-no-12-tap-a-card-pay-by-phone-but-cash-still-hold.md) | G16 | GLOBAL | statistics | ✅ |
 | `g16-012` | [RBI — Monthly Payment System Indicators (October 2026)](../G16-data-analytics/docs/g16-012-rbi-monthly-payment-system-indicators-october-2026.md) | G16 | IN | statistics | ✅ |
 | `g17-029` | [RBI — Harmonisation of TAT and customer compensation for failed transactions using authorised payment systems (2019)](../G17-licensing-conduct/docs/g17-029-rbi-harmonisation-of-tat-and-customer-compensation-for-faile.md) | G17 | IN | regulation | ✅ |
-| `g17-035` | [QCB — Payment Services Regulations (Circular 23/2021)](../G17-licensing-conduct/docs/g17-035-qcb-payment-services-regulations-circular-232021.md) | G17 | QA | regulation | 🔗 source link |
+| `g17-035` | [QCB — Payment Services Regulations (Circular 23/2021)](../G17-licensing-conduct/docs/g17-035-qcb-payment-services-regulations-circular-232021.md) | G17 | QA | regulation | ✅ |
 | `g20-018` | [BIS Innovation Hub — Project Hertha: identifying financial crime patterns in real-time retail payment systems (June 2025)](../G20-ai-agentic-payments/docs/g20-018-bis-innovation-hub-project-hertha-identifying-financial-crim.md) | G20 | GLOBAL | report | ✅ |
 | `g21-016` | [MAS — Semi-Annual Retail Payment Statistics (H2 2025)](../G21-strategy-market-intelligence/docs/g21-016-mas-semi-annual-retail-payment-statistics-h2-2025.md) | G21 | SG | statistics | ✅ |
 | `g21-017` | [CBUAE — Monthly Statistical Bulletin: Monetary & Financial Statistics (September 2026)](../G21-strategy-market-intelligence/docs/g21-017-cbuae-monthly-statistical-bulletin-monetary-financial-statis.md) | G21 | AE | statistics | ✅ |
 | `g21-018` | [MAS — Annual Report 2025/2026: Innovative and Inclusive Financial Centre (payments chapter)](../G21-strategy-market-intelligence/docs/g21-018-mas-annual-report-20252026-innovative-and-inclusive-financia.md) | G21 | SG | report | ✅ |
 | `g21-020` | [ACI Worldwide — Prime Time for Real-Time global payments report (latest: 2024 edition)](../G21-strategy-market-intelligence/docs/g21-020-aci-worldwide-prime-time-for-real-time-global-payments-repor.md) | G21 | GLOBAL | report | 🔗 source link |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

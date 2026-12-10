@@ -4,7 +4,7 @@
 
 **Sub-topics:** delegated / agent-initiated payments · agent authentication & mandates · tokenised agent credentials · agentic commerce protocols · AI for fraud & AML detection · AI exception triage · model risk management · MAS FEAT & AI risk management guidelines · EU AI Act · FSB/BIS AI in finance · explainability · responsible AI
 
-Documents: **35** · available **32** · stale **0** · restricted (link only) **1** · missing **2**  
+Documents: **35** · available **33** · stale **0** · restricted (link only) **1** · missing **1**  
 Source list: [`url-lists/group20.yaml`](../../url-lists/group20.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -38,7 +38,7 @@ Source list: [`url-lists/group20.yaml`](../../url-lists/group20.yaml) · last re
 | `g20-027` | [EU — Regulation (EU) 2026/1744 amending the AI Act (Digital Omnibus on AI)](docs/g20-027-eu-regulation-eu-20261744-amending-the-ai-act-digital-omnibu.md) | European Parliament and Council / Official Journal of the EU | EU | regulation | 1A | in-force | 2026-07-27 | ✅ | [PDF](originals/g20-027-eu-regulation-eu-20261744-amending-the-ai-act-digital-omnibu.pdf) |
 | `g20-028` | [EBA — Letter on outcome of the AI Act mapping exercise against EU banking and payments law (Nov 2025)](docs/g20-028-eba-letter-on-outcome-of-the-ai-act-mapping-exercise-against.md) | European Banking Authority | EU | report | 1B | reference | 2025-11-21 | ✅ | [PDF](originals/g20-028-eba-letter-on-outcome-of-the-ai-act-mapping-exercise-against.pdf) |
 | `g20-029` | [Bank of England & FCA — Artificial intelligence in UK financial services (2024 survey)](docs/g20-029-bank-of-england-fca-artificial-intelligence-in-uk-financial.md) | Bank of England and Financial Conduct Authority | UK | report | 2 | reference | 2024-11-21 | ✅ |  |
-| `g20-030` | [RBI — Report of the Committee on the Framework for Responsible and Ethical Enablement of AI (FREE-AI) (Aug 2025)](docs/g20-030-rbi-report-of-the-committee-on-the-framework-for-responsible.md) | Reserve Bank of India | IN | framework | 1C | reference | 2025-08-13 | ❌ BLOCKED |  |
+| `g20-030` | [RBI — Report of the Committee on the Framework for Responsible and Ethical Enablement of AI (FREE-AI) (Aug 2025)](docs/g20-030-rbi-report-of-the-committee-on-the-framework-for-responsible.md) | Reserve Bank of India | IN | framework | 1C | reference | 2025-08-13 | ✅ |  |
 | `g20-031` | [NIST — AI 100-1 Artificial Intelligence Risk Management Framework (AI RMF 1.0) (Jan 2023)](docs/g20-031-nist-ai-100-1-artificial-intelligence-risk-management-framew.md) | National Institute of Standards and Technology | US | framework | 1B | in-force | 2023-01 | ✅ | [PDF](originals/g20-031-nist-ai-100-1-artificial-intelligence-risk-management-framew.pdf) |
 | `g20-032` | [NIST — AI 600-1 AI RMF: Generative Artificial Intelligence Profile (July 2024)](docs/g20-032-nist-ai-600-1-ai-rmf-generative-artificial-intelligence-prof.md) | National Institute of Standards and Technology | US | framework | 1B | in-force | 2024-07 | ✅ | [PDF](originals/g20-032-nist-ai-600-1-ai-rmf-generative-artificial-intelligence-prof.pdf) |
 | `g20-033` | [ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system](docs/g20-033-isoiec-420012023-information-technology-artificial-intellige.md) | International Organization for Standardization / IEC | GLOBAL | standard | 1B | in-force | 2023-12 | 🔒 link only |  |
@@ -56,4 +56,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g13-028` | [BIS — Annual Economic Report 2024, Chapter III: Artificial intelligence and the economy: implications for central banks](../G13-technology-stack/docs/g13-028-bis-annual-economic-report-2024-chapter-iii-artificial-intel.md) | G13 | GLOBAL | report | ✅ |
 | `g21-007` | [Stripe — 2025 annual letter (Feb 2026)](../G21-strategy-market-intelligence/docs/g21-007-stripe-2025-annual-letter-feb-2026.md) | G21 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

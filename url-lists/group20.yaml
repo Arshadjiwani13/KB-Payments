@@ -556,16 +556,16 @@ documents:
     jurisdiction: IN
     doc_type: framework
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/FREEAIR130820250A24FF2D4578453F824C72ED9F5D5851.PDF"
-    alt_urls: []
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/FREEAIR130820250A24FF2D4578453F824C72ED9F5D5851.PDF"]
+    type: html
     expected_title: "Building a Responsible and Ethical AI Framework"
     effective_date: "2025-08-13"
     status: reference
     licence: public
     access: open
     also_in: []
-    notes: "7 Sutras, 6 pillars and 26 recommendations for Indian REs: board AI policy, AI inventory, audits, AI incident reporting form, sandboxes; AI-specific changes to RBI master directions"
+    notes: "7 Sutras, 6 pillars and 26 recommendations for Indian REs: board AI policy, AI inventory, audits, AI incident reporting form, sandboxes; AI-specific changes to RBI master directions. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."
 
   # ── Tier 1B/2 — Standards and frameworks (NIST, ISO, WEF) ────────────────
 

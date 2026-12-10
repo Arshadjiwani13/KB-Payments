@@ -407,7 +407,7 @@ documents:
     licence: public
     access: open
     also_in: [G17]
-    notes: "Regulator overview of PDPA obligations relevant to payment data platforms"
+    notes: "Regulator overview of PDPA obligations relevant to payment data platforms. Page is served to the builder but its article body sits in the Next.js data payload (and the reCAPTCHA script tag trips the block-page check); the verbatim article body from the official page is saved as knowledge-base/_manual/g16-027.html"
 
   - id: g16-028
     label: "UAE Government — Data protection laws (incl. Federal Decree-Law No. 45 of 2021, PDPL)"
@@ -433,7 +433,8 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+    url: "https://www.trai.gov.in/sites/default/files/2024-09/DPDT_11082024.pdf"
+    alt_urls: ["https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"]
     type: pdf
     expected_title: "DIGITAL PERSONAL DATA PROTECTION ACT, 2023"
     effective_date: "2023-08-11"
@@ -441,4 +442,4 @@ documents:
     licence: public
     access: open
     also_in: [G09, G17]
-    notes: "India DPDP Act — consent, data fiduciary duties, cross-border transfer; applies to payment data analytics"
+    notes: "India DPDP Act — consent, data fiduciary duties, cross-border transfer; applies to payment data analytics. Alt copy: official Act text (No. 22 of 2023, 11 Aug 2023) republished by TRAI; MeitY host blocks the builder; original URL kept in alt_urls."

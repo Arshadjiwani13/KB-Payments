@@ -35,6 +35,6 @@ tags:
 - **Publisher:** The Wolfsberg Group
 - **Source:** <https://db.wolfsberg-group.org/assets/13422898-fba1-44b3-9679-a8c7406e9e78/Wolfsberg%20Group%20Payment%20Transparency%20Standards%202023.pdf>
 - **Detail:** Disallowed by robots.txt
-- **About:** Standards for complete originator/beneficiary data in payment messages, ISO 20022 usage and screening across the payment chain
+- **About:** Standards for complete originator/beneficiary data in payment messages, ISO 20022 usage and screening across the payment chain; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-013.pdf
 
 **To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g10-013.pdf` (PDF or HTML). The next build converts it automatically.

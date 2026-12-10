@@ -4,7 +4,7 @@
 
 **Sub-topics:** Payments Data Platform (PDP) · MI reports · regulatory data (RFD) · regulatory reporting frameworks · payment data warehouse & governance · payment activity tracking · reconciliation engine · Payments inquiry API · analytics · KPIs · BI dashboards · transaction monitoring data · CCAR/DFAST · Basel III reporting
 
-Documents: **25** · available **23** · stale **0** · restricted (link only) **0** · missing **2**  
+Documents: **25** · available **25** · stale **0** · restricted (link only) **0** · missing **0**  
 Source list: [`url-lists/group16.yaml`](../../url-lists/group16.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -31,9 +31,9 @@ Source list: [`url-lists/group16.yaml`](../../url-lists/group16.yaml) · last re
 | `g16-022` | [BIS — Big data and machine learning in central banking (Working Paper 930)](docs/g16-022-bis-big-data-and-machine-learning-in-central-banking-working.md) | Bank for International Settlements | GLOBAL | report | 2 | reference | 2021-03 | ✅ | [PDF](originals/g16-022-bis-big-data-and-machine-learning-in-central-banking-working.pdf) |
 | `g16-023` | [IFC — Report No 13: Use of big data sources and applications at central banks](docs/g16-023-ifc-report-no-13-use-of-big-data-sources-and-applications-at.md) | Bank for International Settlements — Irving Fisher Committee | GLOBAL | report | 2 | reference | 2021-02 | ✅ | [PDF](originals/g16-023-ifc-report-no-13-use-of-big-data-sources-and-applications-at.pdf) |
 | `g16-026` | [Singapore — Personal Data Protection Act 2012 (Singapore Statutes Online)](docs/g16-026-singapore-personal-data-protection-act-2012-singapore-statut.md) | Attorney-General's Chambers, Singapore | SG | regulation | 1C | in-force | 2014-07-02 | ✅ |  |
-| `g16-027` | [PDPC — PDPA Overview](docs/g16-027-pdpc-pdpa-overview.md) | Personal Data Protection Commission Singapore | SG | overview | 1C | reference |  | ❌ BLOCKED |  |
+| `g16-027` | [PDPC — PDPA Overview](docs/g16-027-pdpc-pdpa-overview.md) | Personal Data Protection Commission Singapore | SG | overview | 1C | reference |  | ✅ |  |
 | `g16-028` | [UAE Government — Data protection laws (incl. Federal Decree-Law No. 45 of 2021, PDPL)](docs/g16-028-uae-government-data-protection-laws-incl-federal-decree-law.md) | The Official Portal of the UAE Government (u.ae) | AE | overview | 1C | in-force | 2022-01-02 | ✅ |  |
-| `g16-029` | [India — The Digital Personal Data Protection Act, 2023](docs/g16-029-india-the-digital-personal-data-protection-act-2023.md) | Ministry of Electronics and Information Technology, Government of India | IN | regulation | 1C | in-force | 2023-08-11 | ❌ BLOCKED |  |
+| `g16-029` | [India — The Digital Personal Data Protection Act, 2023](docs/g16-029-india-the-digital-personal-data-protection-act-2023.md) | Ministry of Electronics and Information Technology, Government of India | IN | regulation | 1C | in-force | 2023-08-11 | ✅ | [PDF](originals/g16-029-india-the-digital-personal-data-protection-act-2023.pdf) |
 
 ## Also relevant — stored in other groups
 
@@ -63,4 +63,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-016` | [MAS — Semi-Annual Retail Payment Statistics (H2 2025)](../G21-strategy-market-intelligence/docs/g21-016-mas-semi-annual-retail-payment-statistics-h2-2025.md) | G21 | SG | statistics | ✅ |
 | `g21-017` | [CBUAE — Monthly Statistical Bulletin: Monetary & Financial Statistics (September 2026)](../G21-strategy-market-intelligence/docs/g21-017-cbuae-monthly-statistical-bulletin-monetary-financial-statis.md) | G21 | AE | statistics | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

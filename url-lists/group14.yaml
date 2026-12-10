@@ -212,12 +212,13 @@ documents:
     jurisdiction: IN
     doc_type: regulation
     tier: "1C"
-    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF"
-    type: pdf
+    url: "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693"
+    alt_urls: ["https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF"]
+    type: html
     expected_title: "RBI/2019-20/67"
     effective_date: "2019-10-15"
     status: in-force
     licence: public
     access: open
     also_in: [G01, G15]
-    notes: "Mandatory TAT and auto-compensation for failed UPI, IMPS, card, ATM transactions — model for exception-handling SLAs"
+    notes: "Mandatory TAT and auto-compensation for failed UPI, IMPS, card, ATM transactions — model for exception-handling SLAs. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls."

@@ -4,7 +4,7 @@
 
 **Sub-topics:** important business services · impact tolerances · scenario testing · incident management & reporting · outage communication · business continuity · ICT risk management · cloud & third-party/outsourcing risk · concentration risk · cyber resilience · technology risk management · resilience testing (TLPT) · critical third parties · BIS principles for operational resilience
 
-Documents: **32** · available **31** · stale **0** · restricted (link only) **0** · missing **1**  
+Documents: **32** · available **32** · stale **0** · restricted (link only) **0** · missing **0**  
 Source list: [`url-lists/group18.yaml`](../../url-lists/group18.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -33,7 +33,7 @@ Source list: [`url-lists/group18.yaml`](../../url-lists/group18.yaml) · last re
 | `g18-022` | [PRA — SS2/21 Outsourcing and third party risk management (March 2026 update, effective 18 March 2027)](docs/g18-022-pra-ss221-outsourcing-and-third-party-risk-management-march.md) | Bank of England — Prudential Regulation Authority | UK | guideline | 1A | in-force | 2027-03-18 | ✅ | [PDF](originals/g18-022-pra-ss221-outsourcing-and-third-party-risk-management-march.pdf) |
 | `g18-023` | [PRA/FCA — PS16/24 Operational resilience: Critical third parties to the UK financial sector (Nov 2024)](docs/g18-023-prafca-ps1624-operational-resilience-critical-third-parties.md) | Bank of England, PRA and FCA | UK | regulation | 1A | in-force | 2025-01-01 | ✅ | [PDF](originals/g18-023-prafca-ps1624-operational-resilience-critical-third-parties.pdf) |
 | `g18-024` | [FCA — PS26/2 Operational incident and third party reporting (March 2026, effective March 2027)](docs/g18-024-fca-ps262-operational-incident-and-third-party-reporting-mar.md) | Financial Conduct Authority | UK | regulation | 1A | in-force | 2027-03-18 | ✅ | [PDF](originals/g18-024-fca-ps262-operational-incident-and-third-party-reporting-mar.pdf) |
-| `g18-025` | [RBI — Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank PSOs (consolidated Nov 2026)](docs/g18-025-rbi-master-directions-on-cyber-resilience-and-digital-paymen.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2026-11-05 | ❌ BLOCKED |  |
+| `g18-025` | [RBI — Master Directions on Cyber Resilience and Digital Payment Security Controls for non-bank PSOs (consolidated Nov 2026)](docs/g18-025-rbi-master-directions-on-cyber-resilience-and-digital-paymen.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2026-11-05 | ✅ |  |
 | `g18-026` | [BCBS — Revisions to the Principles for the Sound Management of Operational Risk (March 2021)](docs/g18-026-bcbs-revisions-to-the-principles-for-the-sound-management-of.md) | Bank for International Settlements — Basel Committee on Banking Supervision | GLOBAL | standard | 0 | in-force | 2021-03 | ✅ | [PDF](originals/g18-026-bcbs-revisions-to-the-principles-for-the-sound-management-of.pdf) |
 | `g18-027` | [BCBS — Principles for the sound management of third-party risk (December 2025)](docs/g18-027-bcbs-principles-for-the-sound-management-of-third-party-risk.md) | Bank for International Settlements — Basel Committee on Banking Supervision | GLOBAL | standard | 0 | in-force | 2025-12 | ✅ | [PDF](originals/g18-027-bcbs-principles-for-the-sound-management-of-third-party-risk.pdf) |
 | `g18-028` | [FSB — Format for Incident Reporting Exchange (FIRE): Final report (April 2025)](docs/g18-028-fsb-format-for-incident-reporting-exchange-fire-final-report.md) | Financial Stability Board | GLOBAL | standard | 1B | in-force | 2025-04-15 | ✅ | [PDF](originals/g18-028-fsb-format-for-incident-reporting-exchange-fire-final-report.pdf) |
@@ -51,7 +51,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g10-031` | [BCBS — Principles for Operational Resilience (March 2021)](../G10-risk-fraud-compliance/docs/g10-031-bcbs-principles-for-operational-resilience-march-2021.md) | G10 | GLOBAL | standard | ✅ |
 | `g11-007` | [CPMI-IOSCO — Guidance on Cyber Resilience for Financial Market Infrastructures (June 2016)](../G11-fmi-governance/docs/g11-007-cpmi-iosco-guidance-on-cyber-resilience-for-financial-market.md) | G11 | GLOBAL | guideline | ✅ |
 | `g11-008` | [CPMI-IOSCO — Cyber Resilience Toolkit: Practical Considerations for FMIs (Sept 2026)](../G11-fmi-governance/docs/g11-008-cpmi-iosco-cyber-resilience-toolkit-practical-considerations.md) | G11 | GLOBAL | guideline | ✅ |
-| `g13-008` | [EU — Regulation (EU) 2022/2554 on digital operational resilience (DORA)](../G13-technology-stack/docs/g13-008-eu-regulation-eu-20222554-on-digital-operational-resilience.md) | G13 | EU | regulation | 🔗 source link |
+| `g13-008` | [EU — Regulation (EU) 2022/2554 on digital operational resilience (DORA)](../G13-technology-stack/docs/g13-008-eu-regulation-eu-20222554-on-digital-operational-resilience.md) | G13 | EU | regulation | ✅ |
 | `g13-010` | [EBA — Guidelines on the sound management of third-party risk regarding non-ICT services (EBA/GL/2026/09)](../G13-technology-stack/docs/g13-010-eba-guidelines-on-the-sound-management-of-third-party-risk-r.md) | G13 | EU | guideline | ✅ |
 | `g13-011` | [MAS — Technology Risk Management Guidelines (January 2021)](../G13-technology-stack/docs/g13-011-mas-technology-risk-management-guidelines-january-2021.md) | G13 | SG | guideline | ✅ |
 | `g13-012` | [MAS — Notice FSM-N05 on Technology Risk Management (banks, 2024)](../G13-technology-stack/docs/g13-012-mas-notice-fsm-n05-on-technology-risk-management-banks-2024.md) | G13 | SG | regulation | ✅ |
@@ -59,8 +59,8 @@ Each document is stored once; these live in another group but cover this group's
 | `g13-014` | [MAS — Guidelines on Outsourcing (Banks) (December 2023, effective Dec 2024)](../G13-technology-stack/docs/g13-014-mas-guidelines-on-outsourcing-banks-december-2023-effective.md) | G13 | SG | guideline | ✅ |
 | `g13-015` | [MAS — Guidelines on Business Continuity Management (June 2022)](../G13-technology-stack/docs/g13-015-mas-guidelines-on-business-continuity-management-june-2022.md) | G13 | SG | guideline | ✅ |
 | `g13-017` | [CBUAE — Outsourcing Regulation for Banks (Circular 14/2021)](../G13-technology-stack/docs/g13-017-cbuae-outsourcing-regulation-for-banks-circular-142021.md) | G13 | AE | regulation | ✅ |
-| `g13-020` | [RBI — Master Direction on IT Governance, Risk, Controls and Assurance Practices (2023)](../G13-technology-stack/docs/g13-020-rbi-master-direction-on-it-governance-risk-controls-and-assu.md) | G13 | IN | regulation | 🔗 source link |
-| `g13-021` | [RBI — Master Direction on Outsourcing of Information Technology Services (2023)](../G13-technology-stack/docs/g13-021-rbi-master-direction-on-outsourcing-of-information-technolog.md) | G13 | IN | regulation | 🔗 source link |
+| `g13-020` | [RBI — Master Direction on IT Governance, Risk, Controls and Assurance Practices (2023)](../G13-technology-stack/docs/g13-020-rbi-master-direction-on-it-governance-risk-controls-and-assu.md) | G13 | IN | regulation | ✅ |
+| `g13-021` | [RBI — Master Direction on Outsourcing of Information Technology Services (2023)](../G13-technology-stack/docs/g13-021-rbi-master-direction-on-outsourcing-of-information-technolog.md) | G13 | IN | regulation | ✅ |
 | `g14-020` | [MAS — Circular on Financial Institution Incident Reporting (MAS/TCRS/2025/08)](../G14-payment-operations/docs/g14-020-mas-circular-on-financial-institution-incident-reporting-mas.md) | G14 | SG | guideline | ✅ |
 | `g14-022` | [ESAs — Final report on RTS and ITS on major ICT-related incident reporting under DORA (JC 2024 33)](../G14-payment-operations/docs/g14-022-esas-final-report-on-rts-and-its-on-major-ict-related-incide.md) | G14 | EU | standard | ✅ |
 | `g14-023` | [ESAs — 2025 Report on major ICT-related incidents (JC 2026 16)](../G14-payment-operations/docs/g14-023-esas-2025-report-on-major-ict-related-incidents-jc-2026-16.md) | G14 | EU | statistics | ✅ |
@@ -70,4 +70,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-024` | [MAS — Information Paper: Cyber Risks Associated with Generative Artificial Intelligence (July 2024)](../G20-ai-agentic-payments/docs/g20-024-mas-information-paper-cyber-risks-associated-with-generative.md) | G20 | SG | report | ✅ |
 | `g20-031` | [NIST — AI 100-1 Artificial Intelligence Risk Management Framework (AI RMF 1.0) (Jan 2023)](../G20-ai-agentic-payments/docs/g20-031-nist-ai-100-1-artificial-intelligence-risk-management-framew.md) | G20 | US | framework | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

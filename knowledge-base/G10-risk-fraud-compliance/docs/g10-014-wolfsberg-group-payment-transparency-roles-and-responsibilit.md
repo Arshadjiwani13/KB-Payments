@@ -33,6 +33,6 @@ tags:
 - **Publisher:** The Wolfsberg Group
 - **Source:** <https://db.wolfsberg-group.org/assets/b60cae63-3a63-46de-983a-cb22a06d14ab/PT_Roles__Responsibilities_forpublication.pdf>
 - **Detail:** Disallowed by robots.txt
-- **About:** Clarifies duties of ordering, intermediary and beneficiary FIs (incl. non-bank PSPs) under the Payment Transparency Standards
+- **About:** Clarifies duties of ordering, intermediary and beneficiary FIs (incl. non-bank PSPs) under the Payment Transparency Standards; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-014.pdf
 
 **To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g10-014.pdf` (PDF or HTML). The next build converts it automatically.

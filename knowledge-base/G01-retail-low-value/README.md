@@ -53,7 +53,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g02-002` | [BIS CPMI — Fast payments: Enhancing the speed and availability of retail payments (Nov 2016)](../G02-faster-rtp/docs/g02-002-bis-cpmi-fast-payments-enhancing-the-speed-and-availability.md) | G02 | GLOBAL | report | ✅ |
 | `g02-004` | [World Bank — Fast Payment Systems: Preliminary Analysis of Global Developments (FPS Toolkit preview, 2020)](../G02-faster-rtp/docs/g02-004-world-bank-fast-payment-systems-preliminary-analysis-of-glob.md) | G02 | GLOBAL | report | ✅ |
 | `g02-012` | [Banco Central do Brasil — Resolution BCB 1/2020: Pix payment scheme and its Regulation (English)](../G02-faster-rtp/docs/g02-012-banco-central-do-brasil-resolution-bcb-12020-pix-payment-sch.md) | G02 | BR | regulation | ✅ |
-| `g02-029` | [RBI — Payments Vision 2025 (June 2022)](../G02-faster-rtp/docs/g02-029-rbi-payments-vision-2025-june-2022.md) | G02 | IN | framework | 🔗 source link |
+| `g02-029` | [RBI — Payments Vision 2025 (June 2022)](../G02-faster-rtp/docs/g02-029-rbi-payments-vision-2025-june-2022.md) | G02 | IN | framework | ✅ |
 | `g02-031` | [MAS — About PayNow](../G02-faster-rtp/docs/g02-031-mas-about-paynow.md) | G02 | SG | overview | ✅ |
 | `g02-032` | [ABS — FAST (Fast And Secure Transfers) FAQ (July 2026)](../G02-faster-rtp/docs/g02-032-abs-fast-fast-and-secure-transfers-faq-july-2026.md) | G02 | SG | overview | ✅ |
 | `g02-036` | [Bank of Thailand — PromptPay](../G02-faster-rtp/docs/g02-036-bank-of-thailand-promptpay.md) | G02 | TH | overview | ✅ |
@@ -68,7 +68,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g07-008` | [EPC — SEPA Instant Credit Transfer Inter-PSP Implementation Guidelines (EPC122-16, 2025 v1.0)](../G07-messaging-standards/docs/g07-008-epc-sepa-instant-credit-transfer-inter-psp-implementation-gu.md) | G07 | EU | specification | ✅ |
 | `g07-010` | [EPC — SEPA Credit Transfer Customer-to-PSP Implementation Guidelines (EPC132-08, 2025 v1.0)](../G07-messaging-standards/docs/g07-010-epc-sepa-credit-transfer-customer-to-psp-implementation-guid.md) | G07 | EU | specification | ✅ |
 | `g08-018` | [CBUAE — Digital Dirham: a primer on the UAE's central bank digital currency (Policy Paper 1/2025)](../G08-digital-emerging/docs/g08-018-cbuae-digital-dirham-a-primer-on-the-uaes-central-bank-digit.md) | G08 | AE | report | ✅ |
-| `g08-023` | [RBI — Concept Note on Central Bank Digital Currency (e-Rupee) (2022)](../G08-digital-emerging/docs/g08-023-rbi-concept-note-on-central-bank-digital-currency-e-rupee-20.md) | G08 | IN | report | 🔗 source link |
+| `g08-023` | [RBI — Concept Note on Central Bank Digital Currency (e-Rupee) (2022)](../G08-digital-emerging/docs/g08-023-rbi-concept-note-on-central-bank-digital-currency-e-rupee-20.md) | G08 | IN | report | ✅ |
 | `g08-024` | [ECB — Preparation phase of a digital euro: Closing report (2025)](../G08-digital-emerging/docs/g08-024-ecb-preparation-phase-of-a-digital-euro-closing-report-2025.md) | G08 | EU | report | ✅ |
 | `g08-025` | [European Commission — Proposal for a Regulation on the establishment of the digital euro (COM(2023) 369)](../G08-digital-emerging/docs/g08-025-european-commission-proposal-for-a-regulation-on-the-establi.md) | G08 | EU | regulation | ✅ |
 | `g08-026` | [GSMA — State of the Industry Report on Mobile Money 2026](../G08-digital-emerging/docs/g08-026-gsma-state-of-the-industry-report-on-mobile-money-2026.md) | G08 | GLOBAL | statistics | ✅ |
@@ -92,7 +92,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g14-007` | [Federal Reserve Banks — Operating Circular 8: Funds Transfers through the FedNow Service (effective Jan 2027)](../G14-payment-operations/docs/g14-007-federal-reserve-banks-operating-circular-8-funds-transfers-t.md) | G14 | US | rulebook | ✅ |
 | `g14-011` | [EPC — Guidance on reason codes for SCT Inst R-transactions (EPC059-18 v7.1, 2026)](../G14-payment-operations/docs/g14-011-epc-guidance-on-reason-codes-for-sct-inst-r-transactions-epc.md) | G14 | EU | guideline | ✅ |
 | `g14-016` | [CPMI — Developments in retail fast payments and implications for RTGS systems (2021)](../G14-payment-operations/docs/g14-016-cpmi-developments-in-retail-fast-payments-and-implications-f.md) | G14 | GLOBAL | report | ✅ |
-| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](../G14-payment-operations/docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | G14 | IN | regulation | 🔗 source link |
+| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](../G14-payment-operations/docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | G14 | IN | regulation | ✅ |
 | `g15-002` | [ECB — Study on the payment attitudes of consumers in the euro area (SPACE) 2026](../G15-ux-channels/docs/g15-002-ecb-study-on-the-payment-attitudes-of-consumers-in-the-euro.md) | G15 | EU | report | ✅ |
 | `g15-014` | [ABS — PayNow (Singapore proxy-based real-time transfers)](../G15-ux-channels/docs/g15-014-abs-paynow-singapore-proxy-based-real-time-transfers.md) | G15 | SG | overview | ✅ |
 | `g15-021` | [ERPB — Proposed follow-up on accessibility to retail payments (ERPB/2024/014)](../G15-ux-channels/docs/g15-021-erpb-proposed-follow-up-on-accessibility-to-retail-payments.md) | G15 | EU | report | ✅ |
@@ -108,4 +108,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-016` | [MAS — Semi-Annual Retail Payment Statistics (H2 2025)](../G21-strategy-market-intelligence/docs/g21-016-mas-semi-annual-retail-payment-statistics-h2-2025.md) | G21 | SG | statistics | ✅ |
 | `g21-019` | [UK Finance — UK Payment Markets Report 2026: Summary (Aug 2026)](../G21-strategy-market-intelligence/docs/g21-019-uk-finance-uk-payment-markets-report-2026-summary-aug-2026.md) | G21 | UK | statistics | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

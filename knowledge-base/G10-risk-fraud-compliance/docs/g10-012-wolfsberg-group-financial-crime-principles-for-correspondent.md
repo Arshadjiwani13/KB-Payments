@@ -34,6 +34,6 @@ tags:
 - **Publisher:** The Wolfsberg Group
 - **Source:** <https://db.wolfsberg-group.org/assets/431f9f38-d56d-426d-b929-620371131654/Wolfsberg%20Correspondent%20Banking%20Principles%202022.pdf>
 - **Detail:** Disallowed by robots.txt
-- **About:** Industry principles for correspondent banking due diligence, nested relationships and ongoing monitoring
+- **About:** Industry principles for correspondent banking due diligence, nested relationships and ongoing monitoring; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-012.pdf
 
 **To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g10-012.pdf` (PDF or HTML). The next build converts it automatically.

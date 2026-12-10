@@ -33,6 +33,6 @@ tags:
 - **Publisher:** The Wolfsberg Group
 - **Source:** <https://db.wolfsberg-group.org/assets/354d12bd-b2db-4a39-993c-03a14ffd94a9/Wolfsberg_Guidance_NonBankPSP_2026_1.pdf>
 - **Detail:** Disallowed by robots.txt
-- **About:** Risk-based framework for banks serving PSPs/EMIs/MTOs: due diligence, nested flows, de-risking avoidance
+- **About:** Risk-based framework for banks serving PSPs/EMIs/MTOs: due diligence, nested flows, de-risking avoidance; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-016.pdf
 
 **To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g10-016.pdf` (PDF or HTML). The next build converts it automatically.

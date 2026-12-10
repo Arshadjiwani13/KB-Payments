@@ -14,11 +14,12 @@ tier: 1C
 status: in-force
 effective_date: '2019-10-15'
 licence: public
-source_url: https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF
-retrieval_status: BLOCKED
-retrieval_error: Site returned a bot-protection page instead of the document
-checked: '2026-12-10'
-access: open
+source_url: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693
+format: html
+retrieved: '2026-12-10'
+retrieval_status: OK
+sha256: 5a61e5ca5acf9b26fb5b5d293ae577ffa4d7aa471cfea1737c877dc1f702cfac
+converter: trafilatura/2.0
 tags:
 - cards
 - g14
@@ -30,12 +31,42 @@ tags:
 
 # RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)
 
-> **Not yet in the library** — status `BLOCKED`.  
-> The publisher's site refused automated download (paywall or bot protection).
+> **Publisher:** Reserve Bank of India · **Jurisdiction:** IN · **Type:** regulation · **Tier:** 1C · **Status:** in-force · **Date:** 2019-10-15  
+> **Source:** <https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693>  
+> **Retrieved:** 2026-12-10  
+> Mandatory TAT and auto-compensation for failed UPI, IMPS, card, ATM transactions — model for exception-handling SLAs. Alt copy: official RBI HTML version of the same document on www.rbi.org.in (rbidocs PDF host serves a bot-protection page); original PDF kept in alt_urls.
 
-- **Publisher:** Reserve Bank of India
-- **Source:** <https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF>
-- **Detail:** Site returned a bot-protection page instead of the document
-- **About:** Mandatory TAT and auto-compensation for failed UPI, IMPS, card, ATM transactions — model for exception-handling SLAs
+---
 
-**To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g14-024.pdf` (PDF or HTML). The next build converts it automatically.
+# Notifications
+
+|     () |
+| **Harmonisation of Turn Around Time (TAT) and customer compensation for failed transactions using authorised Payment Systems** |
+
+| RBI/2019-20/67 DPSS.CO.PD No.629/02.01.014/2019-20 September 20, 2019 All Operators and Participants of Authorised Payment Systems Madam / Dear Sir, Harmonisation of Turn Around Time (TAT) and customer compensation for failed transactions using authorised Payment Systems Please refer to the [Statement on Developmental and Regulatory policies](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46724) issued as part of Monetary Policy statement dated April 4, 2019 wherein it was proposed that the Reserve Bank would put in place a framework on Turn Around Time (TAT) for resolution of customer complaints and compensation framework across all authorised payment systems. 2. It has been observed that a large number of customer complaints emanate on account of unsuccessful or ‘failed’ transactions. Failure could be on account of various factors not directly attributable to the customer such as disruption of communication links, non-availability of cash in ATMs, time-out of sessions, non-credit to beneficiary’s account due to various causes, etc. Rectification / Compensation paid to the customer for these ‘failed’ transactions is not uniform. 3. After consultation with various stakeholders, the framework for TAT for failed transactions and compensation therefor has been finalised which will result in customer confidence and bring in uniformity in processing of the failed transactions. The same is enclosed as [Annex](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693#AN) to this circular. 4. It may be noted that : the prescribed TAT is the outer limit for resolution of failed transactions; and the banks and other operators / system participants shall endeavour towards quicker resolution of such failed transactions. 5. Wherever financial compensation is involved, the same shall be effected to the customer’s account suo moto, without waiting for a complaint or claim from the customer. 6. Customers who do not get the benefit of redress of the failure as defined in the TAT, can register a complaint with the [Reserve Bank - Integrated Ombudsman Scheme, 2021](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=52549) (as amended from time to time). 7. This directive is issued under Section 10(2) read with Section 18 of the Payment and Settlement Systems Act, 2007 (Act 51 of 2007) and shall come into effect from October 15, 2019. Yours faithfully (P. Vasudevan) Chief General Manager Encl. : As above [Annex] (Annex to Circular DPSS.CO.PD No.629/02.01.014/2019-20 dated September 20, 2019) Harmonisation of Turn Around Time (TAT) and customer compensation for failed transactions using authorised Payment Systems General Instructions covering the TAT : 1. The principle behind the TAT is based on the following : If the transaction is a ‘credit-push’ funds transfer and the beneficiary account is not credited while the debit to originator has been effected, then credit is to be effected within the prescribed time period failing which the penalty has to be paid to the beneficiary; If there is delay in initiation of a transaction at the originator bank’s end beyond the TAT, then penalty has to be paid to the originator. 2. A ‘failed transaction’ is a transaction which has not been fully completed due to any reason not attributable to the customer such as failure in communication links, non-availability of cash in an ATM, time-out of sessions, etc. Failed transactions shall also include the credits which could not be effected to the beneficiary account on account of lack of full information or lack of proper information and delay in initiating a reversal transaction. 3. Terms like, Acquirer, Beneficiary, Issuer, Remitter, etc., have meanings as per common banking parlance. 4. T is the day of transaction and refers to the calendar date. 5. R is the day on which the reversal is concluded and the funds are received by the issuer / originator. Reversal should be effected at the issuer / originator end on the same day when the funds are received from the beneficiary end. 6. The term bank includes non-banks also and applies to them wherever they are authorised to operate. 7. Domestic transactions i.e., those where both the originator and beneficiary are within India are covered under this framework. Harmonisation of Turn Around Time (TAT) and customer compensation for failed transactions using authorised Payment Systems |
+
+| Sl. no. | Description of the incident | Framework for auto-reversal and compensation |  |
+|  |  | Timeline for auto-reversal | Compensation payable |
+| I | II | III | IV |
+| 1 | Automated Teller Machines (ATMs) including Micro-ATMs |  |  |
+| a | Customer’s account debited but cash not dispensed. | Pro-active reversal (R) of failed transaction within a maximum of T + 5 days. | ₹ 100/- per day of delay beyond T + 5 days, to the credit of the account holder. |
+| 2 | Card Transaction |  |  |
+| a | <u>Card to card transfer</u> Card account debited but the beneficiary card account not credited. | Transaction to be reversed (R) latest within T + 1 day, if credit is not effected to the beneficiary account. | ₹ 100/- per day of delay beyond T + 1 day. |
+| b | <u>Point of Sale (PoS) (Card Present) including Cash at PoS</u> Account debited but confirmation not received at merchant location i.e., charge-slip not generated. | Auto-reversal within T + 5 days. | ₹ 100/- per day of delay beyond T + 5 days. |
+| c | <u>Card Not Present (CNP) (e-commerce)</u> Account debited but confirmation not received at merchant’s system. |  |  |
+| 3 | Immediate Payment System (IMPS) |  |  |
+| a | Account debited but the beneficiary account is not credited. | If unable to credit to beneficiary account, auto reversal (R) by the Beneficiary bank latest on T + 1 day. | ₹100/- per day if delay is beyond T + 1 day. |
+| 4 | Unified Payments Interface (UPI) |  |  |
+| a | Account debited but the beneficiary account is not credited (transfer of funds). | If unable to credit the beneficiary account, auto reversal (R) by the Beneficiary bank latest on T + 1 day. | ₹100/- per day if delay is beyond T + 1 day. |
+| b | Account debited but transaction confirmation not received at merchant location (payment to merchant). | Auto-reversal within T + 5 days. | ₹100/- per day if delay is beyond T + 5 days. |
+| 5 | Aadhaar Enabled Payment System (including Aadhaar Pay) |  |  |
+| a | Account debited but transaction confirmation not received at merchant location. | Acquirer to initiate “Credit Adjustment” within T + 5 days. | ₹100/- per day if delay is beyond T + 5 days. |
+| b | Account debited but beneficiary account not credited. |  |  |
+| 6 | Aadhaar Payment Bridge System (APBS) |  |  |
+| a | Delay in crediting beneficiary’s account. | Beneficiary bank to reverse the transaction within T + 1 day. | ₹100/- per day if delay is beyond T + 1 day. |
+| 7 | National Automated Clearing House (NACH) |  |  |
+| a | Delay in crediting beneficiary’s account or reversal of amount. | Beneficiary bank to reverse the uncredited transaction within T + 1 day. | ₹100/- per day if delay is beyond T + 1 day. |
+| b | Account debited despite revocation of debit mandate with the bank by the customer. | Customer’s bank will be responsible for such debit. Resolution to be completed within T + 1 day. |  |
+| 8 | Prepaid Payment Instruments (PPIs) – Cards / Wallets |  |  |
+| a | <u>Off-Us transaction</u> The transaction will ride on UPI, card network, IMPS, etc., as the case may be. The TAT and compensation rule of respective system shall apply. |  |  |
+| b | <u>On-Us transaction</u> Beneficiary’s PPI not credited. PPI debited but transaction confirmation not received at merchant location. | Reversal effected in Remitter’s account within T + 1 day. | ₹100/- per day if delay is beyond T + 1 day. |

@@ -4,7 +4,7 @@
 
 **Sub-topics:** letters of credit · collections · bank guarantees · standby LC · supply chain finance · SCF · MT700/760/767/798 series · UCP 600 · URDG 758 · open account · receivables finance · documentary credit · forfaiting · factoring · trade credit insurance
 
-Documents: **34** · available **28** · stale **0** · restricted (link only) **4** · missing **2**  
+Documents: **34** · available **29** · stale **0** · restricted (link only) **4** · missing **1**  
 Source list: [`url-lists/group06.yaml`](../../url-lists/group06.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -33,7 +33,7 @@ Source list: [`url-lists/group06.yaml`](../../url-lists/group06.yaml) · last re
 | `g06-022` | [MAS — Guidance on AML/CFT Controls in Trade Finance and Correspondent Banking (2015)](docs/g06-022-mas-guidance-on-amlcft-controls-in-trade-finance-and-corresp.md) | Monetary Authority of Singapore | SG | guideline | 1C | in-force | 2015-10 | ✅ | [PDF](originals/g06-022-mas-guidance-on-amlcft-controls-in-trade-finance-and-corresp.pdf) |
 | `g06-023` | [ACIP (MAS / CAD / ABS) — Best Practices for Countering Trade Based Money Laundering (May 2018)](docs/g06-023-acip-mas-cad-abs-best-practices-for-countering-trade-based-m.md) | AML/CFT Industry Partnership (Association of Banks in Singapore) | SG | guideline | 1C | in-force | 2018-05 | ✅ | [PDF](originals/g06-023-acip-mas-cad-abs-best-practices-for-countering-trade-based-m.pdf) |
 | `g06-024` | [CBUAE — Guidance for LFIs on Risks Related to Trade-Based Money Laundering (TBML) and Transshipment (2025)](docs/g06-024-cbuae-guidance-for-lfis-on-risks-related-to-trade-based-mone.md) | Central Bank of the UAE | AE | guideline | 1C | in-force | 2025-11-26 | ✅ | [PDF](originals/g06-024-cbuae-guidance-for-lfis-on-risks-related-to-trade-based-mone.pdf) |
-| `g06-025` | [RBI — Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 (amended to Nov 2026)](docs/g06-025-rbi-foreign-exchange-management-export-and-import-of-goods-a.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2026-10-01 | ❌ BLOCKED |  |
+| `g06-025` | [RBI — Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 (amended to Nov 2026)](docs/g06-025-rbi-foreign-exchange-management-export-and-import-of-goods-a.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2026-10-01 | ✅ |  |
 | `g06-026` | [US ITA Country Commercial Guide — United Arab Emirates: Trade Financing](docs/g06-026-us-ita-country-commercial-guide-united-arab-emirates-trade-f.md) | US International Trade Administration | AE | overview | 2 | reference |  | ✅ |  |
 | `g06-027` | [US ITA Country Commercial Guide — Saudi Arabia: Trade Financing](docs/g06-027-us-ita-country-commercial-guide-saudi-arabia-trade-financing.md) | US International Trade Administration | SA | overview | 2 | reference |  | ✅ |  |
 | `g06-028` | [ADB — Global Trade Finance Gap Survey (ADB Brief 378, 2025 edition, published Jan 2026)](docs/g06-028-adb-global-trade-finance-gap-survey-adb-brief-378-2025-editi.md) | Asian Development Bank | GLOBAL | statistics | 2 | in-force | 2026-01 | ✅ | [PDF](originals/g06-028-adb-global-trade-finance-gap-survey-adb-brief-378-2025-editi.pdf) |
@@ -53,4 +53,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-003` | [Capgemini — World Payments Report 2027: The rise of accelerated intelligent money in B2B payments (Sep 2026)](../G21-strategy-market-intelligence/docs/g21-003-capgemini-world-payments-report-2027-the-rise-of-accelerated.md) | G21 | GLOBAL | report | ✅ |
 | `g21-004` | [McKinsey — Charting a path to increasing transaction banking value by 50 percent](../G21-strategy-market-intelligence/docs/g21-004-mckinsey-charting-a-path-to-increasing-transaction-banking-v.md) | G21 | GLOBAL | report | 🔗 source link |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

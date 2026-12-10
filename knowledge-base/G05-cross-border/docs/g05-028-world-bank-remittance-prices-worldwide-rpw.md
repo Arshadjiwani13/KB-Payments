@@ -3,6 +3,8 @@ document_id: g05-028
 title: World Bank — Remittance Prices Worldwide (RPW)
 group: G05
 group_title: Cross-Border Payments
+also_in:
+- G21
 source: World Bank
 regulator: WB
 jurisdiction: GLOBAL

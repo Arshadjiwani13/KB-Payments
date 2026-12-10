@@ -4,7 +4,7 @@
 
 **Sub-topics:** licence map by market & activity · MAS Payment Services Act & notices · CBUAE Retail Payment Services & Card Schemes Regulation · CBUAE Stored Value Facilities · payment token services · EU PSD3/PSR · EMD2 · UK PSRs 2017 / EMRs 2011 · safeguarding of customer funds · RBI PSS Act & payment aggregator rules · US money transmitter & Regulation E · consumer duty · APP scam reimbursement · dispute & reimbursement journeys · E-Payments User Protection · complaint handling · privacy & data protection (GDPR, PDPA, UAE PDPL, DPDP Act)
 
-Documents: **36** · available **33** · stale **0** · restricted (link only) **0** · missing **3**  
+Documents: **36** · available **35** · stale **0** · restricted (link only) **0** · missing **1**  
 Source list: [`url-lists/group17.yaml`](../../url-lists/group17.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -21,7 +21,7 @@ Source list: [`url-lists/group17.yaml`](../../url-lists/group17.yaml) · last re
 | `g17-010` | [MAS — Circular on Anti-scam Measures by MPIs Issuing Personal Payment Accounts containing E-money (Oct 2024)](docs/g17-010-mas-circular-on-anti-scam-measures-by-mpis-issuing-personal.md) | Monetary Authority of Singapore | SG | guideline | 1B | in-force | 2024-10-25 | ✅ | [PDF](originals/g17-010-mas-circular-on-anti-scam-measures-by-mpis-issuing-personal.pdf) |
 | `g17-011` | [MAS — Consultation Paper P017-2026 on Expanding FIDReC Membership to Payment Service Providers (Oct 2026)](docs/g17-011-mas-consultation-paper-p017-2026-on-expanding-fidrec-members.md) | Monetary Authority of Singapore | SG | framework | 1B | consultation | 2026-10-16 | ✅ | [PDF](originals/g17-011-mas-consultation-paper-p017-2026-on-expanding-fidrec-members.pdf) |
 | `g17-012` | [CBUAE — Stored Value Facilities (SVF) Regulation (Circular 6/2020)](docs/g17-012-cbuae-stored-value-facilities-svf-regulation-circular-62020.md) | Central Bank of the UAE | AE | regulation | 1A | in-force | 2020-10 | ✅ | [PDF](originals/g17-012-cbuae-stored-value-facilities-svf-regulation-circular-62020.pdf) |
-| `g17-013` | [UAE — Federal Decree-Law No. 6 of 2025 regarding the Central Bank, Regulation of Financial Institutions and Activities, and Insurance Business](docs/g17-013-uae-federal-decree-law-no-6-of-2025-regarding-the-central-ba.md) | UAE Legislation portal | AE | regulation | 1A | in-force | 2025-09-16 | ❌ BLOCKED |  |
+| `g17-013` | [UAE — Federal Decree-Law No. 6 of 2025 regarding the Central Bank, Regulation of Financial Institutions and Activities, and Insurance Business](docs/g17-013-uae-federal-decree-law-no-6-of-2025-regarding-the-central-ba.md) | UAE Legislation portal | AE | regulation | 1A | in-force | 2025-09-16 | ✅ | [PDF](originals/g17-013-uae-federal-decree-law-no-6-of-2025-regarding-the-central-ba.pdf) |
 | `g17-014` | [UAE — Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (PDPL)](docs/g17-014-uae-federal-decree-law-no-45-of-2021-on-the-protection-of-pe.md) | UAE Legislation portal | AE | regulation | 1A | in-force | 2022-01-02 | ❌ BLOCKED |  |
 | `g17-015` | [ADGM FSRA — Enhancements to the regulatory framework for Providing Money Services (Nov 2020)](docs/g17-015-adgm-fsra-enhancements-to-the-regulatory-framework-for-provi.md) | Abu Dhabi Global Market — Financial Services Regulatory Authority | AE | overview | 1C | in-force | 2020-11-09 | ✅ |  |
 | `g17-016` | [EU — Directive 2009/110/EC on electronic money institutions (EMD2, as adopted)](docs/g17-016-eu-directive-2009110ec-on-electronic-money-institutions-emd2.md) | Official Journal of the EU (via legislation.gov.uk EU-exit archive) | EU | regulation | 1A | in-force | 2009-09-16 | ✅ | [PDF](originals/g17-016-eu-directive-2009110ec-on-electronic-money-institutions-emd2.pdf) |
@@ -43,7 +43,7 @@ Source list: [`url-lists/group17.yaml`](../../url-lists/group17.yaml) · last re
 | `g17-032` | [CFPB — Electronic Fund Transfers FAQs (Regulation E compliance)](docs/g17-032-cfpb-electronic-fund-transfers-faqs-regulation-e-compliance.md) | Consumer Financial Protection Bureau | US | guideline | 1B | in-force |  | ✅ |  |
 | `g17-033` | [CSBS — Model Money Transmission Modernization Act (MTMA)](docs/g17-033-csbs-model-money-transmission-modernization-act-mtma.md) | Conference of State Bank Supervisors | US | framework | 1A | in-force | 2021 | ✅ | [PDF](originals/g17-033-csbs-model-money-transmission-modernization-act-mtma.pdf) |
 | `g17-034` | [FinCEN — Money Services Businesses (MSB registration and BSA obligations)](docs/g17-034-fincen-money-services-businesses-msb-registration-and-bsa-ob.md) | Financial Crimes Enforcement Network | US | overview | 1B | reference |  | ✅ |  |
-| `g17-035` | [QCB — Payment Services Regulations (Circular 23/2021)](docs/g17-035-qcb-payment-services-regulations-circular-232021.md) | Qatar Central Bank | QA | regulation | 1C | in-force | 2021-09-15 | ❌ NETWORK_ERROR |  |
+| `g17-035` | [QCB — Payment Services Regulations (Circular 23/2021)](docs/g17-035-qcb-payment-services-regulations-circular-232021.md) | Qatar Central Bank | QA | regulation | 1C | in-force | 2021-09-15 | ✅ | [PDF](originals/g17-035-qcb-payment-services-regulations-circular-232021.pdf) |
 | `g17-036` | [Al Tamimi & Company — Qatar Central Bank issues the Payment Services Regulations](docs/g17-036-al-tamimi-company-qatar-central-bank-issues-the-payment-serv.md) | Al Tamimi & Company | QA | overview | 1C | reference | 2021 | ✅ |  |
 
 ## Also relevant — stored in other groups
@@ -63,15 +63,15 @@ Each document is stored once; these live in another group but cover this group's
 | `g11-021` | [Singapore — Payment Services Act 2019 (Singapore Statutes Online)](../G11-fmi-governance/docs/g11-021-singapore-payment-services-act-2019-singapore-statutes-onlin.md) | G11 | SG | regulation | ✅ |
 | `g11-024` | [CBUAE — Retail Payment Systems Regulation](../G11-fmi-governance/docs/g11-024-cbuae-retail-payment-systems-regulation.md) | G11 | AE | regulation | ✅ |
 | `g11-026` | [RBI — Payment and Settlement Systems Act, 2007 (as amended up to 2019)](../G11-fmi-governance/docs/g11-026-rbi-payment-and-settlement-systems-act-2007-as-amended-up-to.md) | G11 | IN | regulation | ✅ |
-| `g15-017` | [OECD — G20/OECD High-Level Principles on Financial Consumer Protection (2022)](../G15-ux-channels/docs/g15-017-oecd-g20oecd-high-level-principles-on-financial-consumer-pro.md) | G15 | GLOBAL | framework | 🔗 source link |
+| `g15-017` | [OECD — G20/OECD High-Level Principles on Financial Consumer Protection (2022)](../G15-ux-channels/docs/g15-017-oecd-g20oecd-high-level-principles-on-financial-consumer-pro.md) | G15 | GLOBAL | framework | ✅ |
 | `g15-018` | [World Bank — Good Practices for Financial Consumer Protection (2017 edition)](../G15-ux-channels/docs/g15-018-world-bank-good-practices-for-financial-consumer-protection.md) | G15 | GLOBAL | guideline | ✅ |
 | `g15-024` | [CBUAE — Consumer Protection Regulation](../G15-ux-channels/docs/g15-024-cbuae-consumer-protection-regulation.md) | G15 | AE | regulation | ✅ |
 | `g15-025` | [CBUAE — Consumer Protection Standards](../G15-ux-channels/docs/g15-025-cbuae-consumer-protection-standards.md) | G15 | AE | standard | ✅ |
-| `g15-026` | [SAMA — Financial Consumer Protection Principles and Rules (1444H/2022)](../G15-ux-channels/docs/g15-026-sama-financial-consumer-protection-principles-and-rules-1444.md) | G15 | SA | regulation | 🔗 source link |
+| `g15-026` | [SAMA — Financial Consumer Protection Principles and Rules (1444H/2022)](../G15-ux-channels/docs/g15-026-sama-financial-consumer-protection-principles-and-rules-1444.md) | G15 | SA | regulation | ✅ |
 | `g15-029` | [FCA — PS22/9 A new Consumer Duty (final rules)](../G15-ux-channels/docs/g15-029-fca-ps229-a-new-consumer-duty-final-rules.md) | G15 | GB | regulation | ✅ |
 | `g16-026` | [Singapore — Personal Data Protection Act 2012 (Singapore Statutes Online)](../G16-data-analytics/docs/g16-026-singapore-personal-data-protection-act-2012-singapore-statut.md) | G16 | SG | regulation | ✅ |
-| `g16-027` | [PDPC — PDPA Overview](../G16-data-analytics/docs/g16-027-pdpc-pdpa-overview.md) | G16 | SG | overview | 🔗 source link |
+| `g16-027` | [PDPC — PDPA Overview](../G16-data-analytics/docs/g16-027-pdpc-pdpa-overview.md) | G16 | SG | overview | ✅ |
 | `g16-028` | [UAE Government — Data protection laws (incl. Federal Decree-Law No. 45 of 2021, PDPL)](../G16-data-analytics/docs/g16-028-uae-government-data-protection-laws-incl-federal-decree-law.md) | G16 | AE | overview | ✅ |
-| `g16-029` | [India — The Digital Personal Data Protection Act, 2023](../G16-data-analytics/docs/g16-029-india-the-digital-personal-data-protection-act-2023.md) | G16 | IN | regulation | 🔗 source link |
+| `g16-029` | [India — The Digital Personal Data Protection Act, 2023](../G16-data-analytics/docs/g16-029-india-the-digital-personal-data-protection-act-2023.md) | G16 | IN | regulation | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._

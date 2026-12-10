@@ -41,3 +41,9 @@ def test_js_challenge_page_detection():
     from kb_builder.fetch import looks_like_block_page
     body = b'<!DOCTYPE html><html><head><script>window["bobcmn"] = "1011/TSPD/";</script>' + b" " * 45_000
     assert looks_like_block_page(body)
+
+
+def test_page_with_recaptcha_widget_is_not_a_block_page():
+    from kb_builder.fetch import looks_like_block_page
+    body = b'<html><title>PDPA Overview</title><script src="https://www.google.com/recaptcha/api.js"></script><p>The PDPA</p></html>'
+    assert not looks_like_block_page(body)

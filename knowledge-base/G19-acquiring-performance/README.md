@@ -4,7 +4,7 @@
 
 **Sub-topics:** authorization vs checkout conversion · decline reason codes & retries · issuer/BIN segmentation · smart routing & orchestration · network tokenization uplift · account updater · merchant onboarding & underwriting · reserves & payout deductions · settlement & payout timing · refunds & reversals · chargeback/dispute rules · fraud vs false declines · processor SLAs · idempotent payment APIs & safe retries · payment status models
 
-Documents: **35** · available **32** · stale **0** · restricted (link only) **0** · missing **3**  
+Documents: **35** · available **33** · stale **0** · restricted (link only) **0** · missing **2**  
 Source list: [`url-lists/group19.yaml`](../../url-lists/group19.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -17,7 +17,7 @@ Source list: [`url-lists/group19.yaml`](../../url-lists/group19.yaml) · last re
 | `g19-006` | [Visa — Visa Acceptance Risk Standards / Visa Ecosystem Risk Programs Guide (Oct 2024)](docs/g19-006-visa-visa-acceptance-risk-standards-visa-ecosystem-risk-prog.md) | Visa Inc. | GLOBAL | standard | 1A | in-force | 2024-10 | ✅ | [PDF](originals/g19-006-visa-visa-acceptance-risk-standards-visa-ecosystem-risk-prog.pdf) |
 | `g19-007` | [Visa — Visa Integrity Risk Program (VIRP) guide (Apr 2023)](docs/g19-007-visa-visa-integrity-risk-program-virp-guide-apr-2023.md) | Visa Inc. | GLOBAL | guideline | 1A | in-force | 2023-04-06 | ✅ | [PDF](originals/g19-007-visa-visa-integrity-risk-program-virp-guide-apr-2023.pdf) |
 | `g19-008` | [Visa — Visa Acquirer Monitoring Program (VAMP) overview fact sheet (2025)](docs/g19-008-visa-visa-acquirer-monitoring-program-vamp-overview-fact-she.md) | Visa Inc. | GLOBAL | overview | 1A | in-force | 2025-04 | ✅ | [PDF](originals/g19-008-visa-visa-acquirer-monitoring-program-vamp-overview-fact-she.pdf) |
-| `g19-010` | [RBI — Tokenisation – Card Transactions: Permitting Card-on-File Tokenisation (CoFT) Services (Sep 2021)](docs/g19-010-rbi-tokenisation-card-transactions-permitting-card-on-file-t.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2021-09-07 | ❌ BLOCKED |  |
+| `g19-010` | [RBI — Tokenisation – Card Transactions: Permitting Card-on-File Tokenisation (CoFT) Services (Sep 2021)](docs/g19-010-rbi-tokenisation-card-transactions-permitting-card-on-file-t.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2021-09-07 | ✅ |  |
 | `g19-011` | [Visa — Visa Token Service (VTS) product page](docs/g19-011-visa-visa-token-service-vts-product-page.md) | Visa Inc. | GLOBAL | overview | 1B | reference |  | ✅ |  |
 | `g19-012` | [Visa Developer — Visa Account Updater (VAU) documentation](docs/g19-012-visa-developer-visa-account-updater-vau-documentation.md) | Visa Inc. | GLOBAL | specification | 1B | reference |  | ✅ |  |
 | `g19-013` | [Adyen Docs — Network tokenization](docs/g19-013-adyen-docs-network-tokenization.md) | Adyen | GLOBAL | specification | 1B | reference |  | ✅ |  |
@@ -64,4 +64,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-011` | [PayPal — 2025 Annual Report and 2026 Proxy Statement (incl. Form 10-K)](../G21-strategy-market-intelligence/docs/g21-011-paypal-2025-annual-report-and-2026-proxy-statement-incl-form.md) | G21 | US | report | ✅ |
 | `g21-014` | [Network International — Annual Report and Accounts 2023 (last public annual report)](../G21-strategy-market-intelligence/docs/g21-014-network-international-annual-report-and-accounts-2023-last-p.md) | G21 | AE | report | ✅ |
 
-_Generated 2026-12-10 14:18 UTC by `python main.py build`._
+_Generated 2026-12-10 16:35 UTC by `python main.py build`._
