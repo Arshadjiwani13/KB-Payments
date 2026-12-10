@@ -64,10 +64,10 @@ Each document is stored once; these live in another group but cover this group's
 | `g15-015` | [ABS — PayNow merchant charging prohibition FAQ (June 2026)](../G15-ux-channels/docs/g15-015-abs-paynow-merchant-charging-prohibition-faq-june-2026.md) | G15 | SG | guideline | ✅ |
 | `g16-001` | [World Bank — The Global Findex Database 2025](../G16-data-analytics/docs/g16-001-world-bank-the-global-findex-database-2025.md) | G16 | GLOBAL | statistics | ✅ |
 | `g16-003` | [BIS Data Portal — CPMI Red Book: retail payments, currency and related indicators](../G16-data-analytics/docs/g16-003-bis-data-portal-cpmi-red-book-retail-payments-currency-and-r.md) | G16 | GLOBAL | statistics | ✅ |
-| `g17-003` | [World Bank — The Global State of Financial Inclusion & Consumer Protection (2023)](https://documents1.worldbank.org/curated/en/099013124180517721/pdf/P16239315d0da60591bd9c1b6325ce5c6ef.pdf) | G17 | GLOBAL | report | 🔗 source link |
-| `g19-033` | [Stripe Docs — Set reserves on your connected accounts](https://docs.stripe.com/connect/connected-account-reserves) | G19 | GLOBAL | guideline | 🔗 source link |
-| `g21-001` | [McKinsey — The 2026 Global Payments Report: Operational excellence in an invisible world (Sep 2026)](https://www.mckinsey.com/industries/financial-services/our-insights/global-payments-report) | G21 | GLOBAL | report | 🔗 source link |
-| `g21-002` | [BCG — 2026 Global Payments Report: The Burden of Proof (Sep 2026)](https://www.bcg.com/publications/2026/global-payments-market-outlook-2030) | G21 | GLOBAL | report | 🔗 source link |
-| `g21-004` | [McKinsey — Charting a path to increasing transaction banking value by 50 percent](https://www.mckinsey.com/industries/financial-services/our-insights/charting-a-path-to-increasing-transaction-banking-value-by-50-percent) | G21 | GLOBAL | report | 🔗 source link |
+| `g17-003` | [World Bank — The Global State of Financial Inclusion & Consumer Protection (2023)](../G17-licensing-conduct/docs/g17-003-world-bank-the-global-state-of-financial-inclusion-consumer.md) | G17 | GLOBAL | report | ✅ |
+| `g19-033` | [Stripe Docs — Set reserves on your connected accounts](../G19-acquiring-performance/docs/g19-033-stripe-docs-set-reserves-on-your-connected-accounts.md) | G19 | GLOBAL | guideline | ✅ |
+| `g21-001` | [McKinsey — The 2026 Global Payments Report: Operational excellence in an invisible world (Sep 2026)](../G21-strategy-market-intelligence/docs/g21-001-mckinsey-the-2026-global-payments-report-operational-excelle.md) | G21 | GLOBAL | report | 🔗 source link |
+| `g21-002` | [BCG — 2026 Global Payments Report: The Burden of Proof (Sep 2026)](../G21-strategy-market-intelligence/docs/g21-002-bcg-2026-global-payments-report-the-burden-of-proof-sep-2026.md) | G21 | GLOBAL | report | ✅ |
+| `g21-004` | [McKinsey — Charting a path to increasing transaction banking value by 50 percent](../G21-strategy-market-intelligence/docs/g21-004-mckinsey-charting-a-path-to-increasing-transaction-banking-v.md) | G21 | GLOBAL | report | 🔗 source link |
 
-_Generated 2026-12-10 13:53 UTC by `python main.py build`._
+_Generated 2026-12-10 14:18 UTC by `python main.py build`._

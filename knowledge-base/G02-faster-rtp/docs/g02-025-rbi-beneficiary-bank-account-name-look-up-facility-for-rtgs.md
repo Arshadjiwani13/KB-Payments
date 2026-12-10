@@ -15,8 +15,8 @@ status: in-force
 effective_date: '2025-04-01'
 licence: public
 source_url: https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT9967BC52F8F55C4ACB81C548E7EA1FC245.PDF
-retrieval_status: EXPECTED_PDF_GOT_HTML
-retrieval_error: Expected a PDF; got an HTML page with no PDF link
+retrieval_status: BLOCKED
+retrieval_error: Site returned a bot-protection page instead of the document
 checked: '2026-12-10'
 access: open
 tags:
@@ -30,12 +30,12 @@ tags:
 
 # RBI — Beneficiary bank account name look-up facility for RTGS and NEFT (RBI/2024-25/99, Dec 2024)
 
-> **Not yet in the library** — status `EXPECTED_PDF_GOT_HTML`.  
-> The URL now opens a web page without a downloadable PDF.
+> **Not yet in the library** — status `BLOCKED`.  
+> The publisher's site refused automated download (paywall or bot protection).
 
 - **Publisher:** Reserve Bank of India
 - **Source:** <https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT9967BC52F8F55C4ACB81C548E7EA1FC245.PDF>
-- **Detail:** Expected a PDF; got an HTML page with no PDF link
+- **Detail:** Site returned a bot-protection page instead of the document
 - **About:** India's payee-name verification mandate extended from UPI/IMPS to RTGS/NEFT via NPCI — confirmation-of-payee benchmark (title phrase is on page 1 after the letterhead)
 
 **To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g02-025.pdf` (PDF or HTML). The next build converts it automatically.

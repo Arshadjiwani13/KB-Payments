@@ -86,12 +86,12 @@ Each document is stored once; these live in another group but cover this group's
 | `g14-019` | [FSB — Correspondent Banking Data Report: Update (November 2018)](../G14-payment-operations/docs/g14-019-fsb-correspondent-banking-data-report-update-november-2018.md) | G14 | GLOBAL | statistics | ✅ |
 | `g16-020` | [GLEIF — The Legal Entity Identifier (LEI)](../G16-data-analytics/docs/g16-020-gleif-the-legal-entity-identifier-lei.md) | G16 | GLOBAL | overview | ✅ |
 | `g16-021` | [FSB — Implementation of the Legal Entity Identifier: Progress report (Oct 2024)](../G16-data-analytics/docs/g16-021-fsb-implementation-of-the-legal-entity-identifier-progress-r.md) | G16 | GLOBAL | report | ✅ |
-| `g17-001` | [FSB — Recommendations for Regulating and Supervising Bank and Non-bank PSPs Offering Cross-border Payment Services (Dec 2024)](https://www.fsb.org/uploads/P121224-2.pdf) | G17 | GLOBAL | standard | 🔗 source link |
-| `g17-026` | [RBI — Master Direction on Regulation of Payment Aggregators (Sep 2025, updated 11 Nov 2026)](https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896) | G17 | IN | regulation | 🔗 source link |
-| `g17-031` | [CFPB — 12 CFR Part 1005 Electronic Fund Transfers (Regulation E) with official interpretations](https://www.consumerfinance.gov/rules-policy/regulations/1005/) | G17 | US | regulation | 🔗 source link |
-| `g17-033` | [CSBS — Model Money Transmission Modernization Act (MTMA)](https://www.csbs.org/sites/default/files/2023-08/CSBS%20Money%20Transmission%20Modernization%20Act.pdf) | G17 | US | framework | 🔗 source link |
-| `g21-012` | [Wise — Annual Report and Accounts 2026 (FY to 31 Mar 2026)](https://wise.gcs-web.com/static-files/98dfe75b-6f0d-49a6-96c5-aece68c07816) | G21 | UK | report | 🔗 source link |
-| `g21-013` | [Wise — FY26 Results announcement (Jun 2026)](https://www.investegate.co.uk/announcement/rns/wise-class-a--wise/wise-fy26-results/9637901) | G21 | UK | report | 🔗 source link |
-| `g21-015` | [Airwallex — 2025 End of Year Mission Update (CEO letter)](https://www.airwallex.com/en-us/blog/2025-eoy-mission-update) | G21 | GLOBAL | report | 🔗 source link |
+| `g17-001` | [FSB — Recommendations for Regulating and Supervising Bank and Non-bank PSPs Offering Cross-border Payment Services (Dec 2024)](../G17-licensing-conduct/docs/g17-001-fsb-recommendations-for-regulating-and-supervising-bank-and.md) | G17 | GLOBAL | standard | ✅ |
+| `g17-026` | [RBI — Master Direction on Regulation of Payment Aggregators (Sep 2025, updated 11 Nov 2026)](../G17-licensing-conduct/docs/g17-026-rbi-master-direction-on-regulation-of-payment-aggregators-se.md) | G17 | IN | regulation | ✅ |
+| `g17-031` | [CFPB — 12 CFR Part 1005 Electronic Fund Transfers (Regulation E) with official interpretations](../G17-licensing-conduct/docs/g17-031-cfpb-12-cfr-part-1005-electronic-fund-transfers-regulation-e.md) | G17 | US | regulation | ✅ |
+| `g17-033` | [CSBS — Model Money Transmission Modernization Act (MTMA)](../G17-licensing-conduct/docs/g17-033-csbs-model-money-transmission-modernization-act-mtma.md) | G17 | US | framework | ✅ |
+| `g21-012` | [Wise — Annual Report and Accounts 2026 (FY to 31 Mar 2026)](../G21-strategy-market-intelligence/docs/g21-012-wise-annual-report-and-accounts-2026-fy-to-31-mar-2026.md) | G21 | UK | report | 🔗 source link |
+| `g21-013` | [Wise — FY26 Results announcement (Jun 2026)](../G21-strategy-market-intelligence/docs/g21-013-wise-fy26-results-announcement-jun-2026.md) | G21 | UK | report | ✅ |
+| `g21-015` | [Airwallex — 2025 End of Year Mission Update (CEO letter)](../G21-strategy-market-intelligence/docs/g21-015-airwallex-2025-end-of-year-mission-update-ceo-letter.md) | G21 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 13:53 UTC by `python main.py build`._
+_Generated 2026-12-10 14:18 UTC by `python main.py build`._

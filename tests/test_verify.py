@@ -35,3 +35,9 @@ def test_block_page_detection():
     from kb_builder.fetch import looks_like_block_page
     assert looks_like_block_page(b"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected.</body></html>")
     assert not looks_like_block_page(b"<html><title>Payments Vision 2025</title>" + b"x" * 40_000)
+
+
+def test_js_challenge_page_detection():
+    from kb_builder.fetch import looks_like_block_page
+    body = b'<!DOCTYPE html><html><head><script>window["bobcmn"] = "1011/TSPD/";</script>' + b" " * 45_000
+    assert looks_like_block_page(body)

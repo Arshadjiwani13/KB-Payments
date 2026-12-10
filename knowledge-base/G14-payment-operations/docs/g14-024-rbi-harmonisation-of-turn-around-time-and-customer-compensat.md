@@ -15,8 +15,8 @@ status: in-force
 effective_date: '2019-10-15'
 licence: public
 source_url: https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF
-retrieval_status: EXPECTED_PDF_GOT_HTML
-retrieval_error: Expected a PDF; got an HTML page with no PDF link
+retrieval_status: BLOCKED
+retrieval_error: Site returned a bot-protection page instead of the document
 checked: '2026-12-10'
 access: open
 tags:
@@ -30,12 +30,12 @@ tags:
 
 # RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)
 
-> **Not yet in the library** — status `EXPECTED_PDF_GOT_HTML`.  
-> The URL now opens a web page without a downloadable PDF.
+> **Not yet in the library** — status `BLOCKED`.  
+> The publisher's site refused automated download (paywall or bot protection).
 
 - **Publisher:** Reserve Bank of India
 - **Source:** <https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF>
-- **Detail:** Expected a PDF; got an HTML page with no PDF link
+- **Detail:** Site returned a bot-protection page instead of the document
 - **About:** Mandatory TAT and auto-compensation for failed UPI, IMPS, card, ATM transactions — model for exception-handling SLAs
 
 **To add it manually:** download the file in a browser and commit it as `knowledge-base/_manual/g14-024.pdf` (PDF or HTML). The next build converts it automatically.

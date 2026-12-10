@@ -94,7 +94,7 @@ Each document is stored once; these live in another group but cover this group's
 | `g14-016` | [CPMI — Developments in retail fast payments and implications for RTGS systems (2021)](../G14-payment-operations/docs/g14-016-cpmi-developments-in-retail-fast-payments-and-implications-f.md) | G14 | GLOBAL | report | ✅ |
 | `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](../G14-payment-operations/docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | G14 | IN | regulation | 🔗 source link |
 | `g15-002` | [ECB — Study on the payment attitudes of consumers in the euro area (SPACE) 2026](../G15-ux-channels/docs/g15-002-ecb-study-on-the-payment-attitudes-of-consumers-in-the-euro.md) | G15 | EU | report | ✅ |
-| `g15-014` | [ABS — PayNow (Singapore proxy-based real-time transfers)](../G15-ux-channels/docs/g15-014-abs-paynow-singapore-proxy-based-real-time-transfers.md) | G15 | SG | overview | 🔗 source link |
+| `g15-014` | [ABS — PayNow (Singapore proxy-based real-time transfers)](../G15-ux-channels/docs/g15-014-abs-paynow-singapore-proxy-based-real-time-transfers.md) | G15 | SG | overview | ✅ |
 | `g15-021` | [ERPB — Proposed follow-up on accessibility to retail payments (ERPB/2024/014)](../G15-ux-channels/docs/g15-021-erpb-proposed-follow-up-on-accessibility-to-retail-payments.md) | G15 | EU | report | ✅ |
 | `g15-031` | [Federal Reserve Financial Services — 2026 Findings from the Diary of Consumer Payment Choice](../G15-ux-channels/docs/g15-031-federal-reserve-financial-services-2026-findings-from-the-di.md) | G15 | US | statistics | ✅ |
 | `g16-003` | [BIS Data Portal — CPMI Red Book: retail payments, currency and related indicators](../G16-data-analytics/docs/g16-003-bis-data-portal-cpmi-red-book-retail-payments-currency-and-r.md) | G16 | GLOBAL | statistics | ✅ |
@@ -104,8 +104,8 @@ Each document is stored once; these live in another group but cover this group's
 | `g16-009` | [Federal Reserve — Federal Reserve Payments Study (FRPS)](../G16-data-analytics/docs/g16-009-federal-reserve-federal-reserve-payments-study-frps.md) | G16 | US | statistics | ✅ |
 | `g16-010` | [Federal Reserve — Initial findings from the 2025 triennial payments study (press release)](../G16-data-analytics/docs/g16-010-federal-reserve-initial-findings-from-the-2025-triennial-pay.md) | G16 | US | statistics | ✅ |
 | `g16-012` | [RBI — Monthly Payment System Indicators (October 2026)](../G16-data-analytics/docs/g16-012-rbi-monthly-payment-system-indicators-october-2026.md) | G16 | IN | statistics | ✅ |
-| `g17-031` | [CFPB — 12 CFR Part 1005 Electronic Fund Transfers (Regulation E) with official interpretations](https://www.consumerfinance.gov/rules-policy/regulations/1005/) | G17 | US | regulation | 🔗 source link |
-| `g21-016` | [MAS — Semi-Annual Retail Payment Statistics (H2 2025)](https://www.mas.gov.sg/-/media/mas-media-library/statistics/payment-statistics/semi-annual-retail-payment-statistics/retail-payment-statistics-h2-2025.pdf) | G21 | SG | statistics | 🔗 source link |
-| `g21-019` | [UK Finance — UK Payment Markets Report 2026: Summary (Aug 2026)](https://www.ukfinance.org.uk/system/files/2026-08/PaymentMarketsReport_2026Summary.pdf) | G21 | UK | statistics | 🔗 source link |
+| `g17-031` | [CFPB — 12 CFR Part 1005 Electronic Fund Transfers (Regulation E) with official interpretations](../G17-licensing-conduct/docs/g17-031-cfpb-12-cfr-part-1005-electronic-fund-transfers-regulation-e.md) | G17 | US | regulation | ✅ |
+| `g21-016` | [MAS — Semi-Annual Retail Payment Statistics (H2 2025)](../G21-strategy-market-intelligence/docs/g21-016-mas-semi-annual-retail-payment-statistics-h2-2025.md) | G21 | SG | statistics | ✅ |
+| `g21-019` | [UK Finance — UK Payment Markets Report 2026: Summary (Aug 2026)](../G21-strategy-market-intelligence/docs/g21-019-uk-finance-uk-payment-markets-report-2026-summary-aug-2026.md) | G21 | UK | statistics | ✅ |
 
-_Generated 2026-12-10 13:53 UTC by `python main.py build`._
+_Generated 2026-12-10 14:18 UTC by `python main.py build`._

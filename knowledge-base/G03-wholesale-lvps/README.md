@@ -87,9 +87,9 @@ Each document is stored once; these live in another group but cover this group's
 | `g13-029` | [BIS Innovation Hub — Project Leap phase 1: quantum-proofing the financial system (2023)](../G13-technology-stack/docs/g13-029-bis-innovation-hub-project-leap-phase-1-quantum-proofing-the.md) | G13 | GLOBAL | report | ✅ |
 | `g13-030` | [BIS Innovation Hub — Project Leap phase 2: quantum-proofing payment systems (2025)](../G13-technology-stack/docs/g13-030-bis-innovation-hub-project-leap-phase-2-quantum-proofing-pay.md) | G13 | GLOBAL | report | ✅ |
 | `g14-016` | [CPMI — Developments in retail fast payments and implications for RTGS systems (2021)](../G14-payment-operations/docs/g14-016-cpmi-developments-in-retail-fast-payments-and-implications-f.md) | G14 | GLOBAL | report | ✅ |
-| `g20-016` | [BIS Working Paper No 1310 — AI agents for cash management in payment systems (Nov 2025)](https://www.bis.org/publications/working-paper-1310-ai-agents-cash-management-payment-systems.pdf) | G20 | GLOBAL | report | 🔗 source link |
-| `g20-017` | [BIS Innovation Hub — Project Agenti (agentic AI payment simulator)](https://www.bis.org/project/agenti) | G20 | GLOBAL | overview | 🔗 source link |
-| `g21-004` | [McKinsey — Charting a path to increasing transaction banking value by 50 percent](https://www.mckinsey.com/industries/financial-services/our-insights/charting-a-path-to-increasing-transaction-banking-value-by-50-percent) | G21 | GLOBAL | report | 🔗 source link |
-| `g21-017` | [CBUAE — Monthly Statistical Bulletin: Monetary & Financial Statistics (September 2026)](https://centralbank.ae/media/cysbl3ar/statistical-bulletin-september-2026.pdf) | G21 | AE | statistics | 🔗 source link |
+| `g20-016` | [BIS Working Paper No 1310 — AI agents for cash management in payment systems (Nov 2025)](../G20-ai-agentic-payments/docs/g20-016-bis-working-paper-no-1310-ai-agents-for-cash-management-in-p.md) | G20 | GLOBAL | report | ✅ |
+| `g20-017` | [BIS Innovation Hub — Project Agenti (agentic AI payment simulator)](../G20-ai-agentic-payments/docs/g20-017-bis-innovation-hub-project-agenti-agentic-ai-payment-simulat.md) | G20 | GLOBAL | overview | ✅ |
+| `g21-004` | [McKinsey — Charting a path to increasing transaction banking value by 50 percent](../G21-strategy-market-intelligence/docs/g21-004-mckinsey-charting-a-path-to-increasing-transaction-banking-v.md) | G21 | GLOBAL | report | 🔗 source link |
+| `g21-017` | [CBUAE — Monthly Statistical Bulletin: Monetary & Financial Statistics (September 2026)](../G21-strategy-market-intelligence/docs/g21-017-cbuae-monthly-statistical-bulletin-monetary-financial-statis.md) | G21 | AE | statistics | ✅ |
 
-_Generated 2026-12-10 13:53 UTC by `python main.py build`._
+_Generated 2026-12-10 14:18 UTC by `python main.py build`._

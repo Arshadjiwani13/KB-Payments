@@ -20,7 +20,7 @@ Source list: [`url-lists/group14.yaml`](../../url-lists/group14.yaml) · last re
 | `g14-021` | [MAS — Instructions on Financial Institutions Incident Notification and Reporting to MAS](docs/g14-021-mas-instructions-on-financial-institutions-incident-notifica.md) | Monetary Authority of Singapore | SG | guideline | 1C | in-force |  | ✅ |  |
 | `g14-022` | [ESAs — Final report on RTS and ITS on major ICT-related incident reporting under DORA (JC 2024 33)](docs/g14-022-esas-final-report-on-rts-and-its-on-major-ict-related-incide.md) | European Supervisory Authorities (EBA, EIOPA, ESMA) — Joint Committee | EU | standard | 1C | in-force | 2024-07-17 | ✅ | [PDF](originals/g14-022-esas-final-report-on-rts-and-its-on-major-ict-related-incide.pdf) |
 | `g14-023` | [ESAs — 2025 Report on major ICT-related incidents (JC 2026 16)](docs/g14-023-esas-2025-report-on-major-ict-related-incidents-jc-2026-16.md) | European Supervisory Authorities (EBA, EIOPA, ESMA) — Joint Committee | EU | statistics | 2 | reference | 2026-06-03 | ✅ | [PDF](originals/g14-023-esas-2025-report-on-major-ict-related-incidents-jc-2026-16.pdf) |
-| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2019-10-15 | ❌ EXPECTED_PDF_GOT_HTML |  |
+| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](docs/g14-024-rbi-harmonisation-of-turn-around-time-and-customer-compensat.md) | Reserve Bank of India | IN | regulation | 1C | in-force | 2019-10-15 | ❌ BLOCKED |  |
 
 ## Also relevant — stored in other groups
 
@@ -54,17 +54,17 @@ Each document is stored once; these live in another group but cover this group's
 | `g13-012` | [MAS — Notice FSM-N05 on Technology Risk Management (banks, 2024)](../G13-technology-stack/docs/g13-012-mas-notice-fsm-n05-on-technology-risk-management-banks-2024.md) | G13 | SG | regulation | ✅ |
 | `g13-015` | [MAS — Guidelines on Business Continuity Management (June 2022)](../G13-technology-stack/docs/g13-015-mas-guidelines-on-business-continuity-management-june-2022.md) | G13 | SG | guideline | ✅ |
 | `g15-008` | [Swift / CGI-MP — Common Global Implementation Market Practice (ISO 20022 corporate-to-bank)](../G15-ux-channels/docs/g15-008-swift-cgi-mp-common-global-implementation-market-practice-is.md) | G15 | GLOBAL | specification | 🔗 source link |
-| `g18-001` | [MAS — Consultation Paper on Updated Guidelines on Operational Risk Management (P003-2026)](https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/trpd/2026/consultation-paper-on-updated-guidelines-on-operational-risk-management.pdf) | G18 | SG | guideline | 🔗 source link |
-| `g18-009` | [CBUAE — Operational Risk Management Regulation (Circular 1/2026, effective 14 Sep 2026)](https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_7267_VER1.pdf) | G18 | AE | regulation | 🔗 source link |
-| `g18-011` | [EU — Commission Delegated Regulation (EU) 2024/1772: RTS on classification of ICT-related incidents and cyber threats (DORA)](https://publications.europa.eu/resource/cellar/fa35ec94-328d-11ef-a61b-01aa75ed71a1.0006.01/DOC_1) | G18 | EU | regulation | 🔗 source link |
-| `g18-021` | [FCA — PS21/3 Building operational resilience: feedback and final rules (March 2021)](https://www.fca.org.uk/publication/policy/ps21-3-operational-resilience.pdf) | G18 | UK | regulation | 🔗 source link |
-| `g18-024` | [FCA — PS26/2 Operational incident and third party reporting (March 2026, effective March 2027)](https://www.fca.org.uk/publication/policy/ps26-2.pdf) | G18 | UK | regulation | 🔗 source link |
-| `g18-028` | [FSB — Format for Incident Reporting Exchange (FIRE): Final report (April 2025)](https://www.fsb.org/uploads/P150425-1.pdf) | G18 | GLOBAL | standard | 🔗 source link |
-| `g18-029` | [FSB — Recommendations to Achieve Greater Convergence in Cyber Incident Reporting: Final Report (April 2023)](https://www.fsb.org/uploads/P130423-1.pdf) | G18 | GLOBAL | report | 🔗 source link |
-| `g19-026` | [Stripe Docs — How PaymentIntents and SetupIntents work (payment status lifecycle)](https://docs.stripe.com/payments/paymentintents/lifecycle) | G19 | GLOBAL | specification | 🔗 source link |
-| `g19-027` | [Adyen Docs — Result codes](https://docs.adyen.com/online-payments/build-your-integration/payment-result-codes) | G19 | GLOBAL | specification | 🔗 source link |
-| `g19-028` | [Stripe Docs — Refund and cancel payments](https://docs.stripe.com/refunds) | G19 | GLOBAL | guideline | 🔗 source link |
-| `g19-029` | [Adyen Docs — Reversal (cancel or refund)](https://docs.adyen.com/online-payments/reversal) | G19 | GLOBAL | guideline | 🔗 source link |
-| `g19-034` | [Stripe Docs — Receive payouts (payout schedules and timing)](https://docs.stripe.com/payouts) | G19 | GLOBAL | guideline | 🔗 source link |
+| `g18-001` | [MAS — Consultation Paper on Updated Guidelines on Operational Risk Management (P003-2026)](../G18-operational-resilience/docs/g18-001-mas-consultation-paper-on-updated-guidelines-on-operational.md) | G18 | SG | guideline | ✅ |
+| `g18-009` | [CBUAE — Operational Risk Management Regulation (Circular 1/2026, effective 14 Sep 2026)](../G18-operational-resilience/docs/g18-009-cbuae-operational-risk-management-regulation-circular-12026.md) | G18 | AE | regulation | ✅ |
+| `g18-011` | [EU — Commission Delegated Regulation (EU) 2024/1772: RTS on classification of ICT-related incidents and cyber threats (DORA)](../G18-operational-resilience/docs/g18-011-eu-commission-delegated-regulation-eu-20241772-rts-on-classi.md) | G18 | EU | regulation | ✅ |
+| `g18-021` | [FCA — PS21/3 Building operational resilience: feedback and final rules (March 2021)](../G18-operational-resilience/docs/g18-021-fca-ps213-building-operational-resilience-feedback-and-final.md) | G18 | UK | regulation | ✅ |
+| `g18-024` | [FCA — PS26/2 Operational incident and third party reporting (March 2026, effective March 2027)](../G18-operational-resilience/docs/g18-024-fca-ps262-operational-incident-and-third-party-reporting-mar.md) | G18 | UK | regulation | ✅ |
+| `g18-028` | [FSB — Format for Incident Reporting Exchange (FIRE): Final report (April 2025)](../G18-operational-resilience/docs/g18-028-fsb-format-for-incident-reporting-exchange-fire-final-report.md) | G18 | GLOBAL | standard | ✅ |
+| `g18-029` | [FSB — Recommendations to Achieve Greater Convergence in Cyber Incident Reporting: Final Report (April 2023)](../G18-operational-resilience/docs/g18-029-fsb-recommendations-to-achieve-greater-convergence-in-cyber.md) | G18 | GLOBAL | report | ✅ |
+| `g19-026` | [Stripe Docs — How PaymentIntents and SetupIntents work (payment status lifecycle)](../G19-acquiring-performance/docs/g19-026-stripe-docs-how-paymentintents-and-setupintents-work-payment.md) | G19 | GLOBAL | specification | ✅ |
+| `g19-027` | [Adyen Docs — Result codes](../G19-acquiring-performance/docs/g19-027-adyen-docs-result-codes.md) | G19 | GLOBAL | specification | ✅ |
+| `g19-028` | [Stripe Docs — Refund and cancel payments](../G19-acquiring-performance/docs/g19-028-stripe-docs-refund-and-cancel-payments.md) | G19 | GLOBAL | guideline | ✅ |
+| `g19-029` | [Adyen Docs — Reversal (cancel or refund)](../G19-acquiring-performance/docs/g19-029-adyen-docs-reversal-cancel-or-refund.md) | G19 | GLOBAL | guideline | ✅ |
+| `g19-034` | [Stripe Docs — Receive payouts (payout schedules and timing)](../G19-acquiring-performance/docs/g19-034-stripe-docs-receive-payouts-payout-schedules-and-timing.md) | G19 | GLOBAL | guideline | ✅ |
 
-_Generated 2026-12-10 13:53 UTC by `python main.py build`._
+_Generated 2026-12-10 14:18 UTC by `python main.py build`._

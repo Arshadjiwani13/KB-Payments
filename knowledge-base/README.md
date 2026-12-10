@@ -2,8 +2,8 @@
 
 Curated, verified reference documents on payments — rails, standards, regulation, risk, operations and data — organised by the 21-group taxonomy in [`taxonomy.yaml`](../taxonomy.yaml). Built automatically from the source lists in [`url-lists/`](../url-lists/).
 
-**620** catalogued documents · **395** available in full · **0** stale · **10** restricted (link only) · **215** missing · **13,083** retrieval chunks  
-Last build: 2026-12-10 13:53 UTC
+**620** catalogued documents · **537** available in full · **0** stale · **17** restricted (link only) · **66** missing · **16,994** retrieval chunks  
+Last build: 2026-12-10 14:18 UTC
 
 | Group | Title | Docs | Available | Missing |
 |---|---|---|---|---|
@@ -21,13 +21,13 @@ Last build: 2026-12-10 13:53 UTC
 | G12 | [Payment Economics & Business Models](G12-payment-economics/README.md) | 28 | 25 | 3 |
 | G13 | [Payment Technology Stack](G13-technology-stack/README.md) | 26 | 20 | 5 |
 | G14 | [Payment Operations](G14-payment-operations/README.md) | 12 | 10 | 2 |
-| G15 | [Payment User Experience & Channels](G15-ux-channels/README.md) | 23 | 18 | 5 |
+| G15 | [Payment User Experience & Channels](G15-ux-channels/README.md) | 23 | 19 | 4 |
 | G16 | [Payments Data Platform, Analytics & Reporting](G16-data-analytics/README.md) | 25 | 23 | 2 |
-| G17 | [Payments Licensing, Safeguarding, Conduct & Consumer Protection](G17-licensing-conduct/README.md) | 36 | 0 | 36 |
-| G18 | [Operational Resilience, Technology & Third-Party Risk](G18-operational-resilience/README.md) | 32 | 0 | 32 |
-| G19 | [Merchant Acquiring, Checkout Performance & Payment Orchestration](G19-acquiring-performance/README.md) | 35 | 0 | 35 |
-| G20 | [AI in Payments & Agentic Commerce](G20-ai-agentic-payments/README.md) | 35 | 0 | 35 |
-| G21 | [Payments Strategy, Market Intelligence & Product Craft](G21-strategy-market-intelligence/README.md) | 25 | 0 | 25 |
+| G17 | [Payments Licensing, Safeguarding, Conduct & Consumer Protection](G17-licensing-conduct/README.md) | 36 | 33 | 3 |
+| G18 | [Operational Resilience, Technology & Third-Party Risk](G18-operational-resilience/README.md) | 32 | 31 | 1 |
+| G19 | [Merchant Acquiring, Checkout Performance & Payment Orchestration](G19-acquiring-performance/README.md) | 35 | 32 | 3 |
+| G20 | [AI in Payments & Agentic Commerce](G20-ai-agentic-payments/README.md) | 35 | 32 | 2 |
+| G21 | [Payments Strategy, Market Intelligence & Product Craft](G21-strategy-market-intelligence/README.md) | 25 | 13 | 6 |
 
 ## How to use
 
