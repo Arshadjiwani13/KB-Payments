@@ -1,111 +1,505 @@
 group: G12
 group_title: "Payment Economics & Business Models"
 folder: G12-payment-economics
-
+last_reviewed: "2026-12-10"
 documents:
 
-  # ── Tier 0 — Global Economics Context ────────────────────────────────
-
-  - id: g12-G1
-    label: "Wikipedia — Interchange Fee"
+  # ── Tier 0 — Global context ──────────────────────────────────────────
+  - id: g12-001
+    label: "Wikipedia — Interchange fee"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Interchange_fee"
     type: html
-    notes: "Interchange fee economics overview — four-party model, issuer/acquirer split"
+    expected_title: "Interchange fee - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Four-party model, issuer/acquirer split and international caps overview"
 
-  - id: g12-G2
-    label: "Wikipedia — Two-Sided Market (Payment Networks)"
+  - id: g12-002
+    label: "Wikipedia — Two-sided market"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Two-sided_market"
     type: html
-    notes: "Two-sided network economics — payment platform theory, Rochet-Tirole framework"
+    expected_title: "Two-sided market - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Platform economics primer (network effects, price structure) underpinning payment network pricing"
 
-  # ── Tier 1A — EU Interchange Regulation ──────────────────────────────
-
-  - id: g12-D1
-    label: "EU — Regulation (EU) 2015/751 on Interchange Fees for Card-Based Transactions"
-    source: "European Union / EUR-Lex"
+  # ── Tier 1A — Frameworks and regulatory evaluations ──────────────────
+  - id: g12-003
+    label: "CPMI & World Bank — Payment aspects of financial inclusion (PAFI, 2016)"
+    source: "Bank for International Settlements — CPMI / World Bank Group"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1A"
-    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32015R0751"
+    url: "https://www.bis.org/publications/payment-aspects-financial-inclusion.pdf"
     type: pdf
-    notes: "EU MIF Regulation — 0.2% debit, 0.3% credit interchange caps — full text"
+    expected_title: "Payment aspects of financial inclusion"
+    effective_date: "2016-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "PAFI guiding principles incl. pricing, acceptance points and transaction account design"
 
-  - id: g12-D2
-    label: "European Commission — Review of the Interchange Fee Regulation (2020)"
-    source: "European Commission"
+  - id: g12-004
+    label: "CPMI & World Bank — Payment aspects of financial inclusion in the fintech era (2020)"
+    source: "Bank for International Settlements — CPMI / World Bank Group"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1A"
-    url: "https://finance.ec.europa.eu/publications/review-interchange-fee-regulation_en"
+    url: "https://www.bis.org/publications/payment-aspects-financial-inclusion-fintech-era.pdf"
+    type: pdf
+    expected_title: "Payment aspects of financial inclusion in the fintech era"
+    effective_date: "2020-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G08]
+    notes: "PAFI update on fintech business models, big tech platforms and competition implications"
+
+  - id: g12-005
+    label: "European Commission — Report on the application of the Interchange Fee Regulation, SWD(2020) 118"
+    source: "European Commission (via Council of the EU cover note 9266/20)"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: report
+    tier: "1A"
+    url: "https://www.parlament.gv.at/dokument/XXVII/EU/25617/imfname_10990231.pdf"
+    type: pdf
+    expected_title: "SWD(2020) 118 final"
+    effective_date: "2020-06-29"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Commission's Article 17 IFR review: caps achieved objectives, scheme fees rose; replaces 404 EC page"
+
+  - id: g12-006
+    label: "EY & Copenhagen Economics for the EC — Study on the application of the Interchange Fee Regulation (2020)"
+    source: "European Commission — Publications Office"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: report
+    tier: "1B"
+    url: "https://publications.europa.eu/resource/cellar/79f1072d-d6c2-11ea-adf7-01aa75ed71a1.0001.01/DOC_1"
+    type: pdf
+    expected_title: "Study Interchange Fee Regulation"
+    effective_date: "2020-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "324-page evidence base on IFR pass-through to MSCs, scheme fees, acquiring margins and merchant costs"
+
+  # ── Tier 1B — Regulatory market reviews ──────────────────────────────
+  - id: g12-007
+    label: "UK PSR — Market review of UK-EEA consumer cross-border interchange fees: final report (2024)"
+    source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: report
+    tier: "1B"
+    url: "https://www.psr.org.uk/media/vrcimoxw/mr22-27-xbif-final-report-dec-2024-v3.pdf"
+    type: pdf
+    expected_title: "UK-EEA consumer cross-border interchange fees"
+    effective_date: "2024-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04, G05]
+    notes: "Post-Brexit 5x CNP interchange increase analysis and proposed price cap rationale"
+
+  - id: g12-008
+    label: "RBA — Review of Merchant Card Payment Costs and Surcharging: Conclusions Paper (March 2026)"
+    source: "Reserve Bank of Australia"
+    regulator: RBA
+    jurisdiction: AU
+    doc_type: report
+    tier: "1B"
+    url: "https://www.rba.gov.au/payments-and-infrastructure/review-of-retail-payments-regulation/2026-03/conclusions-paper/pdf/conclusions-paper.pdf"
+    type: pdf
+    expected_title: "Review of Merchant Card Payment Costs and Surcharging"
+    effective_date: "2026-03-31"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Latest regulator decisions on interchange caps, surcharging ban and scheme fee transparency"
+
+  - id: g12-009
+    label: "Federal Reserve — Proposal to lower the Regulation II debit interchange cap (Oct 2023)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: regulation
+    tier: "1B"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20231025a.htm"
     type: html
-    notes: "EC 2020 IFR review report — market impact assessment, MIF cap effectiveness"
+    expected_title: "proposal to lower the maximum interchange fee"
+    effective_date: "2023-10-25"
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Proposed cut of debit cap (21c+0.05%+1c to ~14.4c) with biennial cost-based updates; status to monitor"
 
-  # ── Tier 1B — World Bank Payment Costs and Access ────────────────────
-
-  - id: g12-D3
-    label: "World Bank — Remittance Prices Worldwide (Quarterly)"
-    source: "World Bank"
+  # ── Tier 1B — World Bank operational guidance ────────────────────────
+  - id: g12-010
+    label: "World Bank — Retail Payments: A Practical Guide for Measuring Retail Payment Costs (2016)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1B"
-    url: "https://remittanceprices.worldbank.org/sites/default/files/rpw_main_report_and_annex_q424_final.pdf"
+    url: "https://documents1.worldbank.org/curated/en/255851482286959215/pdf/IBArchive-16358400-89fb-4430-852e-8d0439961bdc.pdf"
     type: pdf
-    notes: "World Bank Q4 2024 remittance price report — cost benchmarking by corridor"
+    expected_title: "A PRACTICAL GUIDE FOR MEASURING RETAIL PAYMENT COSTS"
+    effective_date: "2016-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Standard methodology for social/private cost-of-payments studies used by central banks"
 
-  - id: g12-D4
-    label: "World Bank — The Global Findex Database 2021"
-    source: "World Bank"
+  - id: g12-011
+    label: "World Bank — Incentives for Electronic Payment Acceptance (2022)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1B"
-    url: "https://globalfindex.worldbank.org/"
+    url: "https://documents1.worldbank.org/curated/en/099835105172221271/pdf/P164770-87f3b9f1-d576-4dc2-b094-940e7944a13a.pdf"
+    type: pdf
+    expected_title: "Incentives for Electronic Payment Acceptance"
+    effective_date: "2022-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G15]
+    notes: "MDR, merchant pricing, tax and fee incentives to grow merchant acceptance"
+
+  - id: g12-012
+    label: "World Bank — Regulatory Aspects of Intermediaries in Electronic Payment Acceptance (2022)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://documents1.worldbank.org/curated/en/099835005172241731/pdf/P164770-357cb742-a0c1-4ed0-9154-306afb7ccd8b.pdf"
+    type: pdf
+    expected_title: "Regulatory Aspects of Intermediaries in Electronic Payment Acceptance"
+    effective_date: "2022-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04, G11]
+    notes: "Acquirers, payment facilitators, aggregators: business models and regulatory treatment"
+
+  - id: g12-013
+    label: "World Bank — Launching an Acceptance Development Fund (December 2025)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://documents1.worldbank.org/curated/en/099010526121532739/pdf/P510699-ed2bea77-c875-40ce-9096-b9dbc99fbbb1.pdf"
+    type: pdf
+    expected_title: "Launching an Acceptance Development Fund"
+    effective_date: "2025-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Funding acceptance growth via interchange/levy-financed funds (as in India PIDF, Mexico)"
+
+  # ── Tier 1C — Regional pricing rules (GCC) ───────────────────────────
+  - id: g12-014
+    label: "SAMA Rulebook — Unified Pricing Model for Point-of-Sale and E-Commerce Services"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/en/node/9667"
     type: html
-    notes: "World Bank financial inclusion data — account ownership, payments, savings, credit"
+    expected_title: "Unified Pricing Model for Point-of-Sale and E-Commerce Services"
+    effective_date: "2022-06-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "SAMA-mandated unified mada POS/e-commerce MSC pricing model and compliance reporting"
 
-  - id: g12-D5
-    label: "BIS — The Economics of Digital Currencies (Working Paper)"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/publ/work575.pdf"
-    type: pdf
-    notes: "BIS working paper on digital currency economics — network effects, competition"
-
-  # ── Tier 1C — Scheme Fee Structures and Business Models ───────────────
-
-  - id: g12-D6
-    label: "BIS — Interchange Fees in Credit and Debit Card Industries (Working Paper)"
-    source: "Bank for International Settlements"
+  - id: g12-015
+    label: "SAMA Rulebook — GCC POS Pricing Policy"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: GCC
+    doc_type: regulation
     tier: "1C"
-    url: "https://www.bis.org/publ/work367.pdf"
-    type: pdf
-    notes: "BIS working paper on interchange fee theory — Rochet-Tirole, Vickers, Wright models"
+    url: "https://rulebook.sama.gov.sa/en/node/6451"
+    type: html
+    expected_title: "GCC POS Pricing Policy"
+    effective_date: "2016-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G05]
+    notes: "Pricing for GCCNet cross-border debit card POS transactions between Gulf national switches"
 
-  - id: g12-D7
-    label: "BIS — Network Effects in Global Banking Payments (Working Paper)"
-    source: "Bank for International Settlements"
+  - id: g12-016
+    label: "World Bank — Digital Connectivity and Financial Inclusion in Arab Countries (Findex 2025 note)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GCC
+    doc_type: statistics
     tier: "1C"
-    url: "https://www.bis.org/publ/work43.pdf"
+    url: "https://thedocs.worldbank.org/en/doc/145df06f1b02813f508616d49c7d37d3-0050012026/original/Findex-Note-Arab-World.pdf"
     type: pdf
-    notes: "BIS paper on network externalities in payment systems — switching costs, lock-in"
+    expected_title: "Digital Connectivity and Financial Inclusion in Arab Countries"
+    effective_date: "2026"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Findex 2025 account ownership and digital payment use for Saudi Arabia, Gulf and wider Arab region"
 
-  - id: g12-D8
-    label: "Federal Reserve — The 2021 Debit Card Interchange Fee Cap Impact Study"
-    source: "Federal Reserve"
-    tier: "1C"
+  # ── Tier 2 — Statistics ──────────────────────────────────────────────
+  - id: g12-017
+    label: "World Bank — The Global Findex Database 2025: Connectivity and Financial Inclusion in the Digital Economy"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://microdata.worldbank.org/catalog/7860/download/351893"
+    type: pdf
+    expected_title: "The Global Findex Database 2025"
+    effective_date: "2025-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G08]
+    notes: "Latest Findex full report (342 pp, 141 economies): accounts, digital payments, remittances; replaces Findex 2021 page"
+
+  - id: g12-018
+    label: "World Bank — Remittance Prices Worldwide Quarterly, Issue 51 (September 2024)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://documents1.worldbank.org/curated/en/099053025160028449/pdf/P179351-627082db-1078-448b-9b66-660ea3287ace.pdf"
+    type: pdf
+    expected_title: "Remittance Prices Worldwide"
+    effective_date: "2024-09"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Latest RPW issue on open documents host: corridor/channel cost benchmarks vs SDG 3% target (cover page reads Issue 49)"
+
+  - id: g12-019
+    label: "World Bank — Remittance Prices Worldwide main report and annex, Q1 2025 (Issue 53)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://remittanceprices.worldbank.org/sites/default/files/rpw_main_report_and_annex_q125_1_0.pdf"
+    type: pdf
+    expected_title: "Remittance Prices Worldwide"
+    effective_date: "2025-03"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G05]
+    notes: "Global average 6.49% (Q1 2025); remittanceprices host is behind Cloudflare (403) — fetch manually; check for newer issue"
+
+  - id: g12-020
+    label: "Federal Reserve — Regulation II average debit card interchange fee by payment card network"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: statistics
+    tier: "2"
     url: "https://www.federalreserve.gov/paymentsystems/regii-average-interchange-fee.htm"
     type: html
-    notes: "Federal Reserve annual Regulation II debit interchange data and compliance report"
+    expected_title: "Average Debit Card Interchange Fee by Payment Card Network"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Annual network-level debit interchange averages for covered vs exempt issuers"
 
-  # ── Tier 2 — Market Structure and Policy ──────────────────────────────
-
-  - id: g12-D9
-    label: "ECB — Study on the Payment Attitudes of Consumers in the Euro Area (SPACE 2022)"
-    source: "European Central Bank"
+  - id: g12-021
+    label: "Federal Reserve — 2023 Interchange Fee Revenue, Covered Issuer Costs and Fraud Losses (Dec 2025)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: statistics
     tier: "2"
-    url: "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.spacereport202212~783ffdf46e.en.html"
-    type: html
-    notes: "ECB SPACE 2022 — consumer payment preferences, cash vs digital, merchant fees"
-
-  - id: g12-D10
-    label: "World Bank — Competition in Retail Payments"
-    source: "World Bank"
-    tier: "2"
-    url: "https://documents1.worldbank.org/curated/en/956931468195568636/pdf/wps6168.pdf"
+    url: "https://www.federalreserve.gov/paymentsystems/files/debitfees_costs_2023.pdf"
     type: pdf
-    notes: "World Bank policy research on payment market competition and consumer welfare"
+    expected_title: "Interchange Fee Revenue, Covered Issuer Costs"
+    effective_date: "2025-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04, G10]
+    notes: "Latest Reg II biennial data on issuer costs, interchange revenue and issuer/merchant fraud loss split"
+
+  - id: g12-022
+    label: "ECB — Study on the payment attitudes of consumers in the euro area (SPACE) 2026"
+    source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf"
+    type: pdf
+    expected_title: "Study on the payment attitudes of consumers in the euro area"
+    effective_date: "2026-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G15]
+    notes: "Latest SPACE (replaces 2022): cash vs card vs mobile shares at POS and online, consumer preferences"
+
+  # ── Tier 2 — Research: cost of payments, interchange, competition ────
+  - id: g12-023
+    label: "ECB — Occasional Paper 137: The social and private costs of retail payment instruments (2012)"
+    source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: report
+    tier: "2"
+    url: "https://www.ecb.europa.eu/pub/pdf/scpops/ecbocp137.pdf"
+    type: pdf
+    expected_title: "social and private costs of retail payment instruments"
+    effective_date: "2012-09"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Benchmark 13-country cost study: social cost of payments ~1% of GDP, cash vs card unit costs"
+
+  - id: g12-024
+    label: "World Bank — Comparative methodology for measuring supply-side domestic payment costs: pilot results (2025)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://documents1.worldbank.org/curated/en/099120625213037920/pdf/P512054-1238bbc7-9d5c-4387-b106-d125b34d3cab.pdf"
+    type: pdf
+    expected_title: "MEASURING SUPPLY-SIDE DOMESTIC PAYMENT COSTS"
+    effective_date: "2025-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "New cross-country PSP cost methodology covering cards, transfers and fast payments"
+
+  - id: g12-025
+    label: "RBA — Issuer Cost Study (Review of Merchant Card Payment Costs and Surcharging, Aug 2025)"
+    source: "Reserve Bank of Australia"
+    regulator: RBA
+    jurisdiction: AU
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.rba.gov.au/payments-and-infrastructure/review-of-retail-payments-regulation/issuer-cost-study/2025-08/pdf/issuer-cost-study.pdf"
+    type: pdf
+    expected_title: "Issuer Cost Study"
+    effective_date: "2025-08-19"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Issuer cost of debit/credit card provision used to calibrate interchange benchmarks"
+
+  - id: g12-026
+    label: "BIS — Working Paper 1295: Pricing in fast payments, a practical and theoretical overview (2025)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/working-paper-1295-pricing-fast-payments-practical-and-theoretical-overview.pdf"
+    type: pdf
+    expected_title: "Pricing in fast payments"
+    effective_date: "2025-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "System, participant and end-user pricing of instant payments; zero-fee sustainability; replaces wrong work575"
+
+  - id: g12-027
+    label: "Rochet & Tirole — Two-Sided Markets: A Progress Report (2005)"
+    source: "Toulouse School of Economics"
+    regulator: TSE
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.tse-fr.eu/sites/default/files/medias/doc/by/rochet/rochet_tirole.pdf"
+    type: pdf
+    expected_title: "Two-Sided Markets: A Progress Report"
+    effective_date: "2005-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Foundational theory of price structure in platforms/card networks; replaces wrong work43 (network effects)"
+
+  - id: g12-028
+    label: "Weiner & Wright (Kansas City Fed) — Interchange Fees in Various Countries: Developments and Determinants (2005)"
+    source: "Federal Reserve Bank of Kansas City (via New York Fed conference)"
+    regulator: FRB-KC
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.newyorkfed.org/medialibrary/media/research/conference/2005/antitrust/WeinerWright.pdf"
+    type: pdf
+    expected_title: "Interchange Fees in Various Countries"
+    effective_date: "2005-09"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Classic cross-country interchange comparison and theory; replaces wrong work367 (interest rates)"
+
+  - id: g12-029
+    label: "World Bank — Balancing cooperation and competition in retail payment systems (2008)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://documents1.worldbank.org/curated/en/180751468053710688/pdf/IBArchive-73de098a-47f6-48bf-a477-ecd491c57604.pdf"
+    type: pdf
+    expected_title: "Payment systems policy and research"
+    effective_date: "2008-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "Policy brief on infrastructure sharing vs service competition in retail payments; replaces dead wps6168"

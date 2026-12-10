@@ -1,143 +1,592 @@
 group: G04
 group_title: "Card Payments"
 folder: G04-card-payments
-
+last_reviewed: "2026-12-10"
 documents:
 
-  # ── Tier 0 — Global Card Concepts ──────────────────────────────────────
-
-  - id: g04-G1
-    label: "Wikipedia — ISO 8583 Payment Card Standard"
+  # ── Tier 0 — Global context ──────────────────────────────────────────
+  - id: g04-001
+    label: "Wikipedia — ISO 8583 card transaction messaging standard"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/ISO_8583"
     type: html
-    notes: "ISO 8583 card messaging standard overview — public domain"
+    expected_title: "ISO 8583 - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "Open overview of ISO 8583 MTIs, bitmaps and data elements; the ISO standard itself is licence-only"
 
-  - id: g04-G2
-    label: "Wikipedia — EMV Chip Payment Standard"
+  - id: g04-002
+    label: "Wikipedia — EMV chip payment standard"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/EMV"
     type: html
-    notes: "EMV (Europay, Mastercard, Visa) chip card standard global overview"
+    expected_title: "EMV - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Background on EMV chip/contactless history, CVMs, liability shift and known attacks"
 
-  - id: g04-G3
-    label: "BIS CPMI — Payment Card Security Framework"
-    source: "Bank for International Settlements"
+  - id: g04-003
+    label: "BIS CPMI — Non-banks in retail payments (2014)"
+    source: "Bank for International Settlements — Committee on Payments and Market Infrastructures"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
     tier: "0"
-    url: "https://www.bis.org/cpmi/publ/d40.pdf"
+    url: "https://www.bis.org/publications/non-banks-retail-payments.pdf"
     type: pdf
-    notes: "BIS CPMI d40 — retail payment clearing including card systems context"
+    expected_title: "Non-banks in retail payments"
+    effective_date: "2014-09"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G12]
+    notes: "CPMI analysis of processors, acquirers and other non-banks across the card value chain; replaces wrong d40 link"
 
-  # ── Tier 1A — EMV and Card Standards ──────────────────────────────────
-
-  - id: g04-D1
-    label: "EMVCo — EMV Chip Specifications Overview"
+  # ── Tier 1A — EMVCo standards ────────────────────────────────────────
+  - id: g04-004
+    label: "EMVCo — EMV Contact Chip specifications overview"
     source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: specification
     tier: "1A"
-    url: "https://www.emvco.com/emv-technologies/contact/"
+    url: "https://www.emvco.com/emv-technologies/emv-contact-chip/"
     type: html
-    notes: "EMVCo official EMV chip technology overview — contact card specs"
+    expected_title: "EMV® Contact Chip"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Official EMVCo landing page for EMV contact chip Books 1-4; spec PDFs need licence acceptance"
 
-  - id: g04-D2
-    label: "EMVCo — Contactless Specifications Overview"
+  - id: g04-005
+    label: "EMVCo — EMV Contactless Chip specifications overview"
     source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: specification
     tier: "1A"
-    url: "https://www.emvco.com/emv-technologies/contactless/"
+    url: "https://www.emvco.com/emv-technologies/emv-contactless-chip/"
     type: html
-    notes: "EMVCo contactless (NFC) payment specification overview"
+    expected_title: "EMV® Contactless Chip"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G15]
+    notes: "EMVCo contactless kernel and Book C overview, including the unified contactless kernel"
 
-  - id: g04-D3
-    label: "EMVCo — 3-D Secure (3DS) Specification Overview"
+  - id: g04-006
+    label: "EMVCo — EMV 3-D Secure specifications overview"
     source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: specification
     tier: "1A"
-    url: "https://www.emvco.com/emv-technologies/3d-secure/"
+    url: "https://www.emvco.com/emv-technologies/3-d-secure/"
     type: html
-    notes: "EMV 3-D Secure specification for CNP (card-not-present) authentication"
+    expected_title: "EMV® 3-D Secure"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "EMVCo landing page for EMV 3DS 2.x protocol and SDK specs used for card-not-present authentication"
 
-  - id: g04-D4
-    label: "EMVCo — Payment Tokenisation Specification Overview"
+  - id: g04-007
+    label: "EMVCo — EMV 3-D Secure Whitepaper v2"
     source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.emvco.com/dynamic/emv-3-d-secure-whitepaper-v2/"
+    type: html
+    expected_title: "EMV® 3-D Secure Whitepaper V2"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Openly readable explainer of 3DS 2.x flows, frictionless risk-based authentication and data elements"
+
+  - id: g04-008
+    label: "EMVCo — EMV Payment Tokenisation overview"
+    source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: specification
     tier: "1A"
     url: "https://www.emvco.com/emv-technologies/payment-tokenisation/"
     type: html
-    notes: "EMVCo network tokenisation specification — token service provider framework"
+    expected_title: "EMV® Payment Tokenisation"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Network tokenisation technical framework (token service provider, token requestor, PAR) landing page"
 
-  # ── Tier 1B — PCI Security Standards ──────────────────────────────────
-
-  - id: g04-D5
-    label: "PCI SSC — PCI DSS v4.0 Summary of Changes"
+  # ── Tier 1A — PCI SSC ─────────────────────────────────────────────────
+  - id: g04-009
+    label: "PCI SSC — PCI DSS (current version v4.0.1) standard page"
     source: "PCI Security Standards Council"
-    tier: "1B"
-    url: "https://docs-prv.pcisecuritystandards.org/PCI%20DSS/Standard/PCI-DSS-v3-2-1-to-v4-0-Summary-of-Changes-r2.pdf"
+    regulator: PCI-SSC
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.pcisecuritystandards.org/standards/pci-dss/"
+    type: html
+    expected_title: "Protect Payment Data with Industry-driven Security Standards"
+    effective_date: "2024-06"
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: [G10]
+    notes: "Official PCI DSS landing page; the v4.0.1 PDF itself requires licence acceptance in the document library"
+
+  - id: g04-010
+    label: "PCI SSC — PCI DSS v4.0 to v4.0.1 Summary of Changes"
+    source: "PCI Security Standards Council"
+    regulator: PCI-SSC
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://docs-prv.pcisecuritystandards.org/PCI%20DSS/Standard/PCI-DSS-v4-0-to-v4-0-1-Summary-of-Changes-r1.pdf"
     type: pdf
-    notes: "PCI DSS v3.2.1 to v4.0 changes summary — key for compliance gap analysis"
+    expected_title: "Summary of Changes"
+    effective_date: "2024-06"
+    status: in-force
+    licence: restricted
+    access: blocked
+    also_in: [G10]
+    notes: "Replaces old v3.2.1-to-v4.0 SoC; docs-prv host returns 403 to scripts, download manually via document library"
 
-  - id: g04-D6
-    label: "PCI SSC — Document Library (PCI DSS, PA-DSS, P2PE)"
+  - id: g04-011
+    label: "PCI SSC — Just Published: PCI DSS v4.0.1 (blog)"
     source: "PCI Security Standards Council"
+    regulator: PCI-SSC
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1"
+    type: html
+    expected_title: "Just Published: PCI DSS v4.0.1"
+    effective_date: "2024-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Open PCI SSC summary of what changed in v4.0.1 and the 31 March 2025 future-dated requirements"
+
+  - id: g04-012
+    label: "PCI SSC — Document Library (PCI DSS, PIN, P2PE, 3DS, MPoC)"
+    source: "PCI Security Standards Council"
+    regulator: PCI-SSC
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "1B"
     url: "https://www.pcisecuritystandards.org/document_library/"
     type: html
-    notes: "PCI SSC official document library — PCI DSS v4.0, PA-DSS, P2PE, PIN standards"
+    expected_title: "PCI Security Standards Council"
+    effective_date: ""
+    status: reference
+    licence: restricted
+    access: open
+    also_in: [G10, G13]
+    notes: "Entry point to all PCI standards incl. P2PE, PIN Security, 3DS Core and quick reference guides"
 
-  - id: g04-D7
-    label: "PCI SSC — Point-to-Point Encryption (P2PE) Standard v3.0"
-    source: "PCI Security Standards Council"
+  # ── Tier 1A/1B — Scheme rules, interchange and disputes ──────────────
+  - id: g04-013
+    label: "Visa — Visa Core Rules and Visa Product and Service Rules (October 2026)"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf"
+    type: pdf
+    expected_title: "Visa Core Rules and Visa Product and Service Rules"
+    effective_date: "2026-10-24"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Full public Visa rulebook (936 pp) incl. dispute resolution, acquirer/issuer obligations, fees framework"
+
+  - id: g04-014
+    label: "Visa — Dispute Management Guide for Merchants"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1B"
-    url: "https://www.pcisecuritystandards.org/document_library/?category=p2pe"
-    type: html
-    notes: "P2PE standard for encrypting card data from point of interaction"
+    url: "https://usa.visa.com/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf"
+    type: pdf
+    expected_title: "Visa Dispute Management Guide for Merchants"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Visa Claims Resolution dispute categories, reason codes, time limits and compelling evidence"
 
-  # ── Tier 1C — Scheme Interchange and Operating Rules (Public Overviews) ─
+  - id: g04-015
+    label: "Visa — Visa USA Interchange Reimbursement Fees (October 2026)"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1B"
+    url: "https://usa.visa.com/content/dam/VCOM/download/merchants/visa-usa-interchange-reimbursement-fees.pdf"
+    type: pdf
+    expected_title: "Visa USA Interchange Reimbursement Fees"
+    effective_date: "2026-10-24"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Published US interchange rate tables by card product and merchant segment"
 
-  - id: g04-D8
-    label: "Visa — Interchange Reimbursement Fees (US) Overview"
-    source: "Visa"
-    tier: "1C"
-    url: "https://usa.visa.com/support/consumer/visa-rules.html"
-    type: html
-    notes: "Visa public rules and interchange overview page — US market"
-
-  - id: g04-D9
-    label: "Mastercard — Interchange Rates Overview"
+  - id: g04-016
+    label: "Mastercard — Chargeback Guide"
     source: "Mastercard"
-    tier: "1C"
-    url: "https://www.mastercard.us/en-us/business/merchants/economics/interchange.html"
-    type: html
-    notes: "Mastercard public interchange rates overview — US merchant reference"
+    regulator: MASTERCARD
+    jurisdiction: GLOBAL
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.mastercard.us/content/dam/public/mastercardcom/na/global-site/documents/chargeback-guide.pdf"
+    type: pdf
+    expected_title: "Chargeback Guide"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G14]
+    notes: "Public Mastercard dispute/chargeback rulebook; mastercard.us WAF returns 403 to scripts, fetch manually"
 
-  - id: g04-D10
-    label: "NPCI — RuPay Product Overview"
+  # ── Tier 1A — Card regulation (EU, US) ───────────────────────────────
+  - id: g04-017
+    label: "EU — Regulation (EU) 2015/751 on interchange fees for card-based payment transactions (IFR)"
+    source: "European Union — Publications Office (Official Journal)"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/62bab217-fdf3-11e4-a4c8-01aa75ed71a1.0006.01/DOC_1"
+    type: pdf
+    expected_title: "on interchange fees for card-based payment transactions"
+    effective_date: "2015-06-08"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "EU IFR (0.2% debit / 0.3% credit caps, scheme-processing separation, honour-all-cards); EUR-Lex link replaced by OJ PDF from Cellar"
+
+  - id: g04-018
+    label: "Federal Reserve — Regulation II (Debit Card Interchange Fees and Routing)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.federalreserve.gov/paymentsystems/regii-about.htm"
+    type: html
+    expected_title: "Regulation II (Debit Card Interchange Fees and Routing)"
+    effective_date: "2011-10-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Fed hub for Reg II (Durbin) debit interchange cap, network exclusivity and routing rules, FAQs and rule text"
+
+  # ── Tier 1C — Regional: UAE ──────────────────────────────────────────
+  - id: g04-019
+    label: "CBUAE — Retail Payment Services and Card Schemes Regulation (Circular 15/2021)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1580_VER1.pdf"
+    type: pdf
+    expected_title: "Retail Payment Services and Card Schemes Regulation"
+    effective_date: "2021-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "Licensing and conduct regime for UAE PSPs and card schemes (bilingual EN/AR full text, 91 pp)"
+
+  - id: g04-020
+    label: "CBUAE — Jaywan, the UAE's first domestic card scheme (press release)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://centralbank.ae/media/2crjrusv/jaywan-the-uae-s-first-domestic-card-scheme-en.pdf"
+    type: pdf
+    expected_title: "the UAE's First Domestic Card Scheme"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "CBUAE announcement of Jaywan readiness: mono-badge (domestic/GCC) and co-badge cards with international schemes"
+
+  - id: g04-021
+    label: "Al Etihad Payments — About Jaywan"
+    source: "Al Etihad Payments (CBUAE subsidiary)"
+    regulator: AEP
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://aep.ae/en/services/about-jaywan/"
+    type: html
+    expected_title: "About Jaywan | Al Etihad Payments"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Scheme operator's description of Jaywan: domestic switch, data sovereignty, cost reduction objectives"
+
+  # ── Tier 1C — Regional: Saudi Arabia (mada) ──────────────────────────
+  - id: g04-022
+    label: "SAMA Rulebook — Use of mada bank cards for buying products through internet"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/en/node/4689"
+    type: html
+    expected_title: "Use MADA Bank Cards for Buying Products through Internet"
+    effective_date: "2018-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "mada e-commerce enablement incl. 0.70% interchange paid by acquirer to issuer and MSC rules"
+
+  - id: g04-023
+    label: "SAMA Rulebook — mada Operating Rules: update on refunds"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: rulebook
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/en/node/8849"
+    type: html
+    expected_title: "Mada Operating Rules"
+    effective_date: "2016-08-22"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Extract of mada operating standards: POS refund service, no interchange/MSC on refunds, refund agreement"
+
+  # ── Tier 1C — Regional: Qatar, Singapore, India ──────────────────────
+  - id: g04-024
+    label: "QNA — QCB enables first fintech direct integration with NAPS and QPay (2025)"
+    source: "Qatar News Agency (Qatar Central Bank announcement)"
+    regulator: QCB
+    jurisdiction: QA
+    doc_type: overview
+    tier: "1C"
+    url: "https://qna.org.qa/en/News-Area/News/2025-4/14/qatar-central-bank-enables-first-fintech-direct-integration-with-naps-qpay"
+    type: html
+    expected_title: "Qatar news agency"
+    effective_date: "2025-04-14"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "QCB opens NAPS (national ATM/POS debit switch) and QPay gateway to fintechs; qcb.gov.qa fails TLS verification here"
+
+  - id: g04-025
+    label: "MAS — Payment Systems (incl. NETS EFTPOS designated system)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.mas.gov.sg/regulation/payments/payment-systems"
+    type: html
+    expected_title: "Payment Systems"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02, G11]
+    notes: "MAS description of designated systems incl. NETS EFTPOS national PIN-debit scheme (operator, processor, acquirer)"
+
+  - id: g04-026
+    label: "MAS — E-Payments User Protection Guidelines (effective 16 Dec 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf"
+    type: pdf
+    expected_title: "E-PAYMENTS USER PROTECTION GUIDELINES"
+    effective_date: "2024-12-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G10]
+    notes: "Liability/notification rules for unauthorised e-payments; defines carve-out for cards covered by ABS card code"
+
+  - id: g04-027
+    label: "MAS — Written reply on credit card fraud liability and dispute resolution (Feb 2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.mas.gov.sg/news/parliamentary-replies/2026/written-reply-to-parliamentary-question-on-credit-card-fraud-liability-and-dispute-resolution"
+    type: html
+    expected_title: "Credit Card Fraud Liability and Dispute Resolution"
+    effective_date: "2026-02-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Current MAS position on card fraud liability, 3DS use and issuer dispute handling in Singapore"
+
+  - id: g04-028
+    label: "RBI — Commercial Banks: Credit Cards and Debit Cards (Issuance and Conduct) Directions, 2025"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/155MD.PDF"
+    type: pdf
+    expected_title: "Credit Cards and Debit Cards: Issuance and Conduct"
+    effective_date: "2025-11-28"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Consolidated RBI card rules (updated to 1 Oct 2026), supersedes 2022 Master Direction; network choice, billing, co-branding"
+
+  - id: g04-029
+    label: "NPCI — RuPay product overview"
     source: "National Payments Corporation of India"
+    regulator: NPCI
+    jurisdiction: IN
+    doc_type: overview
     tier: "1C"
     url: "https://www.npci.org.in/what-we-do/rupay/product-overview"
     type: html
-    notes: "NPCI RuPay domestic card scheme overview — India's national card network"
+    expected_title: "RuPay"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G05]
+    notes: "India's domestic card scheme (debit, credit on UPI, international via NIPL); npci.org.in returns 403 to scripts"
 
-  # ── Tier 2 — Research and Regulatory References ───────────────────────
-
-  - id: g04-D11
-    label: "Federal Reserve — 2024 Payments Study: Card Payment Data"
-    source: "Federal Reserve"
+  # ── Tier 2 — Research and statistics ─────────────────────────────────
+  - id: g04-030
+    label: "Federal Reserve Payments Study — Detailed NPIPS key findings (CY 2015–24)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: statistics
     tier: "2"
-    url: "https://www.federalreserve.gov/paymentsystems/2024-November-The-Federal-Reserve-Payments-Study.htm"
+    url: "https://www.federalreserve.gov/paymentsystems/frps_cy2015_24_detailed_NPIPS_findings.htm"
     type: html
-    notes: "2024 FRPS data covering debit and credit card volume and trends"
+    expected_title: "National Payment Volumes, Detailed Data, NPIPS"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G16]
+    notes: "Latest FRPS card volume/value and fraud trends (replaces 2024 page covering CY2021-22)"
 
-  - id: g04-D12
-    label: "ECB — Card Payments in Europe (2022 Study)"
+  - id: g04-031
+    label: "ECB — Card payments in Europe: current landscape and future prospects (2019)"
     source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: report
     tier: "2"
-    url: "https://www.ecb.europa.eu/pub/pdf/other/ecb.cardpaymentsineurope202207~581528e5f6.en.pdf"
+    url: "https://www.ecb.europa.eu/pub/pdf/other/ecb.cardpaymentsineu_currentlandscapeandfutureprospects201904~30d4de2fc4.en.pdf"
     type: pdf
-    notes: "ECB study on card payment adoption, usage patterns and fraud in Europe"
+    expected_title: "Card payments in Europe"
+    effective_date: "2019-04"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Eurosystem view on card scheme fragmentation and need for a pan-European card solution; replaces dead 2022 link"
 
-  - id: g04-D13
-    label: "BIS — Cross-Border Card Payments and Interchange Fees"
-    source: "Bank for International Settlements"
+  - id: g04-032
+    label: "EBA & ECB — 2024 Report on Payment Fraud"
+    source: "European Banking Authority and European Central Bank"
+    regulator: EBA-ECB
+    jurisdiction: EU
+    doc_type: statistics
     tier: "2"
-    url: "https://www.bis.org/publ/work367.pdf"
+    url: "https://www.eba.europa.eu/sites/default/files/2024-08/465e3044-4773-4e9d-8ca8-b1cd031295fc/EBA_ECB%202024%20Report%20on%20Payment%20Fraud.pdf"
     type: pdf
-    notes: "BIS working paper on interchange fee economics and card network competition"
+    expected_title: "2024 REPORT ON PAYMENT FRAUD"
+    effective_date: "2024-08"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Card fraud rates by channel (CNP vs POS), SCA impact and cross-border fraud share"
+
+  - id: g04-033
+    label: "BIS — Working Paper 1163: Interchange fees, access pricing and sub-acquirers in payment markets (2024)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/working-paper-1163-interchange-fees-access-pricing-and-sub-acquirers-payment-markets.pdf"
+    type: pdf
+    expected_title: "Interchange fees, access pricing and sub-acquirers"
+    effective_date: "2024-01"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Acquiring market structure, payment facilitators and interchange; replaces wrong work367 link"
+
+  - id: g04-034
+    label: "UK PSR — Market review of card scheme and processing fees: final report (2025)"
+    source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: report
+    tier: "2"
+    url: "https://www.psr.org.uk/media/sogjjvl4/mr22-110-card-sp-fees-mr-final-report-publication-redacted-mar-2025-updated.pdf"
+    type: pdf
+    expected_title: "Market review of card scheme and processing fees"
+    effective_date: "2025-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Evidence on Visa/Mastercard scheme and processing fee increases and lack of acquirer-side competitive constraint"
