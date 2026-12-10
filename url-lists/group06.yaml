@@ -1,127 +1,597 @@
 group: G06
 group_title: "Trade Finance Payments"
 folder: G06-trade-finance
-
+last_reviewed: "2026-12-10"
 documents:
 
-  # ── Tier 0 — Global Trade Finance Concepts ────────────────────────────
+  # ── Tier 0 — Global context ───────────────────────────────────────────
 
-  - id: g06-G1
-    label: "Wikipedia — Letter of Credit"
+  - id: g06-001
+    label: "Wikipedia — Letter of credit"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Letter_of_credit"
     type: html
-    notes: "Letter of credit overview — documentary credit concept, UCP 600 context"
+    expected_title: "Letter of credit"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Overview of documentary credits, parties, UCP 600 context and LC mechanics"
 
-  - id: g06-G2
-    label: "Wikipedia — Trade Finance"
-    source: "Wikipedia"
-    tier: "0"
-    url: "https://en.wikipedia.org/wiki/Trade_finance"
-    type: html
-    notes: "Trade finance instruments overview — LC, guarantees, collections, SCF"
-
-  - id: g06-G3
-    label: "WTO — Trade Finance and SMEs"
+  - id: g06-002
+    label: "WTO — Trade finance (overview page)"
     source: "World Trade Organization"
+    regulator: WTO
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://www.wto.org/english/thewto_e/coher_e/tr_finance_e.htm"
     type: html
-    notes: "WTO overview of trade finance, SME access and gap analysis"
+    expected_title: "WTO | Trade finance"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "WTO hub on trade finance, SME access, gaps and the WTO/IFC/ADB cooperation agenda"
 
-  # ── Tier 1A — ICC Rules ────────────────────────────────────────────────
+  # ── Tier 1A — ICC rules (paywalled: landing pages) and free eRules ────
 
-  - id: g06-D1
-    label: "ICC — UCP 600: Uniform Customs and Practice for Documentary Credits"
+  - id: g06-003
+    label: "ICC — UCP 600: Uniform Customs and Practice for Documentary Credits (2007 revision)"
     source: "International Chamber of Commerce"
+    regulator: ICC
+    jurisdiction: GLOBAL
+    doc_type: rulebook
     tier: "1A"
-    url: "https://iccwbo.org/news-publications/rules-and-guidelines/ucp-600/"
+    url: "https://2go.iccwbo.org/ucp-600-uniform-rules-for-documentary-credits-config-1.html"
     type: html
-    notes: "ICC UCP 600 rules governing documentary letters of credit — in force 2007"
+    expected_title: "UCP 600 - Uniform Rules for Documentary Credits"
+    effective_date: "2007-07-01"
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: [G05]
+    notes: "Official ICC store landing page for UCP 600, the global rules governing letters of credit (text is paid)"
 
-  - id: g06-D2
-    label: "ICC — URDG 758: Uniform Rules for Demand Guarantees"
+  - id: g06-004
+    label: "ICC — ISBP 821: International Standard Banking Practice for the Examination of Documents under UCP 600 (2023)"
     source: "International Chamber of Commerce"
+    regulator: ICC
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1A"
-    url: "https://iccwbo.org/news-publications/rules-and-guidelines/urdg-758/"
+    url: "https://2go.iccwbo.org/international-standard-banking-practice-isbp-1.html"
     type: html
-    notes: "ICC URDG 758 rules for demand guarantees and standby letters of credit"
+    expected_title: "International Standard Banking Practice ISBP"
+    effective_date: "2023-07"
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "ICC store landing page for ISBP 821, the document-examination practice companion to UCP 600 (paid)"
 
-  - id: g06-D3
-    label: "ICC — URC 522: Uniform Rules for Collections"
+  - id: g06-005
+    label: "ICC — URDG 758: Uniform Rules for Demand Guarantees (2010 revision)"
     source: "International Chamber of Commerce"
+    regulator: ICC
+    jurisdiction: GLOBAL
+    doc_type: rulebook
     tier: "1A"
-    url: "https://iccwbo.org/news-publications/rules-and-guidelines/urc-522/"
+    url: "https://2go.iccwbo.org/uniform-rules-for-demand-guarantees-urdg-2010-revision-english.html"
     type: html
-    notes: "ICC URC 522 rules for documentary and clean collections"
+    expected_title: "Uniform Rules for Demand Guarantees URDG"
+    effective_date: "2010-07-01"
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "ICC store landing page for URDG 758 governing demand guarantees and counter-guarantees (paid)"
 
-  - id: g06-D4
-    label: "ICC — Digital Trade Roadmap"
+  - id: g06-006
+    label: "ICC — URC 522: Uniform Rules for Collections incl. eURC 1.1 (eBook)"
     source: "International Chamber of Commerce"
+    regulator: ICC
+    jurisdiction: GLOBAL
+    doc_type: rulebook
     tier: "1A"
-    url: "https://iccwbo.org/news-publications/icc-digital-trade-roadmap/"
+    url: "https://academy.iccwbo.org/trade-finance/e-books/urc-522-uniform-rules-for-collections-including-eurc-version-1-1/"
     type: html
-    notes: "ICC roadmap for digitising trade finance instruments — eBL, eUCP, MLETR"
+    expected_title: "Uniform Rules for Collections"
+    effective_date: "1996-01-01"
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "ICC Academy landing page for URC 522, rules for documentary and clean collections (paid)"
 
-  # ── Tier 1B — ADB Trade Finance Gap Analysis ─────────────────────────
-
-  - id: g06-D5
-    label: "ADB — 2021 Trade Finance Gaps, Growth, and Jobs Survey"
-    source: "Asian Development Bank"
-    tier: "1B"
-    url: "https://www.adb.org/publications/2021-trade-finance-gaps-growth-and-jobs-survey"
-    type: html
-    notes: "ADB annual trade finance gap survey — $1.7 trillion gap, SME access analysis"
-
-  - id: g06-D6
-    label: "BIS — Trade Finance and the Business Cycle (Working Paper)"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/publ/work823.pdf"
+  - id: g06-007
+    label: "ICC — eUCP Version 2.1: Supplement to UCP 600 for Electronic Presentation"
+    source: "International Chamber of Commerce"
+    regulator: ICC
+    jurisdiction: GLOBAL
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://iccwbo.org/wp-content/uploads/sites/3/2022/03/823E_eUCP_FInal.pdf"
     type: pdf
-    notes: "BIS working paper on trade finance dynamics during economic cycles"
+    expected_title: "eUCP Version 2.1"
+    effective_date: "2023-07-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Free ICC text of eUCP 2.1 enabling electronic records presentation under letters of credit"
 
-  - id: g06-D7
-    label: "World Bank — Trade Finance: Instruments, Products and Markets"
-    source: "World Bank"
-    tier: "1B"
-    url: "https://www.worldbank.org/en/topic/financialsector/brief/trade-finance"
-    type: html
-    notes: "World Bank trade finance overview — market structure, instruments, development role"
-
-  # ── Tier 1C — SWIFT Trade Finance Messaging ───────────────────────────
-
-  - id: g06-D8
-    label: "SWIFT — Trade Finance (MT 7xx Series) Overview"
-    source: "SWIFT"
-    tier: "1C"
-    url: "https://www.swift.com/our-solutions/trade/overview"
-    type: html
-    notes: "SWIFT trade finance messaging overview — MT 700/701/707/710/720/760/767/798 series"
-
-  - id: g06-D9
-    label: "ICC — Supply Chain Finance Definitions (Standard Definitions)"
+  - id: g06-008
+    label: "ICC — eURC Version 1.1: Supplement to URC 522 for Electronic Presentation"
     source: "International Chamber of Commerce"
+    regulator: ICC
+    jurisdiction: GLOBAL
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://iccwbo.org/wp-content/uploads/sites/3/2019/06/825E_eURC_Final.pdf"
+    type: pdf
+    expected_title: "eURC Version 1.1"
+    effective_date: "2023-07-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Free ICC text of eURC 1.1 enabling electronic presentation under documentary collections"
+
+  # ── Tier 1A — Digital trade law (MLETR and national enactments) ───────
+
+  - id: g06-009
+    label: "UNCITRAL — Model Law on Electronic Transferable Records (MLETR, 2017) with Explanatory Note"
+    source: "United Nations Commission on International Trade Law"
+    regulator: UNCITRAL
+    jurisdiction: GLOBAL
+    doc_type: regulation
+    tier: "1A"
+    url: "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/mletr_ebook_e.pdf"
+    type: pdf
+    expected_title: "Model Law on Electronic Transferable Records"
+    effective_date: "2017-07-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Official MLETR text — legal basis for electronic bills of lading, bills of exchange and other transferable documents"
+
+  - id: g06-010
+    label: "UNCITRAL — Status of the Model Law on Electronic Transferable Records (enacting jurisdictions)"
+    source: "United Nations Commission on International Trade Law"
+    regulator: UNCITRAL
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "1B"
+    url: "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_transferable_records/status"
+    type: html
+    expected_title: "Status: UNCITRAL Model Law on Electronic Transferable Records"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Live list of MLETR adopters (e.g. Singapore, ADGM, Bahrain, UK) — tracks digital trade legal readiness"
+
+  - id: g06-011
+    label: "UK — Electronic Trade Documents Act 2023 (c. 38)"
+    source: "UK Parliament (legislation.gov.uk)"
+    regulator: UK-PARL
+    jurisdiction: GB
+    doc_type: regulation
     tier: "1C"
-    url: "https://iccwbo.org/publication/standard-definitions-for-techniques-of-supply-chain-finance/"
-    type: html
-    notes: "ICC/BAFT/EBA/FCI/ITFA standard definitions for SCF techniques — factoring, reverse factoring, etc."
+    url: "https://www.legislation.gov.uk/ukpga/2023/38/pdfs/ukpga_20230038_en.pdf"
+    type: pdf
+    expected_title: "Electronic Trade Documents Act 2023"
+    effective_date: "2023-09-20"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "MLETR-aligned UK statute giving electronic trade documents (eBLs, bills of exchange) the same effect as paper"
 
-  # ── Tier 2 — Regulatory and Market Access References ─────────────────
-
-  - id: g06-D10
-    label: "IFC — Raising the Bar on Trade Finance: A Practical Guide for Emerging Markets"
-    source: "International Finance Corporation"
+  - id: g06-012
+    label: "Law Commission (England & Wales) — Electronic Trade Documents: Summary of Final Report (2022)"
+    source: "Law Commission of England and Wales"
+    regulator: LAWCOM
+    jurisdiction: GB
+    doc_type: report
     tier: "2"
-    url: "https://www.ifc.org/wps/wcm/connect/corp_ext_content/ifc_external_corporate_site/solutions/products+and+services/trade+finance/ifc+trade+finance"
-    type: html
-    notes: "IFC trade finance programme overview — emerging market bank support"
+    url: "https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/54/2025/12/Electronic-Trade-Documents-summary-of-final-report-.pdf"
+    type: pdf
+    expected_title: "Electronic Trade Documents Summary"
+    effective_date: "2022-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Policy rationale behind the ETDA 2023 — 'possession' and 'control' of electronic trade documents"
 
-  - id: g06-D11
-    label: "FATF — Trade-Based Money Laundering (Revised Guidance 2021)"
-    source: "Financial Action Task Force"
-    tier: "2"
-    url: "https://www.fatf-gafi.org/publications/methodsandtrends/documents/trade-based-money-laundering.html"
+  - id: g06-013
+    label: "Singapore — Electronic Transactions Act 2010 (as amended 2021 for electronic transferable records)"
+    source: "Attorney-General's Chambers Singapore (Singapore Statutes Online)"
+    regulator: AGC-SG
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://sso.agc.gov.sg/Act/ETA2010"
     type: html
-    notes: "FATF guidance on TBML risk factors in trade finance — compliance reference"
+    expected_title: "Electronic Transactions Act 2010"
+    effective_date: "2021-03-19"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Current consolidated ETA incl. Part 2A electronic transferable records (MLETR adoption in force 19 Mar 2021)"
+
+  - id: g06-014
+    label: "Singapore Parliament — Electronic Transactions (Amendment) Bill No. 1/2021"
+    source: "Parliament of Singapore"
+    regulator: PARL-SG
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.parliament.gov.sg/docs/default-source/default-document-library/electronic-transactions-(amendment)-bill-1-2021.pdf"
+    type: pdf
+    expected_title: "Electronic Transactions (Amendment) Bill"
+    effective_date: "2021-03-19"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Bill text with explanatory statement introducing ETRs and amending the Bills of Lading Act"
+
+  - id: g06-015
+    label: "ADGM — World's first digital trade financing pilot between MLETR-harmonised jurisdictions (ADGM–Singapore)"
+    source: "Abu Dhabi Global Market"
+    regulator: ADGM
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.adgm.com/media/announcements/worlds-first-digital-trade-financing-pilot-between-mletr-harmonised-jurisdictions"
+    type: html
+    expected_title: "digital trade financing pilot between MLETR-harmonised jurisdictions"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "ADGM (UAE) MLETR adoption in practice — cross-border eBL/ETR trade finance pilot with Singapore via TradeTrust"
+
+  # ── Tier 1B — Digital trade standards and SCF definitions ────────────
+
+  - id: g06-016
+    label: "ICC Digital Standards Initiative — Key Trade Documents and Data Elements (KTDDE) report (April 2024)"
+    source: "International Chamber of Commerce — Digital Standards Initiative"
+    regulator: ICC
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.dsi.iccwbo.org/_files/ugd/8e49a6_9f8444133fc64fc9b59fc2eaaca2888e.pdf"
+    type: pdf
+    expected_title: "Key trade documents and data elements"
+    effective_date: "2024-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "ICC DSI recommended standards for 36 key trade documents and <200 core data elements — basis for digital trade data"
+
+  - id: g06-017
+    label: "ICC / WTO — Standards Toolkit for Cross-border Paperless Trade (2022)"
+    source: "International Chamber of Commerce / World Trade Organization"
+    regulator: ICC
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://iccwbo.org/wp-content/uploads/sites/3/2022/06/icc-wto-dsi-toolkit-english.pdf"
+    type: pdf
+    expected_title: "Standards Toolkit for Cross-border Paperless Trade"
+    effective_date: "2022-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "Maps existing standards (UN/CEFACT, ISO, GS1, MLETR) for digitising trade documents and finance flows"
+
+  - id: g06-018
+    label: "Global Supply Chain Finance Forum — Standard Definitions for Techniques of Supply Chain Finance (2016)"
+    source: "Global Supply Chain Finance Forum (ICC, BAFT, EBA, FCI, ITFA)"
+    regulator: GSCFF
+    jurisdiction: GLOBAL
+    doc_type: glossary
+    tier: "1B"
+    url: "https://ec.europa.eu/digital-building-blocks/sites/download/attachments/42356694/SCF%20Forum%20Supply%20Chain%20Definitions%20-%20Final%20March%202016.pdf?api=v2"
+    type: pdf
+    expected_title: "Standard Definitions for Techniques of Supply Chain Finance"
+    effective_date: "2016-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Industry-standard SCF taxonomy (receivables discounting, payables finance, factoring, forfaiting, BPO); EC-hosted copy"
+
+  # ── Tier 1B — Financial crime / TBML ──────────────────────────────────
+
+  - id: g06-019
+    label: "Wolfsberg Group, ICC and BAFT — Trade Finance Principles (2019 amendment)"
+    source: "The Wolfsberg Group / International Chamber of Commerce / BAFT"
+    regulator: WOLFSBERG
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://db.wolfsberg-group.org/assets/5c770f68-6277-4443-931b-7750478f08e7/Trade%20Finance%20Principles.pdf"
+    type: pdf
+    expected_title: "Trade Finance Principles 2019 amendment"
+    effective_date: "2019-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Industry financial-crime control standard for LCs, collections, guarantees and open-account/SCF"
+
+  - id: g06-020
+    label: "FATF / Egmont Group — Trade-Based Money Laundering: Trends and Developments (December 2020)"
+    source: "Financial Action Task Force / Egmont Group (copy hosted by Singapore Government)"
+    regulator: FATF
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://isomer-user-content.by.gov.sg/473/fe127fe9-e189-42ac-aabd-e3c4bf665658/Trade-Based-Money-Laundering-Trends-and-Developments.pdf"
+    type: pdf
+    expected_title: "Trade-Based Money Laundering Trends and Developments"
+    effective_date: "2020-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Core FATF/Egmont TBML typologies report; verbatim copy on a Singapore gov server (fatf-gafi.org blocks bots)"
+
+  - id: g06-021
+    label: "FATF / Egmont Group — Trade-Based Money Laundering: Risk Indicators (March 2021)"
+    source: "Financial Action Task Force / Egmont Group (mirror hosted by Bank of Russia)"
+    regulator: FATF
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.cbr.ru/Content/Document/File/119937/TBLMRI.PDF"
+    type: pdf
+    expected_title: "Trade-Based Money Laundering Risk Indicators"
+    effective_date: "2021-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "TBML red-flag indicators for trade finance screening; open mirror (official fatf-gafi.org PDF returns 403 to bots)"
+
+  - id: g06-022
+    label: "MAS — Guidance on AML/CFT Controls in Trade Finance and Correspondent Banking (2015)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas/news-and-publications/monographs-and-information-papers/guidance-on-aml-cft-controls-in-trade-finance-and-correspondent-banking.pdf"
+    type: pdf
+    expected_title: "CONTROLS IN TRADE FINANCE AND CORRESPONDENT BANKING"
+    effective_date: "2015-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05, G10]
+    notes: "MAS supervisory expectations for trade-specific due diligence, document checks and TBML controls"
+
+  - id: g06-023
+    label: "ACIP (MAS / CAD / ABS) — Best Practices for Countering Trade Based Money Laundering (May 2018)"
+    source: "AML/CFT Industry Partnership (Association of Banks in Singapore)"
+    regulator: ABS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.abs.org.sg/docs/library/best-practices-for-countering-trade-based-money-laundering.pdf"
+    type: pdf
+    expected_title: "Best Practices for Countering Trade Based Money Laundering"
+    effective_date: "2018-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Singapore public-private TBML best practices, red flags and case studies for trade finance banks"
+
+  - id: g06-024
+    label: "CBUAE — Guidance for LFIs on Risks Related to Trade-Based Money Laundering (TBML) and Transshipment (2025)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: guideline
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_6788_VER1.pdf"
+    type: pdf
+    expected_title: "RISKS RELATED TO TRADE-BASED MONEY LAUNDERING"
+    effective_date: "2025-11-26"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Latest UAE TBML/transshipment expectations for licensed FIs incl. trade finance controls (dated Oct 2025, issued Nov 2025)"
+
+  # ── Tier 1C — Regional trade / FX regulation ──────────────────────────
+
+  - id: g06-025
+    label: "RBI — Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 (amended to Nov 2026)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NRAR23R16012026C1272B8B66944ED5A53741840B973363.PDF"
+    type: pdf
+    expected_title: "Export and Import of Goods and Services"
+    effective_date: "2026-10-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "New Indian FEMA export/import framework (FEMA 23(R)/2026-RB) governing realisation, merchanting trade and AD bank roles"
+
+  - id: g06-026
+    label: "US ITA Country Commercial Guide — United Arab Emirates: Trade Financing"
+    source: "US International Trade Administration"
+    regulator: ITA
+    jurisdiction: AE
+    doc_type: overview
+    tier: "2"
+    url: "https://www.trade.gov/country-commercial-guides/united-arab-emirates-trade-financing"
+    type: html
+    expected_title: "United Arab Emirates - Trade Financing"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Practical overview of UAE trade finance market practice (LCs, guarantees, ECAs) — secondary source"
+
+  - id: g06-027
+    label: "US ITA Country Commercial Guide — Saudi Arabia: Trade Financing"
+    source: "US International Trade Administration"
+    regulator: ITA
+    jurisdiction: SA
+    doc_type: overview
+    tier: "2"
+    url: "https://www.trade.gov/country-commercial-guides/saudi-arabia-trade-financing"
+    type: html
+    expected_title: "Saudi Arabia - Trade Financing"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Practical overview of Saudi trade finance market practice — secondary source (no open SAMA trade finance rules found)"
+
+  # ── Tier 2 — Research and statistics ──────────────────────────────────
+
+  - id: g06-028
+    label: "ADB — Global Trade Finance Gap Survey (ADB Brief 378, 2025 edition, published Jan 2026)"
+    source: "Asian Development Bank"
+    regulator: ADB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.adb.org/sites/default/files/publication/1109006/adb-brief-378-adb-global-trade-finance-gap-survey.pdf"
+    type: pdf
+    expected_title: "ADB Global Trade Finance Gap Survey"
+    effective_date: "2026-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Latest (9th) edition — global trade finance gap steady at $2.5tn; SME rejection rates, digitalisation and AI adoption"
+
+  - id: g06-029
+    label: "ADB — 2023 Trade Finance Gaps, Growth, and Jobs Survey (ADB Brief 256)"
+    source: "Asian Development Bank"
+    regulator: ADB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.adb.org/sites/default/files/publication/906596/adb-brief-256-2023-trade-finance-gaps-growth-jobs-survey.pdf"
+    type: pdf
+    expected_title: "2023 Trade Finance Gaps, Growth, and Jobs Survey"
+    effective_date: "2023-09"
+    status: superseded
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Prior edition ($2.5tn gap in 2022) — kept for trend comparison; superseded by Brief 378"
+
+  - id: g06-030
+    label: "BIS CGFS — Trade finance: developments and issues (CGFS Papers No 50, 2014)"
+    source: "Bank for International Settlements — Committee on the Global Financial System"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/cgfs-paper-50-trade-finance-developments-and-issues.pdf"
+    type: pdf
+    expected_title: "Trade finance: developments and issues"
+    effective_date: "2014-01"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Central-bank reference on trade finance market structure, bank intermediation and risk — replaces wrong BIS WP 823"
+
+  - id: g06-031
+    label: "WTO — Trade finance and SMEs: Bridging the gaps in provision (2016)"
+    source: "World Trade Organization"
+    regulator: WTO
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.wto.org/english/res_e/booksp_e/tradefinsme_e.pdf"
+    type: pdf
+    expected_title: "Trade finance and SMEs"
+    effective_date: "2016"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "WTO analysis of SME trade finance gaps, rejection drivers and policy responses"
+
+  - id: g06-032
+    label: "WTO — Trade finance and the compliance challenge: A showcase of international cooperation (2019)"
+    source: "World Trade Organization"
+    regulator: WTO
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.wto.org/english/res_e/booksp_e/tradefinnace19_e.pdf"
+    type: pdf
+    expected_title: "Trade finance and the compliance challenge"
+    effective_date: "2019"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "How KYC/AML/de-risking constrains trade finance supply and cooperative solutions (LEI, KYC registries)"
+
+  - id: g06-033
+    label: "WTO — WTO and multilateral partners review progress on supply chain finance initiative (Oct 2026)"
+    source: "World Trade Organization"
+    regulator: WTO
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "2"
+    url: "https://www.wto.org/english/news_e/news26_e/trfin_16oct26_517_e.htm"
+    type: html
+    expected_title: "review progress on supply chain finance initiative"
+    effective_date: "2026-10-16"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Latest WTO update on the multilateral SCF initiative with IFC/ADB and other partners"
+
+  - id: g06-034
+    label: "WEF / Graduate Institute — Trade Finance Digitalization: Scaling Enabling Frameworks (2023)"
+    source: "World Economic Forum / Graduate Institute Geneva"
+    regulator: WEF
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www3.weforum.org/docs/WEF_Trade_Finance_Digitalization_Research_Report_2023.pdf"
+    type: pdf
+    expected_title: "TRADE FINANCE DIGITALIZATION"
+    effective_date: "2023"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Research on MLETR adoption, eBL uptake and barriers to digital trade finance across jurisdictions"
