@@ -1,111 +1,582 @@
 group: G13
 group_title: "Payment Technology Stack"
 folder: G13-technology-stack
-
+last_reviewed: "2026-12-10"
 documents:
 
-  # ── Tier 0 — Technology Architecture Concepts ─────────────────────────
+  # ── Tier 0 — Global context ────────────────────────────────────────────
 
-  - id: g13-G1
-    label: "Wikipedia — Payment Gateway"
+  - id: g13-001
+    label: "Wikipedia — Hardware security module"
     source: "Wikipedia"
-    tier: "0"
-    url: "https://en.wikipedia.org/wiki/Payment_gateway"
-    type: html
-    notes: "Payment gateway architecture overview — PSP, acquirer, tokenisation, routing"
-
-  - id: g13-G2
-    label: "Wikipedia — Hardware Security Module (HSM)"
-    source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Hardware_security_module"
     type: html
-    notes: "HSM overview — cryptographic key management, PIN verification, EMV"
+    expected_title: "Hardware security module - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "HSM concepts — key storage, PIN processing, FIPS 140 / PCI HSM certification context"
 
-  # ── Tier 1A — Cybersecurity and Resilience ────────────────────────────
+  - id: g13-002
+    label: "Wikipedia — Payment gateway"
+    source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "0"
+    url: "https://en.wikipedia.org/wiki/Payment_gateway"
+    type: html
+    expected_title: "Payment gateway - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04, G15]
+    notes: "Gateway/PSP architecture overview — routing, acquirer connectivity, tokenisation touchpoints"
 
-  - id: g13-D1
-    label: "BIS CPMI — Cyber Resilience in Financial Market Infrastructures (d146)"
-    source: "Bank for International Settlements"
+  # ── Tier 1A — Cyber and operational resilience standards ───────────────
+
+  - id: g13-003
+    label: "CPMI-IOSCO — Guidance on cyber resilience for financial market infrastructures (2016)"
+    source: "Bank for International Settlements — CPMI and IOSCO"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1A"
-    url: "https://www.bis.org/cpmi/publ/d146.pdf"
+    url: "https://www.bis.org/publications/guidance-cyber-resilience-financial-market-infrastructures.pdf"
     type: pdf
-    notes: "BIS CPMI guidance on cyber resilience for FMIs — governance, identification, protection"
+    expected_title: "Guidance on cyber resilience for financial market infrastructures"
+    effective_date: "2016-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03, G11]
+    notes: "Global cyber resilience baseline for FMIs (RTGS, ACH, IPS) — governance, protection, detection, 2-hour recovery objective"
 
-  - id: g13-D2
-    label: "BIS CPMI — Reducing the Risk of Wholesale Payments Fraud Related to Endpoint Security (d198)"
-    source: "Bank for International Settlements"
+  - id: g13-004
+    label: "CPMI — Reducing the risk of wholesale payments fraud related to endpoint security (2018)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1A"
-    url: "https://www.bis.org/cpmi/publ/d198.pdf"
+    url: "https://www.bis.org/publications/reducing-risk-wholesale-payments-fraud-related-endpoint-security.pdf"
     type: pdf
-    notes: "CPMI guidance on endpoint security for wholesale payment operators — swift heist context"
+    expected_title: "wholesale payments fraud related to endpoint security"
+    effective_date: "2018-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03, G10]
+    notes: "Seven-element strategy for securing payment system endpoints after the Bangladesh Bank/SWIFT heist"
 
-  - id: g13-D3
-    label: "SWIFT — Customer Security Programme (CSP) Control Framework v2024"
-    source: "SWIFT"
+  - id: g13-005
+    label: "Swift — Customer Security Programme (CSP) and Customer Security Controls Framework"
+    source: "Society for Worldwide Interbank Financial Telecommunication (Swift)"
+    regulator: SWIFT
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1A"
     url: "https://www.swift.com/myswift/customer-security-programme-csp"
     type: html
-    notes: "SWIFT CSCF v2024 — 32 mandatory controls, attestation, cybersecurity baseline"
+    expected_title: "Customer Security Programme"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G03, G05, G07]
+    notes: "Swift CSP/CSCF mandatory and advisory controls with annual attestation — baseline for any Swift-connected payment hub (403 from this host)"
 
-  # ── Tier 1B — Cloud and Infrastructure ───────────────────────────────
-
-  - id: g13-D4
-    label: "BIS FSI — Cloud Computing and Financial Services: A Policy Perspective (Insights 33)"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/fsi/publ/insights33.pdf"
+  - id: g13-006
+    label: "BCBS — Principles for operational resilience (2021)"
+    source: "Bank for International Settlements — Basel Committee on Banking Supervision"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
     type: pdf
-    notes: "BIS FSI Insights on cloud adoption in banking — regulatory approaches, third-party risk"
+    expected_title: "Principles for operational resilience"
+    effective_date: "2021-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11, G14]
+    notes: "Critical operations, impact tolerances, mapping, third-party dependency, ICT incl. cyber — global op-res benchmark"
 
-  - id: g13-D5
-    label: "BIS BCBS — Principles for Operational Resilience"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/bcbs/publ/d516.pdf"
+  - id: g13-007
+    label: "FSB — Enhancing Third-Party Risk Management and Oversight: a toolkit (2023)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1A"
+    url: "https://fsb.org/uploads/P041223-1.pdf"
     type: pdf
-    notes: "BCBS operational resilience principles — critical operations, testing, third-party dependency"
+    expected_title: "Enhancing Third-Party Risk Management and Oversight"
+    effective_date: "2023-12-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Global toolkit for cloud and critical service provider risk — critical services, concentration risk, exit planning"
 
-  - id: g13-D6
-    label: "EBA — Guidelines on ICT and Security Risk Management (EBA/GL/2019/04)"
-    source: "European Banking Authority"
-    tier: "1B"
-    url: "https://www.eba.europa.eu/regulation-and-policy/internal-governance/guidelines-on-ict-and-security-risk-management"
+  # ── Tier 1A — EU rules (DORA, EBA) ─────────────────────────────────────
+
+  - id: g13-008
+    label: "EU — Regulation (EU) 2022/2554 on digital operational resilience (DORA)"
+    source: "European Union — Official Journal (EUR-Lex)"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng"
     type: html
-    notes: "EBA ICT security guidelines — governance, risk framework, outsourcing, testing"
+    expected_title: "digital operational resilience for the financial sector"
+    effective_date: "2025-01-17"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G11, G14]
+    notes: "DORA full text — ICT risk management, incident reporting, resilience testing (TLPT), ICT third-party and CTPP oversight (EUR-Lex returns a bot challenge from this host)"
 
-  # ── Tier 1C — Tokenisation and Key Management ────────────────────────
+  - id: g13-009
+    label: "EBA — Guidelines on ICT and security risk management (EBA/GL/2019/04, amended 2025)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-ict-and-security-risk-management"
+    type: html
+    expected_title: "Guidelines on ICT and security risk management"
+    effective_date: "2025-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "EBA ICT guidelines, amended in 2025 to align with DORA; scope now mainly PSPs outside DORA — page links final report and all language versions"
 
-  - id: g13-D7
-    label: "EMVCo — Payment Tokenisation Specification Technical Framework"
-    source: "EMVCo"
+  - id: g13-010
+    label: "EBA — Guidelines on the sound management of third-party risk regarding non-ICT services (EBA/GL/2026/09)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.eba.europa.eu/sites/default/files/2026-09/dc9ccbb3-79b9-493d-b693-c21adeffbcc9/Final%20report%20on%20GL%20on%20third-party%20risk%20management.pdf"
+    type: pdf
+    expected_title: "sound management of third-party risk"
+    effective_date: "2026-09-18"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Replaces the 2019 EBA outsourcing guidelines for non-ICT services (ICT third-party risk now sits under DORA)"
+
+  # ── Tier 1C — Singapore (MAS) ──────────────────────────────────────────
+
+  - id: g13-011
+    label: "MAS — Technology Risk Management Guidelines (January 2021)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
     tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/MAS/Regulations-and-Financial-Stability/Regulatory-and-Supervisory-Framework/Risk-Management/TRM-Guidelines-18-January-2021.pdf"
+    type: pdf
+    expected_title: "Technology Risk Management Guidelines"
+    effective_date: "2021-01-18"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G11]
+    notes: "MAS TRM Guidelines — cloud, APIs, DevSecOps, cryptography and key management, resilience testing, cyber surveillance"
+
+  - id: g13-012
+    label: "MAS — Notice FSM-N05 on Technology Risk Management (banks, 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n05/mas-notice-fsm-n05.pdf"
+    type: pdf
+    expected_title: "NOTICE ON TECHNOLOGY RISK MANAGEMENT"
+    effective_date: "2024-05-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Binding TRM notice under FSMA (replaced Notice 644) — 4-hour max unscheduled downtime for critical systems, 1-hour incident notification"
+
+  - id: g13-013
+    label: "MAS — Notice FSM-N06 on Cyber Hygiene (banks, 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/trpd/notice-fsm-n06/mas-notice-fsm-n06.pdf"
+    type: pdf
+    expected_title: "NOTICE ON CYBER HYGIENE"
+    effective_date: "2024-05-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Mandatory cyber hygiene controls — admin accounts, patching, security standards, network perimeter, malware, MFA"
+
+  - id: g13-014
+    label: "MAS — Guidelines on Outsourcing (Banks) (December 2023, effective Dec 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-outsourcing/guidelines-on-outsourcing-banks-updated.pdf"
+    type: pdf
+    expected_title: "Guidelines on Outsourcing (Banks)"
+    effective_date: "2024-12-11"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Outsourcing/cloud risk management for banks, read with Notices 658/1121 — due diligence, cloud, sub-contracting, exit, register"
+
+  - id: g13-015
+    label: "MAS — Guidelines on Business Continuity Management (June 2022)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/bcm-guidelines/guidelines-on-bcm-june-2022.pdf"
+    type: pdf
+    expected_title: "Guidelines on Business Continuity Management"
+    effective_date: "2023-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Service-centric BCM — critical business services, service recovery time objectives, end-to-end dependency mapping, testing"
+
+  - id: g13-016
+    label: "MAS — Guidelines on Artificial Intelligence Risk Management (October 2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/bd/guidelines-on-artificial-intelligence-risk-management-for-financial-institutions/guidelines-on-artificial-intelligence-risk-management.pdf"
+    type: pdf
+    expected_title: "Guidelines on Artificial Intelligence Risk Management"
+    effective_date: "2026-10-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G16]
+    notes: "MAS supervisory expectations for AI (incl. gen AI and agents) — board oversight, AI inventory, lifecycle controls, proportionality"
+
+  # ── Tier 1C — UAE / Saudi Arabia / India ───────────────────────────────
+
+  - id: g13-017
+    label: "CBUAE — Outsourcing Regulation for Banks (Circular 14/2021)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/en/rulebook/outsourcing-regulation-banks"
+    type: html
+    expected_title: "Outsourcing Regulation for Banks"
+    effective_date: "2021-05-31"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "UAE bank outsourcing rules — non-objection for material outsourcing, data protection, offshoring, agreements; rulebook page links standards and PDF"
+
+  - id: g13-018
+    label: "CBUAE, SCA, DFSA, FSRA — Guidelines for Financial Institutions adopting Enabling Technologies (2021)"
+    source: "Central Bank of the UAE (joint with SCA, DFSA, FSRA)"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: guideline
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_2413_VER1.pdf"
+    type: pdf
+    expected_title: "adopting Enabling Technologies"
+    effective_date: "2021-11"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08, G09]
+    notes: "UAE cross-regulator principles for APIs, cloud, biometrics, big data/AI and DLT — the main UAE cloud/API technology guidance"
+
+  - id: g13-019
+    label: "SAMA — Cyber Security Framework (v1.0, 2017)"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: framework
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/sites/default/files/en_net_file_store/SAMA_EN_3837_VER1.pdf"
+    type: pdf
+    expected_title: "Cyber Security Framework"
+    effective_date: "2017-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Mandatory cyber framework for SAMA-regulated entities — maturity levels, cloud computing (3.4.3), third-party and BCM controls"
+
+  - id: g13-020
+    label: "RBI — Master Direction on IT Governance, Risk, Controls and Assurance Practices (2023)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/107MDITGOVERNANCE3303572008604C67AC25B84292D85567.PDF"
+    type: pdf
+    expected_title: "RBI/2023-24/107"
+    effective_date: "2024-04-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Consolidated Indian IT governance rules — IT/infosec risk, cryptographic and access controls, BCP/DR, IS audit"
+
+  - id: g13-021
+    label: "RBI — Master Direction on Outsourcing of Information Technology Services (2023)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/102MDITSERVICES56B33FD530B1433187D75CB7C06C8F70.PDF"
+    type: pdf
+    expected_title: "RBI/2023-24/102"
+    effective_date: "2023-10-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Indian IT/cloud outsourcing rules — materiality, cloud computing annex, data localisation, exit strategy, concentration risk"
+
+  # ── Tier 1A — Cryptography, key management, HSM, tokenisation ──────────
+
+  - id: g13-022
+    label: "NIST — SP 800-57 Part 1 Rev. 5: Recommendation for Key Management (2020)"
+    source: "National Institute of Standards and Technology"
+    regulator: NIST
+    jurisdiction: US
+    doc_type: standard
+    tier: "1A"
+    url: "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf"
+    type: pdf
+    expected_title: "Recommendation for Key Management"
+    effective_date: "2020-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Key lifecycle, cryptoperiods, key types and security strengths — reference for HSM key-management design"
+
+  - id: g13-023
+    label: "NIST — FIPS 140-3: Security Requirements for Cryptographic Modules (2019)"
+    source: "National Institute of Standards and Technology"
+    regulator: NIST
+    jurisdiction: US
+    doc_type: standard
+    tier: "1A"
+    url: "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.140-3.pdf"
+    type: pdf
+    expected_title: "Security Requirements for Cryptographic Modules"
+    effective_date: "2019-09-22"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Certification standard for HSMs and cryptographic modules (security levels 1–4), widely required alongside PCI HSM"
+
+  - id: g13-024
+    label: "PCI SSC — PIN Security Requirements and PIN/HSM document library"
+    source: "PCI Security Standards Council"
+    regulator: PCI-SSC
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.pcisecuritystandards.org/document_library/?category=pin"
+    type: html
+    expected_title: "PCI Security Standards Council"
+    effective_date: ""
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: [G04]
+    notes: "Landing page for PCI PIN Security, PCI HSM, P2PE and new Key Management Operations (KMO) standards — documents require licence click-through"
+
+  - id: g13-025
+    label: "EMVCo — EMV Payment Tokenisation"
+    source: "EMVCo"
+    regulator: EMVCo
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
     url: "https://www.emvco.com/emv-technologies/payment-tokenisation/"
     type: html
-    notes: "EMVCo tokenisation framework — TSP, token requestor, domain restriction, lifecycle"
+    expected_title: "EMV® Payment Tokenisation"
+    effective_date: ""
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: [G04, G08]
+    notes: "EMV tokenisation framework overview — token service provider, token requestor, domain controls; spec downloads need EMVCo terms"
 
-  - id: g13-D8
-    label: "PCI SSC — Point-to-Point Encryption (P2PE) Standard v3.0"
-    source: "PCI Security Standards Council"
-    tier: "1C"
-    url: "https://www.pcisecuritystandards.org/document_library/?category=p2pe"
-    type: html
-    notes: "PCI P2PE v3.0 — encryption from POI to decryption environment, key injection"
+  # ── Tier 1B — APIs and payment-system interlinking ─────────────────────
 
-  # ── Tier 2 — Fintech and Architecture Research ───────────────────────
-
-  - id: g13-D9
-    label: "BIS — Fintech and the Digital Transformation of Financial Services (FSI Insights 11)"
-    source: "Bank for International Settlements"
-    tier: "2"
-    url: "https://www.bis.org/fsi/publ/insights11.pdf"
+  - id: g13-026
+    label: "CPMI — Promoting the harmonisation of APIs to enhance cross-border payments: recommendations and toolkit (2024)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1B"
+    url: "https://www.bis.org/publications/promoting-harmonisation-application-programming-interfaces-enhance-cross-border-payments-recommendations-and-toolkit.pdf"
     type: pdf
-    notes: "BIS FSI paper on fintech implications for payment infrastructure and legacy modernisation"
+    expected_title: "harmonisation of application programming interfaces"
+    effective_date: "2024-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05, G09]
+    notes: "10 CPMI/APEX recommendations for payment APIs — ISO 20022 alignment, security, versioning, developer experience"
 
-  - id: g13-D10
-    label: "BIS — Regtech in Financial Supervision (FSI Insights 19)"
-    source: "Bank for International Settlements"
-    tier: "2"
-    url: "https://www.bis.org/fsi/publ/insights19.pdf"
+  - id: g13-027
+    label: "CPMI — Interlinking payment systems and the role of APIs: a framework for cross-border payments (2022)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/interlinking-payment-systems-and-role-application-programming-interfaces-framework-cross-border-payments.pdf"
     type: pdf
-    notes: "BIS FSI insights on regulatory technology — reporting, monitoring, compliance automation"
+    expected_title: "Interlinking payment systems and the role of application programming interfaces"
+    effective_date: "2022-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G09]
+    notes: "Architecture options for linking payment systems (hub vs bilateral, single access point) and how APIs enable them"
+
+  # ── Tier 2 — AI and quantum readiness research ─────────────────────────
+
+  - id: g13-028
+    label: "BIS — Annual Economic Report 2024, Chapter III: Artificial intelligence and the economy: implications for central banks"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/artificial-intelligence-economy-implications-central-banks.pdf"
+    type: pdf
+    expected_title: "Artificial intelligence and the economy"
+    effective_date: "2024-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10, G16]
+    notes: "BIS view on gen AI/LLMs in finance and payments — fraud detection, KYC, operational use cases, data governance"
+
+  - id: g13-029
+    label: "BIS Innovation Hub — Project Leap phase 1: quantum-proofing the financial system (2023)"
+    source: "Bank for International Settlements — Innovation Hub"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/project-leap-phase-1-quantum-proofing-financial-system.pdf"
+    type: pdf
+    expected_title: "Quantum-proofing the financial system"
+    effective_date: "2023-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Hybrid post-quantum key exchange tested between central bank systems — first PQC proof-of-concept for payments"
+
+  - id: g13-030
+    label: "BIS Innovation Hub — Project Leap phase 2: quantum-proofing payment systems (2025)"
+    source: "Bank for International Settlements — Innovation Hub"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/project-leap-phase-2-quantum-proofing-payment-systems.pdf"
+    type: pdf
+    expected_title: "Quantum-proofing payment systems"
+    effective_date: "2025-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "PQC digital signatures tested on TARGET2 liquidity transfers with Banca d'Italia, Banque de France, Bundesbank, Swift — performance and agility lessons"
+
+  - id: g13-031
+    label: "BIS Papers No 158 — Quantum-readiness for the financial system: a roadmap (2025)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/paper-158-quantum-readiness-financial-system-roadmap.pdf"
+    type: pdf
+    expected_title: "Quantum-readiness for the financial system"
+    effective_date: "2025-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Phased PQC migration roadmap — cryptographic inventory, crypto-agility, hybrid schemes, prioritisation for FMIs and banks"
+
+  - id: g13-032
+    label: "NIST — IR 8547: Transition to Post-Quantum Cryptography Standards (final, 2026)"
+    source: "National Institute of Standards and Technology"
+    regulator: NIST
+    jurisdiction: US
+    doc_type: standard
+    tier: "1A"
+    url: "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+    type: pdf
+    expected_title: "Transition to Post-Quantum Cryptography Standards"
+    effective_date: "2026-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "NIST deprecation/disallowance timeline for RSA/ECC and migration to ML-KEM/ML-DSA — drives HSM and PKI roadmaps"
+
+  - id: g13-033
+    label: "NIST — FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM, 2024)"
+    source: "National Institute of Standards and Technology"
+    regulator: NIST
+    jurisdiction: US
+    doc_type: standard
+    tier: "1A"
+    url: "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.203.pdf"
+    type: pdf
+    expected_title: "Module-Lattice-Based Key-Encapsulation Mechanism Standard"
+    effective_date: "2024-08-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "First NIST post-quantum KEM standard (ML-KEM / Kyber) — target algorithm for quantum-safe key exchange in payment links"

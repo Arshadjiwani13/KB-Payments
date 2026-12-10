@@ -1,111 +1,427 @@
 group: G14
 group_title: "Payment Operations"
 folder: G14-payment-operations
-
+last_reviewed: "2026-12-10"
 documents:
 
-  # ── Tier 0 — Operational Concepts ─────────────────────────────────────
+  # ── Tier 0 — Global context ────────────────────────────────────────────
 
-  - id: g14-G1
-    label: "Wikipedia — Straight-Through Processing (STP)"
+  - id: g14-001
+    label: "Wikipedia — Straight-through processing"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Straight-through_processing"
     type: html
-    notes: "STP overview — automated payment enrichment, validation, routing without manual intervention"
+    expected_title: "Straight-through processing - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "STP concept overview — automated end-to-end processing without manual re-keying or repair"
 
-  - id: g14-G2
-    label: "Wikipedia — SWIFT UETR (Unique End-to-End Transaction Reference)"
-    source: "Wikipedia"
-    tier: "0"
-    url: "https://en.wikipedia.org/wiki/SWIFT_transaction_identifier"
-    type: html
-    notes: "UETR overview — RFC 4122 UUID format, end-to-end payment tracking identifier"
+  # ── Tier 1A — Swift gpi, tracking and investigations ───────────────────
 
-  # ── Tier 1A — SWIFT gpi and Transaction Tracking ──────────────────────
-
-  - id: g14-D1
-    label: "SWIFT — SWIFT gpi: Overview and Features"
-    source: "SWIFT"
+  - id: g14-002
+    label: "Swift — Swift gpi (UETR tracking, Tracker, Universal Confirmations)"
+    source: "Society for Worldwide Interbank Financial Telecommunication (Swift)"
+    regulator: SWIFT
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "1A"
-    url: "https://www.swift.com/our-solutions/swift-gpi/about-swift-gpi"
+    url: "https://www.swift.com/our-solutions/swift-gpi"
     type: html
-    notes: "SWIFT gpi overview — UETR, Tracker, Universal Confirmations, gCCT, gCOV, gFIT"
+    expected_title: "Swift gpi"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G05, G07]
+    notes: "Public gpi overview — UETR end-to-end tracking, Tracker, Universal Confirmations, SLAs (403 from this host)"
 
-  - id: g14-D2
-    label: "SWIFT — SWIFT gpi Universal Confirmations"
-    source: "SWIFT"
+  - id: g14-003
+    label: "Swift — ISO 20022 exceptions and investigations FAQ (Case Orchestrator, camt.110/111, Stop and Recall)"
+    source: "Society for Worldwide Interbank Financial Telecommunication (Swift)"
+    regulator: SWIFT
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1A"
-    url: "https://www.swift.com/our-solutions/swift-gpi/about-swift-gpi/swift-gpi-universal-confirmations"
+    url: "https://www.swift.com/standards/iso-20022/iso-20022-faqs/iso-20022-exceptions-and-investigations"
     type: html
-    notes: "SWIFT gpi Universal Confirmations mandate — all banks must confirm same-day settlement"
+    expected_title: "ISO 20022 exceptions and investigations"
+    effective_date: "2026-11"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G05, G07]
+    notes: "CBPR+ E&I migration — camt.110/111 via Case Orchestrator, camt.056/029 Stop and Recall (mandate moved to Nov 2027 per Aug 2026 Swift notice) (403 from this host)"
 
-  - id: g14-D3
-    label: "SWIFT — Case Resolution (SWIFT gpi Stop and Recall)"
-    source: "SWIFT"
+  - id: g14-004
+    label: "CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments: updated report (2026)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: standard
     tier: "1A"
-    url: "https://www.swift.com/our-solutions/swift-gpi/about-swift-gpi/case-resolution"
-    type: html
-    notes: "SWIFT gpi case resolution — stop-and-recall, camt.056/029, investigation SLAs"
-
-  # ── Tier 1B — ISO 20022 Investigation Messages ────────────────────────
-
-  - id: g14-D4
-    label: "BIS CPMI — Harmonised ISO 20022 Data Requirements (d187)"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/cpmi/publ/d187.pdf"
+    url: "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report.pdf"
     type: pdf
-    notes: "CPMI ISO 20022 harmonisation — camt.110/111 investigation messages, enrichment fields"
+    expected_title: "Harmonised ISO 20022 data requirements"
+    effective_date: "2026-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05, G07]
+    notes: "CPMI/PMPG minimum data set for cross-border ISO 20022 (incl. pacs.004 returns, UETR, structured data) — align by end-2027"
 
-  - id: g14-D5
-    label: "SWIFT — Standards — ISO 20022 Message Definitions"
-    source: "SWIFT"
-    tier: "1B"
-    url: "https://www.swift.com/standards/iso-20022"
+  - id: g14-005
+    label: "Swift (ISO 20022 RA) — ISO 20022 message definitions catalogue"
+    source: "ISO 20022 Registration Authority (operated by Swift)"
+    regulator: ISO
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
+    url: "https://www.iso20022.org/iso-20022-message-definitions"
     type: html
-    notes: "SWIFT ISO 20022 standards hub — pacs.008/004/002, camt.053/052/054/056/029 definitions"
+    expected_title: "ISO 20022 message definitions"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G07]
+    notes: "Official catalogue for pacs.004/pacs.028, camt.029/056/110/111 and camt.052/053/054 statements used in returns, recalls and reconciliation (403 from this host)"
 
-  # ── Tier 1C — Correspondent Banking and Nostro Reconciliation ────────
+  # ── Tier 1A — US scheme operating rules ────────────────────────────────
 
-  - id: g14-D6
-    label: "BIS CPMI — Correspondent Banking (d147)"
-    source: "Bank for International Settlements"
-    tier: "1C"
-    url: "https://www.bis.org/cpmi/publ/d147.pdf"
-    type: pdf
-    notes: "BIS CPMI report on correspondent banking — nostro management, cut-off times, de-risking"
-
-  - id: g14-D7
-    label: "FSB — Removing Obstacles to Correspondent Banking (2021)"
-    source: "Financial Stability Board"
-    tier: "1C"
-    url: "https://www.fsb.org/2021/11/fsb-correspondent-banking-data-report-2021/"
-    type: html
-    notes: "FSB 2021 correspondent banking data report — de-risking trends, nostro corridor data"
-
-  - id: g14-D8
-    label: "SWIFT — Standards for Nostro Reconciliation (MT940/942 Statements)"
-    source: "SWIFT"
-    tier: "1C"
-    url: "https://www.swift.com/standards/swift-standards/standards-usage-guidelines/mt-usage-guidelines"
-    type: html
-    notes: "SWIFT MT940/942 statement message usage guidelines — nostro reconciliation reference"
-
-  # ── Tier 2 — Payment Operations Research ──────────────────────────────
-
-  - id: g14-D9
-    label: "BIS CPMI — Payment Aspects of Financial Inclusion (PAFI — d204)"
-    source: "Bank for International Settlements"
-    tier: "2"
-    url: "https://www.bis.org/cpmi/publ/d204.pdf"
-    type: pdf
-    notes: "BIS CPMI PAFI paper — operational approaches to payment inclusion and access"
-
-  - id: g14-D10
-    label: "Federal Reserve — FedNow Operating Procedures (Sep 2025)"
+  - id: g14-006
+    label: "Federal Reserve — FedNow Service Operating Procedures (Version 3.7, October 2026)"
     source: "Federal Reserve Financial Services"
-    tier: "2"
-    url: "https://www.frbservices.org/binaries/content/assets/crsocms/resources/rules-regulations/093025-fednow-service-operating-procedures.pdf"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.frbservices.org/wp-content/uploads/101326-fednow-service-operating-procedures.pdf"
     type: pdf
-    notes: "FedNow operating procedures — R&R lifecycle, settlement finality, operational cutoffs"
+    expected_title: "FedNow® Service Operating Procedures"
+    effective_date: "2026-10-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "24x7x365 instant payment operations — business-day rollover, returns and RFR, investigations, liquidity management transfers, outage handling"
+
+  - id: g14-007
+    label: "Federal Reserve Banks — Operating Circular 8: Funds Transfers through the FedNow Service (effective Jan 2027)"
+    source: "Federal Reserve Banks"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.frbservices.org/wp-content/uploads/010427-operating-circular-8.pdf"
+    type: pdf
+    expected_title: "Funds Transfers through the FedNow Service"
+    effective_date: "2027-01-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "Legal rules for FedNow — finality, rejects, returns, liability; read with the Operating Procedures (version effective 4 Jan 2027 already published)"
+
+  - id: g14-008
+    label: "Federal Reserve Banks — Operating Circular 6: Funds Transfers through the Fedwire Funds Service (2026)"
+    source: "Federal Reserve Banks"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.frbservices.org/wp-content/uploads/010526-operating-circular-6.pdf"
+    type: pdf
+    expected_title: "Funds Transfers through the Fedwire"
+    effective_date: "2026-01-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Fedwire Funds rules — operating hours and cut-offs, ISO 20022 messages, finality, reversals and errors"
+
+  - id: g14-009
+    label: "Federal Reserve — Policy on Payment System Risk (as amended July 2023)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: regulation
+    tier: "1B"
+    url: "https://www.federalreserve.gov/paymentsystems/files/psr_policy.pdf"
+    type: pdf
+    expected_title: "Federal Reserve Policy on Payment System Risk"
+    effective_date: "2023-07-20"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03, G11]
+    notes: "Intraday credit and daylight overdraft policy — collateralised intraday liquidity, net debit caps; core to liquidity operations"
+
+  # ── Tier 1A — European R-transaction guidance ──────────────────────────
+
+  - id: g14-010
+    label: "EPC — Guidance on reason codes for SCT R-transactions (EPC135-18 v6.1, 2026)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC135-18%20v6.1%20Guidance%20on%20Reason%20Codes%20for%20SCT%20R-transactions.pdf"
+    type: pdf
+    expected_title: "Guidance On Reason Codes For SCT R-transactions"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G07]
+    notes: "Rejects, returns (pacs.004), recalls (camt.056) and investigation reason codes for SEPA Credit Transfer"
+
+  - id: g14-011
+    label: "EPC — Guidance on reason codes for SCT Inst R-transactions (EPC059-18 v7.1, 2026)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC059-18%20v7.1%20Guidance%20on%20Reason%20Codes%20for%20SCT%20Inst%20R-transactions.pdf"
+    type: pdf
+    expected_title: "Reason Codes for SCT Inst R-transactions"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G07]
+    notes: "R-transaction codes for instant SEPA — rejects within 10 s, recalls, requests for status update under 24x7 operations"
+
+  # ── Tier 1B — Liquidity, operating hours, 24x7 operations ──────────────
+
+  - id: g14-012
+    label: "BCBS — Monitoring tools for intraday liquidity management (2013)"
+    source: "Bank for International Settlements — Basel Committee on Banking Supervision"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.bis.org/publications/201304-standards-monitoring-tools-intraday-liquidity-management.pdf"
+    type: pdf
+    expected_title: "Monitoring tools for intraday liquidity management"
+    effective_date: "2013-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03, G11]
+    notes: "Seven intraday liquidity monitoring tools (peak usage, time-specific obligations, throughput) — basis for treasury/payment ops reporting"
+
+  - id: g14-013
+    label: "CPMI — Extending and aligning payment system operating hours for cross-border payments: final report (2022)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/extending-and-aligning-payment-system-operating-hours-cross-border-payments-0.pdf"
+    type: pdf
+    expected_title: "Extending and aligning payment system operating hours"
+    effective_date: "2022-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03, G05]
+    notes: "RTGS operating-hour extension end-states, global settlement window, cut-off alignment and liquidity implications"
+
+  - id: g14-014
+    label: "CPMI — Operational and technical considerations for extending and aligning payment system operating hours (2023)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/operational-and-technical-considerations-extending-and-aligning-payment-system-operating-hours-cross-border-payments.pdf"
+    type: pdf
+    expected_title: "Operational and technical considerations for extending"
+    effective_date: "2023-02"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Analytical framework for operators — staffing, maintenance windows, liquidity, participant readiness when moving towards 24x7"
+
+  - id: g14-015
+    label: "CPMI — Fast payments: enhancing the speed and availability of retail payments (2016)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/fast-payments-enhancing-speed-and-availability-retail-payments_1.pdf"
+    type: pdf
+    expected_title: "Enhancing the speed and availability of retail payments"
+    effective_date: "2016-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Foundational CPMI analysis of 24x7 instant schemes — clearing/settlement models, prefunding, operational and risk implications"
+
+  - id: g14-016
+    label: "CPMI — Developments in retail fast payments and implications for RTGS systems (2021)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/developments-retail-fast-payments-and-implications-rtgs-systems.pdf"
+    type: pdf
+    expected_title: "Developments in retail fast payments and implications for RTGS"
+    effective_date: "2021-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G03]
+    notes: "How 24x7 instant payments change RTGS hours, liquidity provision outside business hours and settlement-account operations"
+
+  # ── Tier 1C — Correspondent banking ────────────────────────────────────
+
+  - id: g14-017
+    label: "CPMI — Correspondent banking: final report (2016)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1C"
+    url: "https://www.bis.org/publications/correspondent-banking-final-report.pdf"
+    type: pdf
+    expected_title: "Correspondent banking"
+    effective_date: "2016-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G10]
+    notes: "Correspondent banking mechanics (nostro/vostro, serial vs cover) and recommendations — KYC utilities, LEI, information in payment messages"
+
+  - id: g14-018
+    label: "CPMI — Correspondent banking chartpack (May 2023 data update)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.bis.org/pages/statistics/chartpack-2305.pdf"
+    type: pdf
+    expected_title: "CPMI correspondent banking chartpack"
+    effective_date: "2023-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G16]
+    notes: "Latest CPMI/Swift data on correspondent relationships, corridors and concentration by region (successor to FSB data reports)"
+
+  - id: g14-019
+    label: "FSB — Correspondent Banking Data Report: Update (November 2018)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.fsb.org/uploads/P161118-2.pdf"
+    type: pdf
+    expected_title: "FSB Correspondent Banking Data Report"
+    effective_date: "2018-11-16"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Last FSB data report on decline in correspondent relationships; CPMI took over data publication from 2019"
+
+  # ── Tier 1C — Incident reporting and regional operations rules ─────────
+
+  - id: g14-020
+    label: "MAS — Circular on Financial Institution Incident Reporting (MAS/TCRS/2025/08)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trs-circulars/mas-tcrs-2025-08-circular-on-financial-institution-incident-reporting.pdf"
+    type: pdf
+    expected_title: "CIRCULAR ON FINANCIAL INSTITUTION INCIDENT REPORTING"
+    effective_date: "2026-02-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Consolidated MAS incident reporting — notification then template via MAS-Tx from Feb 2026; annex lists all reporting obligations"
+
+  - id: g14-021
+    label: "MAS — Instructions on Financial Institutions Incident Notification and Reporting to MAS"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/regulation/forms-and-templates/instructions-on-incident-notification-and-reporting-to-mas"
+    type: html
+    expected_title: "Incident Notification and Reporting to MAS"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Operational how-to for 1-hour notification and 14-day root-cause reports for system outages and IT security incidents"
+
+  - id: g14-022
+    label: "ESAs — Final report on RTS and ITS on major ICT-related incident reporting under DORA (JC 2024 33)"
+    source: "European Supervisory Authorities (EBA, EIOPA, ESMA) — Joint Committee"
+    regulator: ESAs
+    jurisdiction: EU
+    doc_type: standard
+    tier: "1C"
+    url: "https://www.esma.europa.eu/sites/default/files/2024-07/JC_2024-33_-_Final_report_on_the_draft_RTS_and_ITS_on_incident_reporting.pdf"
+    type: pdf
+    expected_title: "Final report on the draft RTS and ITS on incident reporting"
+    effective_date: "2024-07-17"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "DORA incident reporting content, templates and timelines (initial 4h/24h, intermediate 72h, final 1 month); replaced PSD2 major incident GL"
+
+  - id: g14-023
+    label: "ESAs — 2025 Report on major ICT-related incidents (JC 2026 16)"
+    source: "European Supervisory Authorities (EBA, EIOPA, ESMA) — Joint Committee"
+    regulator: ESAs
+    jurisdiction: EU
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.esma.europa.eu/sites/default/files/2026-06/JC_2026_16_ESAs_2025_report_on_major_ICT-related_incidents.pdf"
+    type: pdf
+    expected_title: "Report on major ICT-related incidents"
+    effective_date: "2026-06-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13, G16]
+    notes: "First DORA Art. 22 aggregate incident report — incident types, root causes, payment-sector share"
+
+  - id: g14-024
+    label: "RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF"
+    type: pdf
+    expected_title: "RBI/2019-20/67"
+    effective_date: "2019-10-15"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G15]
+    notes: "Mandatory TAT and auto-compensation for failed UPI, IMPS, card, ATM transactions — model for exception-handling SLAs"
