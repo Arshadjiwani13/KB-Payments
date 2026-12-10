@@ -1,111 +1,550 @@
 group: G15
 group_title: "Payment User Experience & Channels"
 folder: G15-ux-channels
-
+last_reviewed: "2026-12-10"
 documents:
 
-  # ── Tier 0 — Consumer Payments and UX Concepts ───────────────────────
+  # ── Tier 0 — Context ──────────────────────────────────────────────────
 
-  - id: g15-G1
-    label: "Wikipedia — Point of Sale (POS)"
+  - id: g15-001
+    label: "Wikipedia — Point of sale"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Point_of_sale"
     type: html
-    notes: "POS terminal and merchant checkout overview — card acceptance, QR, contactless"
+    expected_title: "Point of sale"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "POS terminal and merchant checkout overview: card, contactless, QR acceptance"
 
-  - id: g15-G2
-    label: "ECB — SPACE 2022: Study on the Payment Attitudes of Consumers in the Euro Area"
+  - id: g15-002
+    label: "ECB — Study on the payment attitudes of consumers in the euro area (SPACE) 2026"
     source: "European Central Bank"
-    tier: "0"
-    url: "https://www.ecb.europa.eu/stats/ecb_surveys/space/html/ecb.spacereport202212~783ffdf46e.en.html"
-    type: html
-    notes: "ECB 2022 consumer payment attitudes — cash, card, digital wallets, merchant checkout"
-
-  # ── Tier 1A — SCA and Online Payment Security ─────────────────────────
-
-  - id: g15-D1
-    label: "EU — PSD2 RTS on Strong Customer Authentication (SCA)"
-    source: "European Union / EUR-Lex"
-    tier: "1A"
-    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R0389"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: report
+    tier: "2"
+    url: "https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf"
     type: pdf
-    notes: "Commission Delegated Regulation (EU) 2018/389 — SCA requirements for online payments"
+    expected_title: "payment attitudes of consumers in the euro area"
+    effective_date: "2026-11"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G16]
+    notes: "Latest SPACE edition (Nov 2026, supersedes 2022/2024): cash vs card vs mobile use and preferences at POS and online"
 
-  - id: g15-D2
-    label: "EBA — Guidelines on Security Measures for Operational and Security Risks (PSD2)"
-    source: "European Banking Authority"
+  # ── Tier 1A — Strong Customer Authentication ─────────────────────────
+
+  - id: g15-003
+    label: "EU — Commission Delegated Regulation (EU) 2018/389 RTS on strong customer authentication and CSC (as adopted)"
+    source: "European Union (official text via legislation.gov.uk)"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: regulation
     tier: "1A"
-    url: "https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money/guidelines-on-security-measures-for-operational-and-security-risks-of-payment-services"
-    type: html
-    notes: "EBA PSD2 security guidelines — incident reporting, access control, data protection"
-
-  - id: g15-D3
-    label: "EBA — Opinion on the Elements of Strong Customer Authentication under PSD2"
-    source: "European Banking Authority"
-    tier: "1A"
-    url: "https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money/opinion-on-elements-of-strong-customer-authentication"
-    type: html
-    notes: "EBA SCA opinion — inherence, possession, knowledge factors, exemptions"
-
-  # ── Tier 1B — Corporate and ERP Channels ──────────────────────────────
-
-  - id: g15-D4
-    label: "SWIFT — FileAct and InterAct Bulk Payment File Transfer"
-    source: "SWIFT"
-    tier: "1B"
-    url: "https://www.swift.com/our-solutions/global-financial-messaging/fileact"
-    type: html
-    notes: "SWIFT FileAct — bulk file transfer for corporate-to-bank H2H payment connectivity"
-
-  - id: g15-D5
-    label: "EBA — Guidelines on Internet Payments Security (EBA-GL-2014-12)"
-    source: "European Banking Authority"
-    tier: "1B"
-    url: "https://www.eba.europa.eu/sites/default/documents/files/documents/10180/934179/01f9ef66-c0b9-4a74-a2a7-9d89589ce22d/EBA-GL-2014-12_GL%20on%20security%20of%20internet%20payments.pdf"
+    url: "https://www.legislation.gov.uk/eur/2018/389/pdfs/eur_20180389_adopted_en.pdf"
     type: pdf
-    notes: "EBA guidelines on internet payment security — pre-SCA baseline framework"
+    expected_title: "regulatory technical standards for strong customer authentication"
+    effective_date: "2019-09-14"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09, G10]
+    notes: "PSD2 SCA RTS as published in the OJ (CELEX 32018R0389; EUR-Lex returns a bot challenge) — SCA elements, exemptions, dynamic linking"
 
-  - id: g15-D6
-    label: "CGI-MP — Common Global Implementation Market Practice (ISO 20022 for Corporates)"
-    source: "Common Global Implementation Market Practice Group"
+  - id: g15-004
+    label: "EBA — Opinion on the elements of strong customer authentication under PSD2 (EBA-Op-2019-06)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.eba.europa.eu/sites/default/files/documents/10180/2622242/4bf4e536-69a5-44a5-a685-de42e292ef78/EBA%20Opinion%20on%20SCA%20elements%20under%20PSD2%20.pdf"
+    type: pdf
+    expected_title: "elements of strong customer authentication under PSD2"
+    effective_date: "2019-06-21"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G10]
+    notes: "Which knowledge/possession/inherence factors qualify for SCA; key for authentication UX design"
+
+  - id: g15-005
+    label: "EBA — Guidelines on ICT and security risk management (EBA/GL/2019/04, consolidated 2026)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
     tier: "1B"
-    url: "https://www.swift.com/standards/swift-standards/financial-messaging-standards/common-global-implementation"
+    url: "https://eba.europa.eu/sites/default/files/2026-05/c8fb6168-0aef-42f6-8da9-114a8baf21b9/Consolidated%20version%20of%20EBA%20ameding%20Guidelines%20on%20ICT%20and%20security%20risk%20management.pdf"
+    type: pdf
+    expected_title: "Guidelines on ICT and security risk management"
+    effective_date: "2026-05-19"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G13]
+    notes: "Replaced the PSD2 security-measures GL; consolidated with EBA/GL/2025/02 (DORA carve-out) — PSP security incl. customer channels"
+
+  - id: g15-006
+    label: "EMVCo — EMV 3-D Secure overview"
+    source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.emvco.com/emv-technologies/3-d-secure/"
     type: html
-    notes: "CGI-MP framework for corporate-to-bank ISO 20022 connectivity — pain.001/002/008"
+    expected_title: "EMV 3-D Secure"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04, G10]
+    notes: "Card-not-present authentication protocol used to deliver SCA / frictionless flows in e-commerce checkout"
 
-  # ── Tier 1C — Mobile and Wallet Channels ─────────────────────────────
+  # ── Tier 1B — Corporate channels ─────────────────────────────────────
 
-  - id: g15-D7
-    label: "GSMA — Mobile Money API Specification"
+  - id: g15-007
+    label: "EPC — SEPA Credit Transfer Customer-to-PSP Implementation Guidelines (EPC132-08, 2025 v1.0)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf"
+    type: pdf
+    expected_title: "Customer-to-PSP Implementation Guidelines"
+    effective_date: "2025-10-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "ISO 20022 pain.001.001.09 / pain.002 usage for corporate-to-bank file channels — reference for C2B integration"
+
+  - id: g15-008
+    label: "Swift / CGI-MP — Common Global Implementation Market Practice (ISO 20022 corporate-to-bank)"
+    source: "Common Global Implementation – Market Practice Group (hosted by Swift)"
+    regulator: CGI-MP
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.swift.com/standards/market-practice/common-global-implementation"
+    type: html
+    expected_title: "Common Global Implementation"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G07, G14]
+    notes: "CGI-MP pain.001/pain.002/camt usage guidelines (V09) for multi-bank corporate connectivity; swift.com returns 403 here"
+
+  - id: g15-009
+    label: "Swift — FileAct (bulk file transfer for corporate-to-bank channels)"
+    source: "Swift"
+    regulator: SWIFT
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.swift.com/products/fileact"
+    type: html
+    expected_title: "FileAct"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G07, G13]
+    notes: "Swift file-transfer service for bulk payment/reporting files (alternative to bank host-to-host); swift.com returns 403 here"
+
+  # ── Tier 1B/1C — Mobile, wallets and QR ──────────────────────────────
+
+  - id: g15-010
+    label: "GSMA — Mobile Money API developer portal (specification)"
     source: "GSMA"
-    tier: "1C"
+    regulator: GSMA
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
     url: "https://developer.mobilemoneyapi.io/"
     type: html
-    notes: "GSMA mobile money interoperability API specification — merchant payments, P2P, bulk"
+    expected_title: "Mobile Money API Developer Portal"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08, G09]
+    notes: "Harmonised API for merchant payments, P2P, bill pay, disbursements and international transfers over mobile money"
 
-  - id: g15-D8
-    label: "BIS CPMI — Retail Payments Security Framework"
-    source: "Bank for International Settlements"
+  - id: g15-011
+    label: "GSMA — State of the Industry Report on Mobile Money 2026"
+    source: "GSMA"
+    regulator: GSMA
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.gsma.com/sotir/wp-content/plugins/plugin_gsma_sotir/reports/The-State-of-the-Industry-Report-2026_English.pdf"
+    type: pdf
+    expected_title: "State of the Industry Report on Mobile Money"
+    effective_date: "2026-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G08, G12]
+    notes: "Global mobile money adoption, usage and channel trends (2025 data, >USD 2tn transacted)"
+
+  - id: g15-012
+    label: "MAS — Singapore Quick Response Code (SGQR)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
     tier: "1C"
-    url: "https://www.bis.org/cpmi/publ/d193.pdf"
-    type: pdf
-    notes: "BIS CPMI cross-reference: channel security and customer authentication in retail payments"
-
-  # ── Tier 2 — Research and Consumer Protection ─────────────────────────
-
-  - id: g15-D9
-    label: "World Bank — Digital Consumer Protection in Payments"
-    source: "World Bank"
-    tier: "2"
-    url: "https://www.worldbank.org/en/topic/financialsector/brief/consumer-protection-in-digital-payments"
+    url: "https://www.mas.gov.sg/development/e-payments/sgqr"
     type: html
-    notes: "World Bank digital consumer protection framework — disclosure, redress, data rights"
+    expected_title: "Singapore Quick Response Code"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G08]
+    notes: "Singapore's unified EMVCo-based merchant QR label; page links the interoperable QR PoC report"
 
-  - id: g15-D10
-    label: "Federal Reserve — Consumers and Mobile Financial Services 2016"
-    source: "Federal Reserve"
-    tier: "2"
-    url: "https://www.federalreserve.gov/econresdata/consumers-and-mobile-financial-services-report-201603.pdf"
+  - id: g15-013
+    label: "EMVCo — EMV QR Codes (merchant- and consumer-presented specifications)"
+    source: "EMVCo"
+    regulator: EMVCO
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
+    url: "https://www.emvco.com/emv-technologies/qr-codes/"
+    type: html
+    expected_title: "EMV QR Codes"
+    effective_date: ""
+    status: in-force
+    licence: restricted
+    access: open
+    also_in: [G01, G04, G08]
+    notes: "Landing page for EMV QR Code Specification (MPM/CPM) — basis of SGQR, UAE, Saudi and other national QR standards; spec download requires EMVCo terms"
+
+  - id: g15-014
+    label: "ABS — PayNow (Singapore proxy-based real-time transfers)"
+    source: "The Association of Banks in Singapore"
+    regulator: ABS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.abs.org.sg/e-payments/pay-now"
+    type: html
+    expected_title: "PayNow Singapore"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G02]
+    notes: "PayNow consumer/merchant proposition, proxies (mobile, NRIC, UEN), PayNow-PromptPay linkage and fact sheets"
+
+  - id: g15-015
+    label: "ABS — PayNow merchant charging prohibition FAQ (June 2026)"
+    source: "The Association of Banks in Singapore"
+    regulator: ABS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://abs.org.sg/docs/library/merchant-surcharge-prohibition-faq_5jun2026.pdf?sfvrsn=1f20d96f_1"
     type: pdf
-    notes: "Fed consumer mobile payments adoption study — banking app, P2P, mobile wallet usage"
+    expected_title: "MERCHANT CHARGING PROHIBITION"
+    effective_date: "2026-06-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Merchant/POS rule: no surcharging consumers for PayNow (incl. SGQR) payments — checkout UX and pricing"
+
+  - id: g15-016
+    label: "CPMI–World Bank — Payment aspects of financial inclusion in the fintech era (2020)"
+    source: "Bank for International Settlements — CPMI / World Bank Group"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/payment-aspects-financial-inclusion-fintech-era.pdf"
+    type: pdf
+    expected_title: "Payment aspects of financial inclusion in the fintech era"
+    effective_date: "2020-04"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Replaces wrong BIS link (d193 = cross-border roadmap): access points, mobile/QR channels, consumer awareness and protection"
+
+  # ── Tier 1A/2 — Financial consumer protection (global) ───────────────
+
+  - id: g15-017
+    label: "OECD — G20/OECD High-Level Principles on Financial Consumer Protection (2022)"
+    source: "Organisation for Economic Co-operation and Development"
+    regulator: OECD
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1A"
+    url: "https://www.oecd.org/en/publications/g20-oecd-high-level-principles-on-financial-consumer-protection-2022_48cc3df0-en.html"
+    type: html
+    expected_title: "High-Level Principles on Financial Consumer Protection"
+    effective_date: "2022-12"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G10]
+    notes: "Updated global FCP principles incl. digitalisation, scams, access and inclusion; oecd.org returns Cloudflare 403 here"
+
+  - id: g15-018
+    label: "World Bank — Good Practices for Financial Consumer Protection (2017 edition)"
+    source: "World Bank"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://documents1.worldbank.org/curated/en/492761513113437043/pdf/Good-practices-for-financial-consumer-protection-2017-edition.pdf"
+    type: pdf
+    expected_title: "Good Practices for Financial Consumer Protection"
+    effective_date: "2017-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Replaces dead WB brief: disclosure, fair treatment, redress, data protection incl. retail payment services chapter"
+
+  # ── Accessibility ────────────────────────────────────────────────────
+
+  - id: g15-019
+    label: "W3C — Web Content Accessibility Guidelines (WCAG) 2.2"
+    source: "World Wide Web Consortium"
+    regulator: W3C
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.w3.org/TR/WCAG22/"
+    type: html
+    expected_title: "Web Content Accessibility Guidelines (WCAG) 2.2"
+    effective_date: "2023-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Accessibility baseline for web/mobile payment journeys; referenced by EAA harmonised standard EN 301 549"
+
+  - id: g15-020
+    label: "European Commission — European Accessibility Act (EAA)"
+    source: "European Commission"
+    regulator: EC
+    jurisdiction: EU
+    doc_type: overview
+    tier: "1C"
+    url: "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en"
+    type: html
+    expected_title: "European Accessibility Act"
+    effective_date: "2025-06-28"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Directive (EU) 2019/882 scope: consumer banking services, e-commerce and payment terminals must be accessible from June 2025"
+
+  - id: g15-021
+    label: "ERPB — Proposed follow-up on accessibility to retail payments (ERPB/2024/014)"
+    source: "Euro Retail Payments Board (ECB)"
+    regulator: ERPB
+    jurisdiction: EU
+    doc_type: report
+    tier: "2"
+    url: "https://www.ecb.europa.eu/paym/groups/erpb/shared/pdf/22nd-ERPB-meeting/Accessibility_to_retail_payments_proposed_follow_up.pdf"
+    type: pdf
+    expected_title: "accessibility to retail payments"
+    effective_date: "2024-11-20"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Market follow-up on EAA implications for payment terminals, apps and authentication for users with disabilities"
+
+  # ── Tier 1C — Regional consumer protection & security (SG, AE, SA, IN) ──
+
+  - id: g15-022
+    label: "MAS — E-Payments User Protection Guidelines (effective 16 Dec 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf"
+    type: pdf
+    expected_title: "E-PAYMENTS USER PROTECTION GUIDELINES"
+    effective_date: "2024-12-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Latest EUPG: transaction notifications, cooling-off, kill switch, liability for unauthorised/erroneous payments"
+
+  - id: g15-023
+    label: "MAS — Guidelines on Shared Responsibility Framework (phishing scams)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf"
+    type: pdf
+    expected_title: "SHARED RESPONSIBILITY FRAMEWORK"
+    effective_date: "2024-12-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "FI and telco duties and waterfall loss-sharing for phishing scams; drives anti-scam UX controls"
+
+  - id: g15-024
+    label: "CBUAE — Consumer Protection Regulation"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_2757_VER1.pdf"
+    type: pdf
+    expected_title: "Consumer Protection Regulation"
+    effective_date: "2020-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "UAE consumer protection regulation for LFIs (disclosure, fair treatment, complaints, data protection)"
+
+  - id: g15-025
+    label: "CBUAE — Consumer Protection Standards"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: standard
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_4229_VER1.pdf"
+    type: pdf
+    expected_title: "Consumer Protection Standards"
+    effective_date: "2021"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Detailed standards under the regulation: digital channels, disclosure, complaints handling, accessibility, fraud"
+
+  - id: g15-026
+    label: "SAMA — Financial Consumer Protection Principles and Rules (1444H/2022)"
+    source: "Saudi Central Bank"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/sites/default/files/en_net_file_store/SAMA_EN_1989_VER1.pdf"
+    type: pdf
+    expected_title: "Financial Consumer Protection Principles and Rules"
+    effective_date: "2022-08-23"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Saudi consolidated conduct rules for banks, finance and payment companies — disclosure, complaints, digital channels"
+
+  - id: g15-027
+    label: "RBI — Master Direction on Digital Payment Security Controls (2021)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12032"
+    type: html
+    expected_title: "Digital Payment Security Controls"
+    effective_date: "2021-02-18"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G13]
+    notes: "Security controls for internet/mobile banking, card and UPI channels (phrase in page body; html_title is generic RBI; PDF on rbidocs is WAF-blocked)"
+
+  - id: g15-028
+    label: "RBI — Authentication Mechanisms for Digital Payment Transactions Directions, 2025"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12898"
+    type: html
+    expected_title: "Authentication mechanisms for digital payment transactions"
+    effective_date: "2026-04-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G10]
+    notes: "India's two-factor/dynamic-factor rules (beyond SMS OTP), risk-based checks, full issuer liability; cross-border CNP validation by Oct 2026 (phrase in page body)"
+
+  # ── Tier 1C — UK ─────────────────────────────────────────────────────
+
+  - id: g15-029
+    label: "FCA — PS22/9 A new Consumer Duty (final rules)"
+    source: "Financial Conduct Authority"
+    regulator: FCA
+    jurisdiction: GB
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.fca.org.uk/publication/policy/ps22-9.pdf"
+    type: pdf
+    expected_title: "A new Consumer Duty"
+    effective_date: "2023-07-31"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Outcomes-based conduct rules (products, price/value, understanding, support) applying to UK payment firms"
+
+  - id: g15-030
+    label: "PSR — Specific Direction 17: Expanding Confirmation of Payee (2022)"
+    source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.psr.org.uk/media/zxgkagpj/psr-specific-direction-17-expanding-confirmation-of-payee-oct-2022.pdf"
+    type: pdf
+    expected_title: "Expanding Confirmation of Payee"
+    effective_date: "2022-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02, G10]
+    notes: "Mandates CoP name-check for ~400 PSPs; Pay.UK CoP rules pages return 403 here — reference model for SG/UAE payee verification"
+
+  # ── Tier 2 — Consumer payment behaviour research ─────────────────────
+
+  - id: g15-031
+    label: "Federal Reserve Financial Services — 2026 Findings from the Diary of Consumer Payment Choice"
+    source: "Federal Reserve Financial Services / FedCash Services"
+    regulator: FED
+    jurisdiction: US
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.frbservices.org/wp-content/uploads/2026-diary-consumer-payments-choice.pdf"
+    type: pdf
+    expected_title: "Diary of Consumer Payment Choice"
+    effective_date: "2026-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G16]
+    notes: "Latest US diary (2025 data): instrument mix, mobile use by age, cash preference; replaces outdated 2016 Fed mobile study"

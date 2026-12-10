@@ -1,119 +1,512 @@
 group: G16
 group_title: "Payments Data Platform, Analytics & Reporting"
 folder: G16-data-analytics
-
+last_reviewed: "2026-12-10"
 documents:
 
-  # ── Tier 0 — Global Payments Data Context ─────────────────────────────
+  # ── Tier 0 — Global payments & inclusion data context ────────────────
 
-  - id: g16-G1
-    label: "BIS CPMI — Statistics on Payment, Clearing and Settlement Systems (Red Book)"
-    source: "Bank for International Settlements"
-    tier: "0"
-    url: "https://www.bis.org/statistics/payment_stats.htm"
-    type: html
-    notes: "BIS Red Book annual payment statistics — volume, value, instruments across CPMI countries"
-
-  - id: g16-G2
-    label: "World Bank — Global Findex Database 2021"
+  - id: g16-001
+    label: "World Bank — The Global Findex Database 2025"
     source: "World Bank"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: statistics
     tier: "0"
-    url: "https://globalfindex.worldbank.org/"
+    url: "https://www.worldbank.org/en/publication/globalfindex"
     type: html
-    notes: "World Bank financial inclusion data — 148 countries, account ownership, digital payments"
+    expected_title: "The Global Findex Database 2025"
+    effective_date: "2025-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G08, G12]
+    notes: "Findex 2025 hub (141 economies, 2024 survey): account ownership, digital payments, mobile connectivity; links report and data"
 
-  # ── Tier 1A — Regulatory Reporting Frameworks ─────────────────────────
-
-  - id: g16-D1
-    label: "EBA — Guidelines on Common Procedures and Methodologies for SREP and Supervisory Stress Testing"
-    source: "European Banking Authority"
-    tier: "1A"
-    url: "https://www.eba.europa.eu/regulation-and-policy/supervisory-convergence/guidelines-on-common-procedures-and-methodologies-for-srep"
-    type: html
-    notes: "EBA SREP guidelines — payment risk data requirements, regulatory reporting integration"
-
-  - id: g16-D2
-    label: "Federal Reserve — FR 2052a: Complex Institution Liquidity Monitoring Report"
-    source: "Federal Reserve"
-    tier: "1A"
-    url: "https://www.federalreserve.gov/apps/reportforms/reportdetail.aspx?sOoYJ+5BzDal8cbqnRxZRg=="
-    type: html
-    notes: "FR 2052a liquidity reporting — intraday cash flow data, payment system obligations"
-
-  - id: g16-D3
-    label: "BIS BCBS — Principles for Effective Risk Data Aggregation and Risk Reporting (d239)"
-    source: "Bank for International Settlements"
-    tier: "1A"
-    url: "https://www.bis.org/publ/bcbs239.pdf"
+  - id: g16-002
+    label: "World Bank — The Little Data Book on Financial Inclusion 2025"
+    source: "World Bank"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf"
     type: pdf
-    notes: "BCBS 239 — data architecture, aggregation accuracy, reporting frequency for G-SIBs"
+    expected_title: "Little Data Book on Financial Inclusion"
+    effective_date: "2025"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G08]
+    notes: "Country one-pagers of Findex 2025 indicators (incl. SG, AE, SA, IN) — digital payment usage benchmarks"
 
-  # ── Tier 1B — Payment Statistics and Benchmarking ────────────────────
+  # ── Tier 1B — Payment statistics (BIS / CPMI) ────────────────────────
 
-  - id: g16-D4
-    label: "Federal Reserve — Federal Reserve Payments Study (FRPS) 2024"
-    source: "Federal Reserve"
+  - id: g16-003
+    label: "BIS Data Portal — CPMI Red Book: retail payments, currency and related indicators"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: statistics
     tier: "1B"
-    url: "https://www.federalreserve.gov/paymentsystems/fr-payments-study.htm"
+    url: "https://data.bis.org/topics/CPMI_CT"
     type: html
-    notes: "FRPS 2024 — ACH, card, check, wire volume and trend data — key US benchmarking source"
+    expected_title: "Retail payments, currency and related indicators"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G02, G12]
+    notes: "Replaces redirected payment_stats.htm: Red Book time series by country incl. fast payments, cards, credit transfers (CSV/SDMX)"
 
-  - id: g16-D5
-    label: "ECB — Payment Statistics (Euro Area Annual Data)"
+  - id: g16-004
+    label: "CPMI — Methodology of the statistics on payments and FMIs in CPMI countries (Red Book statistics)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.bis.org/publications/methodology-statistics-payments-and-financial-market-infrastructures-cpmi-countries-red-book-statistics.pdf"
+    type: pdf
+    expected_title: "Red Book statistics"
+    effective_date: "2017-08"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Definitions and data model behind Red Book series — template for internal payments KPI/statistics taxonomy"
+
+  - id: g16-005
+    label: "CPMI Brief No 12 — Tap a card, pay by phone, but cash still holds its own (Red Book commentary 2026)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.bis.org/publications/202604-commentary-red-book.pdf"
+    type: pdf
+    expected_title: "Tap a card, pay by phone"
+    effective_date: "2026-04-27"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G02]
+    notes: "Latest Red Book commentary on 2024 data: fast payment share of cashless payments (~49% in EMEs), cards, mobile"
+
+  # ── Tier 1B — Regional / national payment statistics ─────────────────
+
+  - id: g16-006
+    label: "ECB — Payments statistics (euro area) portal"
     source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: statistics
     tier: "1B"
     url: "https://www.ecb.europa.eu/stats/payment_statistics/html/index.en.html"
     type: html
-    notes: "ECB annual payment statistics — card transactions, credit transfers, direct debits, fraud"
+    expected_title: "Payments statistics"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Euro area statistics on payment instruments, schemes, terminals and fraud (Regulation ECB/2020/59 reporting)"
 
-  - id: g16-D6
-    label: "BIS — Monitoring of Fast-Payment Systems (Quarterly Data)"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/statistics/payment_stats.htm"
-    type: html
-    notes: "BIS quarterly fast payment statistics — volume, value, adoption by country"
-
-  # ── Tier 1C — Data Governance and Analytics ───────────────────────────
-
-  - id: g16-D7
-    label: "BIS — Central Bank Data Gaps and the Importance of Payment Data"
-    source: "Bank for International Settlements"
-    tier: "1C"
-    url: "https://www.bis.org/publ/bppdf/bispap100a_rh.pdf"
-    type: pdf
-    notes: "BIS IFC paper on data gaps in payment systems — analytics, reporting infrastructure"
-
-  - id: g16-D8
-    label: "IMF — Financial Access Survey (FAS) Annual Data"
-    source: "International Monetary Fund"
-    tier: "1C"
-    url: "https://www.imf.org/en/Publications/financial-access-survey"
-    type: html
-    notes: "IMF FAS annual data — financial infrastructure indicators, ATMs, bank branches, mobile"
-
-  # ── Tier 2 — Analytics and BI Frameworks ──────────────────────────────
-
-  - id: g16-D9
-    label: "ECB — SPACE 2022: Payment Attitudes Study (Full Report)"
+  - id: g16-007
+    label: "ECB — Payments statistics: second half of 2025 (press release)"
     source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: statistics
     tier: "2"
-    url: "https://www.ecb.europa.eu/pub/pdf/other/ecb.spacereport202212~783ffdf46e.en.pdf"
-    type: pdf
-    notes: "ECB SPACE 2022 full report — consumer payment data analytics methodology reference"
-
-  - id: g16-D10
-    label: "World Bank — Payment Systems Data and Indicators"
-    source: "World Bank"
-    tier: "2"
-    url: "https://www.worldbank.org/en/topic/financialsector/brief/payment-systems-and-remittances"
+    url: "https://www.ecb.europa.eu/press/stats/paysec/html/ecb.pis2025h2~23986fb4a6.en.html"
     type: html
-    notes: "World Bank payment systems data overview — cross-country indicators, remittance flows"
+    expected_title: "Payments statistics: second half of 2025"
+    effective_date: "2026"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Latest semi-annual euro-area release: volumes/values by instrument incl. instant credit transfers"
 
-  - id: g16-D11
-    label: "BIS — Big Data and Machine Learning in Central Banking (Working Paper)"
-    source: "Bank for International Settlements"
-    tier: "2"
-    url: "https://www.bis.org/publ/work930.pdf"
+  - id: g16-008
+    label: "EBA/ECB — 2025 Report on payment fraud (EBA/REP/2025/40)"
+    source: "European Banking Authority / European Central Bank"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: report
+    tier: "1B"
+    url: "https://www.ecb.europa.eu/press/intro/publications/pdf/ecb.ebaecb202512.en.pdf"
     type: pdf
-    notes: "BIS working paper on ML/AI for payment monitoring, fraud detection, and forecasting"
+    expected_title: "2025 report on payment fraud"
+    effective_date: "2025-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10, G15]
+    notes: "Analysis of PSD2 fraud-reporting data H1 2022–H2 2024 (EUR 4.2bn 2024; SCA effectiveness, APP scams)"
+
+  - id: g16-009
+    label: "Federal Reserve — Federal Reserve Payments Study (FRPS)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FED
+    jurisdiction: US
+    doc_type: statistics
+    tier: "1B"
+    url: "https://www.federalreserve.gov/paymentsystems/fr-payments-study.htm"
+    type: html
+    expected_title: "Federal Reserve Payments Study"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "FRPS hub: triennial and annual supplement releases on ACH, card, check, alternative payments"
+
+  - id: g16-010
+    label: "Federal Reserve — Initial findings from the 2025 triennial payments study (press release)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FED
+    jurisdiction: US
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/other20260701a.htm"
+    type: html
+    expected_title: "2025 triennial payments study"
+    effective_date: "2026-07-01"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Latest FRPS headline results (2024 data: ~237bn noncash payments; credit outgrowing debit)"
+
+  - id: g16-011
+    label: "Federal Reserve — National Payment Volumes, Top-Line Data (CY 2015–24)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FED
+    jurisdiction: US
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.federalreserve.gov/paymentsystems/frps_cy2015_24_topline.htm"
+    type: html
+    expected_title: "National Payment Volumes, Top-Line Data"
+    effective_date: "2026-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "FRPS 2025 top-line tables by instrument — benchmark series for analytics"
+
+  - id: g16-012
+    label: "RBI — Monthly Payment System Indicators (October 2026)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: statistics
+    tier: "1C"
+    url: "https://www.rbi.org.in/Scripts/TrendsPSIUserView.aspx?Id=59"
+    type: html
+    expected_title: "Pictorial Representation of Trends"
+    effective_date: "2026-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G02]
+    notes: "India digital payments volumes/values (UPI, IMPS, NEFT, cards, acceptance infrastructure); NPCI stats pages are WAF-blocked"
+
+  - id: g16-013
+    label: "IMF — Financial Access Survey (FAS)"
+    source: "International Monetary Fund"
+    regulator: IMF
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://data.imf.org/en/datasets/IMF.STA:FAS"
+    type: html
+    expected_title: "Financial Access Survey"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G08]
+    notes: "Annual supply-side access/usage indicators incl. mobile money and digital payments; imf.org returns 403 here (confirmed via fetch)"
+
+  # ── Tier 1A — Risk data aggregation & regulatory reporting ───────────
+
+  - id: g16-014
+    label: "BCBS — Principles for effective risk data aggregation and risk reporting (BCBS 239)"
+    source: "Bank for International Settlements — Basel Committee on Banking Supervision"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.bis.org/publications/201301-guidelines-principles-effective-risk-data-aggregation-and-risk-reporting.pdf"
+    type: pdf
+    expected_title: "Principles for effective risk data aggregation and risk reporting"
+    effective_date: "2013-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Direct PDF (old bcbs239.pdf now redirects): data governance, architecture, accuracy, timeliness of risk reporting"
+
+  - id: g16-015
+    label: "BCBS — Progress in adopting the Principles for effective risk data aggregation and risk reporting (2023)"
+    source: "Bank for International Settlements — Basel Committee on Banking Supervision"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/202311-implementation-reports-progress-adopting-principles-effective-risk-data-aggregation-and-risk-reporting.pdf"
+    type: pdf
+    expected_title: "Progress in adopting the Principles"
+    effective_date: "2023-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Latest BCBS 239 implementation assessment — common data-governance gaps and supervisory expectations"
+
+  - id: g16-016
+    label: "EBA — Guidelines on fraud reporting under PSD2 (EBA/GL/2018/05, consolidated with GL/2020/01)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.eba.europa.eu/sites/default/files/document_library/Final%20Report%20on%20EBA%20Guidelines%20on%20fraud%20reporting%20-%20Consolidated%20version.pdf"
+    type: pdf
+    expected_title: "FRAUD REPORTING GUIDELINES UNDER PSD2"
+    effective_date: "2020-07-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Replaces dead EBA SREP link: statistical fraud data templates by instrument, channel, SCA/exemption — model for fraud MI"
+
+  - id: g16-017
+    label: "MAS — Notice PSN04 on Submission of Regulatory Returns (amended 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/notices/pso/psn04-notice-on-submission-of-regulatory-returns/psn04---phase-2.pdf"
+    type: pdf
+    expected_title: "NOTICE ON SUBMISSION OF REGULATORY RETURNS"
+    effective_date: "2025-01-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Periodic returns (volumes, values, accounts, float) required from Singapore payment service licensees"
+
+  - id: g16-018
+    label: "CBUAE — Retail Payment Services and Card Schemes Regulation"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1580_VER1.pdf"
+    type: pdf
+    expected_title: "Retail Payment Services and Card Schemes Regulation"
+    effective_date: "2021-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G04, G11]
+    notes: "UAE PSP licensing incl. ongoing reporting, record-keeping and data-localisation obligations to CBUAE"
+
+  # ── Tier 1A/1B — Data standards (ISO 20022, LEI) ─────────────────────
+
+  - id: g16-019
+    label: "CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments (updated report, Feb 2026)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report.pdf"
+    type: pdf
+    expected_title: "Harmonised ISO 20022 data requirements"
+    effective_date: "2026-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05, G07]
+    notes: "Structured address, LEI, purpose/remittance data requirements — the data model enabling payment analytics"
+
+  - id: g16-020
+    label: "GLEIF — The Legal Entity Identifier (LEI)"
+    source: "Global Legal Entity Identifier Foundation"
+    regulator: GLEIF
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.gleif.org/en/organizational-identity/lei-vlei/the-legal-entity-identifier-lei"
+    type: html
+    expected_title: "The Legal Entity Identifier (LEI)"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G07, G10]
+    notes: "LEI structure, reference data and Global LEI System — key for entity resolution in payment data"
+
+  - id: g16-021
+    label: "FSB — Implementation of the Legal Entity Identifier: Progress report (Oct 2024)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.fsb.org/uploads/P211024-2.pdf"
+    type: pdf
+    expected_title: "Implementation of the Legal Entity Identifier"
+    effective_date: "2024-10-21"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G07]
+    notes: "Recommends mandating LEI in ISO 20022 payment messages; status of LEI adoption in payments"
+
+  # ── Tier 2 — Big data, ML/AI and data-sharing ────────────────────────
+
+  - id: g16-022
+    label: "BIS — Big data and machine learning in central banking (Working Paper 930)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/working-paper-930-big-data-and-machine-learning-central-banking.pdf"
+    type: pdf
+    expected_title: "Big data and machine learning in central banking"
+    effective_date: "2021-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Direct PDF (work930.pdf now redirects): central bank use of big data/ML incl. payment data for nowcasting and supervision"
+
+  - id: g16-023
+    label: "IFC — Report No 13: Use of big data sources and applications at central banks"
+    source: "Bank for International Settlements — Irving Fisher Committee"
+    regulator: IFC
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/ifc-report-13-use-big-data-sources-and-applications-central-banks.pdf"
+    type: pdf
+    expected_title: "Use of big data sources and applications at central banks"
+    effective_date: "2021-02"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Replaces dead bispap100a link: survey of big-data platforms, governance and payment/transaction data use at central banks"
+
+  - id: g16-024
+    label: "BIS Annual Economic Report 2024 — Ch. III: Artificial intelligence and the economy: implications for central banks"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/artificial-intelligence-economy-implications-central-banks.pdf"
+    type: pdf
+    expected_title: "Artificial intelligence and the economy"
+    effective_date: "2024-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10, G13]
+    notes: "AI/LLM use cases in payments, fraud detection and data governance; data-sharing and model risk"
+
+  - id: g16-025
+    label: "BIS Innovation Hub — Project Aurora: the power of data, technology and collaboration to combat money laundering"
+    source: "Bank for International Settlements — Innovation Hub"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/project-aurora-power-data-technology-and-collaboration-combat-money-laundering-across-institutions-and-borders.pdf"
+    type: pdf
+    expected_title: "Project Aurora"
+    effective_date: "2023-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Payment-data sharing with privacy-enhancing tech, network analytics and ML across institutions/borders for AML"
+
+  # ── Tier 1C — Data privacy (SG, AE, IN) ──────────────────────────────
+
+  - id: g16-026
+    label: "Singapore — Personal Data Protection Act 2012 (Singapore Statutes Online)"
+    source: "Attorney-General's Chambers, Singapore"
+    regulator: PDPC
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://sso.agc.gov.sg/Act/PDPA2012"
+    type: html
+    expected_title: "Personal Data Protection Act 2012"
+    effective_date: "2014-07-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "Official consolidated PDPA text: consent, purpose limitation, breach notification, data portability"
+
+  - id: g16-027
+    label: "PDPC — PDPA Overview"
+    source: "Personal Data Protection Commission Singapore"
+    regulator: PDPC
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.pdpc.gov.sg/about/the-legislation/pdpa-overview"
+    type: html
+    expected_title: "PDPA Overview"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Regulator overview of PDPA obligations relevant to payment data platforms"
+
+  - id: g16-028
+    label: "UAE Government — Data protection laws (incl. Federal Decree-Law No. 45 of 2021, PDPL)"
+    source: "The Official Portal of the UAE Government (u.ae)"
+    regulator: UAE-GOV
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws"
+    type: html
+    expected_title: "Data protection laws"
+    effective_date: "2022-01-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "Overview of UAE PDPL plus DIFC/ADGM regimes; uaelegislation.gov.ae full text is Cloudflare-blocked here"
+
+  - id: g16-029
+    label: "India — The Digital Personal Data Protection Act, 2023"
+    source: "Ministry of Electronics and Information Technology, Government of India"
+    regulator: MEITY
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+    type: pdf
+    expected_title: "DIGITAL PERSONAL DATA PROTECTION ACT, 2023"
+    effective_date: "2023-08-11"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "India DPDP Act — consent, data fiduciary duties, cross-border transfer; applies to payment data analytics"

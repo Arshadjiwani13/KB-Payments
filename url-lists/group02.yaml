@@ -1,0 +1,693 @@
+group: G02
+group_title: "Faster & Real-Time Payments"
+folder: G02-faster-rtp
+last_reviewed: "2026-12-10"
+documents:
+
+  # ── Tier 0 — Global context: fast payment concepts, design, glossary ──────
+
+  - id: g02-001
+    label: "BIS CPMI — Glossary of terms used in payments and settlement systems"
+    source: "Bank for International Settlements — Committee on Payments and Market Infrastructures"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: glossary
+    tier: "0"
+    url: "https://www.bis.org/committees/cpmi/glossary"
+    type: html
+    expected_title: "CPMI glossary"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G03, G11]
+    notes: "Authoritative CPMI definitions (fast payment, settlement finality, prefunding, proxy) used across all RTP rulebooks"
+
+  - id: g02-002
+    label: "BIS CPMI — Fast payments: Enhancing the speed and availability of retail payments (Nov 2016)"
+    source: "Bank for International Settlements — Committee on Payments and Market Infrastructures"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.bis.org/publications/fast-payments-enhancing-speed-and-availability-retail-payments_1.pdf"
+    type: pdf
+    expected_title: "Enhancing the speed and availability of retail payments"
+    effective_date: "2016-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "Foundational CPMI definition of fast payments, 24x7 availability, settlement models (deferred net vs real-time gross, prefunded) and overlay services"
+
+  - id: g02-003
+    label: "BIS Quarterly Review — Fast payments: design and adoption (March 2024)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.bis.org/publications/fast-payments-design-and-adoption_1.pdf"
+    type: pdf
+    expected_title: "Fast payments: design and adoption"
+    effective_date: "2024-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Cross-country analysis of FPS design features (central bank ownership, proxies, QR, APIs, pricing) that drive adoption — Pix, UPI, PayNow evidence"
+
+  - id: g02-004
+    label: "World Bank — Fast Payment Systems: Preliminary Analysis of Global Developments (FPS Toolkit preview, 2020)"
+    source: "World Bank Group"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://thedocs.worldbank.org/en/doc/449461608572673957-0130022020/original/FPSPreviewReportWBDec17.pdf"
+    type: pdf
+    expected_title: "Preliminary Analysis of Global Developments"
+    effective_date: "2020-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G12]
+    notes: "World Bank FPS Toolkit preview — global survey of fast payment system design, governance, settlement and overlay choices (main toolkit site fastpayments.worldbank.org is Cloudflare-blocked from here)"
+
+  # ── Tier 1A — Primary scheme rules, regulations, operating rules ──────────
+
+  - id: g02-005
+    label: "EU — Regulation (EU) 2024/886 on instant credit transfers in euro (Instant Payments Regulation, incl. Verification of Payee)"
+    source: "European Parliament and Council of the European Union (Official Journal via Publications Office)"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://publications.europa.eu/resource/cellar/d395dbf7-e597-11ee-8b2b-01aa75ed71a1.0006.01/DOC_1"
+    type: pdf
+    expected_title: "as regards instant credit transfers in euro"
+    effective_date: "2024-04-08"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G11]
+    notes: "IPR: mandates SCT Inst reach/send, price parity, 10-second execution, payee-name verification (VoP) and sanctions screening approach; EUR-Lex is WAF-challenged so OJ PDF served from Cellar"
+
+  - id: g02-006
+    label: "EPC — 2025 SEPA Instant Credit Transfer (SCT Inst) Scheme Rulebook v1.2 (EPC004-16)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC004-16%202025%20SCT%20Instant%20Rulebook%20v1.2.pdf"
+    type: pdf
+    expected_title: "SEPA Instant Credit Transfer Scheme Rulebook"
+    effective_date: "2026-09-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "Current SCT Inst rulebook — 10s max execution, 24/7/365, ISO 20022 pacs.008/pacs.002 dataset, R-transactions, structured address deadline"
+
+  - id: g02-007
+    label: "EPC — Verification Of Payee (VOP) Scheme Rulebook v1.1 (EPC218-23, 2026)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-03/EPC218-23%20v1.1%202026%20Verification%20Of%20Payee%20Scheme%20Rulebook_0.pdf"
+    type: pdf
+    expected_title: "Verification Of Payee Scheme Rulebook"
+    effective_date: "2026-09-20"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G09]
+    notes: "EU payee-name check scheme implementing IPR Art. 5c (match/close match/no match); v1.2 (eff. 2027-05-16) and v2.0 (eff. 2027-11-28) already published by EPC"
+
+  - id: g02-008
+    label: "EPC — SEPA Request-To-Pay (SRTP) Scheme Rulebook v4.0 (EPC014-20)"
+    source: "European Payments Council"
+    regulator: EPC
+    jurisdiction: EU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2024-11/EPC014-20%20v4.0%20SEPA%20RTP%20Scheme%20Rulebook.pdf"
+    type: pdf
+    expected_title: "SEPA Request-To-Pay (SRTP) Scheme Rulebook"
+    effective_date: "2025-10-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07, G09]
+    notes: "Request-to-Pay messaging scheme (ISO 20022 pain.013/pain.014 based) — reference model for RtP overlays on instant rails"
+
+  - id: g02-009
+    label: "Federal Reserve Banks — Operating Circular No. 8: Funds Transfers through the FedNow Service (eff. 1 Apr 2026)"
+    source: "Federal Reserve Banks (Federal Reserve Financial Services)"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.frbservices.org/wp-content/uploads/040126-operating-circular-8.pdf"
+    type: pdf
+    expected_title: "Funds Transfers Through the FedNow Service"
+    effective_date: "2026-04-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Legal rulebook for FedNow (with Reg J subpart C) — participation, settlement finality in Fed master accounts, liability; revised OC8 effective 2027-01-04 already published"
+
+  - id: g02-010
+    label: "Federal Reserve — FedNow Service Operating Procedures v3.7 (Oct 2026)"
+    source: "Federal Reserve Financial Services"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.frbservices.org/wp-content/uploads/101326-fednow-service-operating-procedures.pdf"
+    type: pdf
+    expected_title: "FedNow Service Operating Procedures"
+    effective_date: "2026-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10, G14]
+    notes: "Operational detail: ISO 20022 message flows, RFP, liquidity management transfers, fraud controls (transaction limits, negative lists), 24x7x365 ops"
+
+  - id: g02-011
+    label: "The Clearing House — RTP Operating Rules (eff. 1 Nov 2026)"
+    source: "The Clearing House Payments Company L.L.C."
+    regulator: TCH
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.theclearinghouse.org/-/media/New/TCH/Documents/Payment-Systems/RTP/RTP-Operating-Rules-Effective-November-1-2026.pdf"
+    type: pdf
+    expected_title: "RTP Operating Rules"
+    effective_date: "2026-11-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Private-sector US RTP network rules — credit transfers, Request for Payment, On-Behalf-Of payments, return of funds, participant obligations"
+
+  - id: g02-012
+    label: "Banco Central do Brasil — Resolution BCB 1/2020: Pix payment scheme and its Regulation (English)"
+    source: "Banco Central do Brasil"
+    regulator: BCB
+    jurisdiction: BR
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Pix_Regulation/Resolution_BCB_1.pdf"
+    type: pdf
+    expected_title: "Establishes the Pix payment scheme"
+    effective_date: "2020-08-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "Pix scheme regulation (BCB official English translation) — participation, DICT keys, MED refund mechanism, pricing; heavily amended since — Portuguese consolidated text prevails"
+
+  - id: g02-013
+    label: "NPP Australia — Regulations for the New Payments Platform v22.0 (Nov 2024, incl. PayTo Mandated Payments Service)"
+    source: "NPP Australia Limited / Australian Payments Plus"
+    regulator: APPLUS
+    jurisdiction: AU
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.auspayplus.com.au/wp-content/uploads/2024/11/NPP-Regulations-v22.0.pdf"
+    type: pdf
+    expected_title: "Regulations for NEW PAYMENTS PLATFORM"
+    effective_date: "2024-11-20"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G09]
+    notes: "NPP rulebook incl. PayID addressing, Fast Settlement Service via RBA RITS, Part 17 PayTo mandates; now re-issued as 'NPP Product Rules' (v26/27, 2026) which were not reachable"
+
+  - id: g02-014
+    label: "Pay.UK — Faster Payments System Principles v11 (Jan 2026)"
+    source: "Pay.UK"
+    regulator: PAYUK
+    jurisdiction: GB
+    doc_type: overview
+    tier: "1A"
+    url: "https://www.wearepay.uk/wp-content/uploads/2026/02/Pay.UK-Faster-Payments-System-Principles-v-11-Jan-2026.pdf"
+    type: pdf
+    expected_title: "Faster Payments System Principles"
+    effective_date: "2026-01"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G11]
+    notes: "Pay.UK guide to FPS access models, processing, settlement at BoE and rule compliance; wearepay.uk returns 403 (Akamai) to scripts — URL confirmed via search"
+
+  # ── Tier 1B — Supporting operational, technical, fraud & cross-border ─────
+
+  - id: g02-015
+    label: "The Clearing House — RTP Message Specification v5.0 (Oct 2026)"
+    source: "The Clearing House Payments Company L.L.C."
+    regulator: TCH
+    jurisdiction: US
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.theclearinghouse.org/-/media/New/TCH/Documents/Payment-Systems/RTP/RTP-Message-Specification---Version-50.pdf"
+    type: pdf
+    expected_title: "RTP Message Specification"
+    effective_date: "2026-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07]
+    notes: "Full ISO 20022 usage guide for an RTP scheme (pacs.008, pacs.002, pain.013/014 RFP, camt.035/056, remt) — best public RTP ISO 20022 reference"
+
+  - id: g02-016
+    label: "The Clearing House — RTP Risk Management and Fraud Control Requirements Schedule"
+    source: "The Clearing House Payments Company L.L.C."
+    regulator: TCH
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1B"
+    url: "https://www.theclearinghouse.org/-/media/New/TCH/Documents/Payment-Systems/tch-rtp-risk-management-and-fraud-control-requirements-schedule-103017.pdf"
+    type: pdf
+    expected_title: "Risk Management and Fraud Control Requirements"
+    effective_date: "2017-10-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Minimum participant fraud controls for irrevocable instant payments (MFA, monitoring, limits) — concise checklist"
+
+  - id: g02-017
+    label: "The Clearing House — RTP Prefunded Settlement Model and Reconciliation for Funding Participants (2020)"
+    source: "The Clearing House Payments Company L.L.C."
+    regulator: TCH
+    jurisdiction: US
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.theclearinghouse.org/-/media/New/TCH/Documents/Payment-Systems/RTP_Settlement_Model_and_Reconciliation_for_Funding_Participants_November_2020.pdf"
+    type: pdf
+    expected_title: "RTP Prefunded Settlement Model and Reconciliation"
+    effective_date: "2020-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03, G14]
+    notes: "Worked example of a prefunded joint-account settlement model backed by Fedwire funding — liquidity and reconciliation mechanics"
+
+  - id: g02-018
+    label: "Banco Central do Brasil — Resolution BCB 195/2022: Regulation of the Instant Payments System (SPI) and PI Accounts (English)"
+    source: "Banco Central do Brasil"
+    regulator: BCB
+    jurisdiction: BR
+    doc_type: regulation
+    tier: "1B"
+    url: "https://www.bcb.gov.br/content/financialstability/paymentssystem_docs/Res%20BCB%20195.pdf"
+    type: pdf
+    expected_title: "Regulation of the Instant Payments System (SPI)"
+    effective_date: "2022-03-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03, G11]
+    notes: "Pix settlement layer — RTGS in central bank money on PI accounts, 24x7 liquidity transfers with STR, settlement finality"
+
+  - id: g02-019
+    label: "Banco Central do Brasil — Pix DICT Operational Manual v8.5 (Manual Operacional do DICT)"
+    source: "Banco Central do Brasil"
+    regulator: BCB
+    jurisdiction: BR
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/X_ManualOperacionaldoDICT.pdf"
+    type: pdf
+    expected_title: "Manual Operacional do Diretório de Identificadores"
+    effective_date: "2026"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Pix proxy/alias directory (keys: CPF/CNPJ, phone, email, EVP) — registration, portability, anti-fraud marking and lookup rate limits (Portuguese)"
+
+  - id: g02-020
+    label: "Banco Central do Brasil — Manual de Padrões para Iniciação do Pix v2.10 (QR codes, Pix Automático, APIs)"
+    source: "Banco Central do Brasil"
+    regulator: BCB
+    jurisdiction: BR
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/II_ManualdePadroesparaIniciacaodoPix.pdf"
+    type: pdf
+    expected_title: "Manual de Padrões para Iniciação do Pix"
+    effective_date: "2026"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G09, G15]
+    notes: "Pix initiation standards — static/dynamic BR Code QR (EMV), Pix Cobrança (request-to-pay) and recurring Pix Automático (Portuguese)"
+
+  - id: g02-021
+    label: "UK Payment Systems Regulator — Specific Direction 20: FPS APP scam reimbursement requirement (July 2024)"
+    source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: regulation
+    tier: "1B"
+    url: "https://www.psr.org.uk/media/rqrpnb0w/amended-specific-direction-20-july-2024.pdf"
+    type: pdf
+    expected_title: "FPS APP scam reimbursement requirement"
+    effective_date: "2024-10-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Legal basis for mandatory 50:50 sending/receiving PSP reimbursement of APP fraud on Faster Payments — global benchmark for instant-payment fraud liability"
+
+  - id: g02-022
+    label: "UK Payment Systems Regulator — PS25/5 APP scams reimbursement requirement: consolidated policy statement (May 2025)"
+    source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.psr.org.uk/media/rhelv4op/ps25-5-app-scams-reimbursement-consolidated-policy-statement-may-2025.pdf"
+    type: pdf
+    expected_title: "APP scams reimbursement requirement"
+    effective_date: "2025-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Consolidated policy on the FPS/CHAPS reimbursement regime — cap, excess, consumer standard of caution, Pay.UK rules and monitoring"
+
+  - id: g02-023
+    label: "Australian Payments Plus — NPP Payment Initiation Messages: technical guidance v4.0 (2026)"
+    source: "Australian Payments Plus"
+    regulator: APPLUS
+    jurisdiction: AU
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.auspayplus.com.au/wp-content/uploads/2026/03/NPP-payment-initiation-V4.0.pdf"
+    type: pdf
+    expected_title: "NPP Payment Initiation Messages"
+    effective_date: "2026-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G07, G09]
+    notes: "ISO 20022 pain.001/pain.002 initiation into NPP for corporates and third parties — PayID, overlay services, rich remittance"
+
+  - id: g02-024
+    label: "ECB — TARGET Instant Payment Settlement (TIPS) overview"
+    source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.ecb.europa.eu/paym/target/tips/html/index.en.html"
+    type: html
+    expected_title: "What is TIPS?"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Eurosystem 24x7 instant settlement in central bank money (RTGS-linked model, dedicated cash accounts, liquidity from T2) — contrast to prefunded private models"
+
+  - id: g02-025
+    label: "RBI — Beneficiary bank account name look-up facility for RTGS and NEFT (RBI/2024-25/99, Dec 2024)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1B"
+    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT9967BC52F8F55C4ACB81C548E7EA1FC245.PDF"
+    type: pdf
+    expected_title: "beneficiary bank account name look-up facility"
+    effective_date: "2025-04-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03, G10]
+    notes: "India's payee-name verification mandate extended from UPI/IMPS to RTGS/NEFT via NPCI — confirmation-of-payee benchmark (title phrase is on page 1 after the letterhead)"
+
+  - id: g02-026
+    label: "MAS — Guidelines on Shared Responsibility Framework (phishing scams, 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf"
+    type: pdf
+    expected_title: "Guidelines on Shared Responsibility Framework"
+    effective_date: "2024-12-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Singapore loss-allocation waterfall between FIs and telcos for phishing scams — anti-scam duties (cooling-off, real-time alerts, kill switch) applicable to FAST/PayNow"
+
+  - id: g02-027
+    label: "BIS CPMI — Linking fast payment systems across borders: governance and oversight, final report to the G20 (Oct 2024)"
+    source: "Bank for International Settlements — Committee on Payments and Market Infrastructures"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/linking-fast-payment-systems-across-borders-governance-and-oversight-final-report.pdf"
+    type: pdf
+    expected_title: "Linking fast payment systems across borders"
+    effective_date: "2024-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G11]
+    notes: "Considerations for legal set-up, ownership, governance and oversight of FPS interlinking (bilateral vs hub, e.g. UPI–PayNow, Nexus)"
+
+  - id: g02-028
+    label: "BIS Innovation Hub — Project Nexus: Enabling instant cross-border payments, Phase 3 report (July 2024)"
+    source: "Bank for International Settlements — Innovation Hub"
+    regulator: BISIH
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments.pdf"
+    type: pdf
+    expected_title: "Enabling instant cross-border payments"
+    effective_date: "2024-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G07]
+    notes: "Multilateral FPS interlinking blueprint with India, Malaysia, Philippines, Singapore, Thailand — FX provider, settlement access provider, proxy resolution, now run by Nexus Global Payments"
+
+  # ── Tier 1C — Country / regional systems (India, Singapore, Thailand, GCC) ─
+
+  - id: g02-029
+    label: "RBI — Payments Vision 2025 (June 2022)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: framework
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/PAYMENTSVISION2025844D11300C884DC4ACB8E56B7348F4D4.PDF"
+    type: pdf
+    expected_title: "Payments Vision 2025"
+    effective_date: "2022-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G11]
+    notes: "RBI strategy covering UPI/IMPS growth, UPI internationalisation, fraud and grievance redress — policy context for India's RTP rails"
+
+  - id: g02-030
+    label: "NPCI — UPI operating circulars (index page)"
+    source: "National Payments Corporation of India"
+    regulator: NPCI
+    jurisdiction: IN
+    doc_type: rulebook
+    tier: "1C"
+    url: "https://www.npci.org.in/what-we-do/upi/circular"
+    type: html
+    expected_title: "UPI circular"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G10, G14]
+    notes: "Authoritative stream of UPI rule changes (settlement cycles, API usage limits, dispute TATs); npci.org.in returns 403 to scripts — URL confirmed via search"
+
+  - id: g02-031
+    label: "MAS — About PayNow"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.mas.gov.sg/development/e-payments/paynow"
+    type: html
+    expected_title: "PayNow"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "MAS overview of PayNow proxy layer on FAST (mobile/NRIC/UEN/VPA), NFI access and cross-border linkages"
+
+  - id: g02-032
+    label: "ABS — FAST (Fast And Secure Transfers) FAQ (July 2026)"
+    source: "The Association of Banks in Singapore"
+    regulator: ABS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://abs.org.sg/docs/library/fast-faq---23-jul-2026.pdf"
+    type: pdf
+    expected_title: "FAST AND SECURE TRANSFERS"
+    effective_date: "2026-07-23"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Scheme-owner description of Singapore FAST — limits, availability, participants, account types; G3 FAST rulebook itself is not public"
+
+  - id: g02-033
+    label: "MAS & ABS — PayNow Generation 2: Phase 2 Report (Nov 2026)"
+    source: "Monetary Authority of Singapore and The Association of Banks in Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/PayNow-Gen2-Phase-2/PayNow-Gen2-Phase-2-report.pdf"
+    type: pdf
+    expected_title: "PayNow Generation 2"
+    effective_date: "2026-11-18"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G08, G09, G15]
+    notes: "Roadmap for Singapore's next-gen instant payments — P2M scheme rules, request-to-pay, disputes/refunds, scam recovery, governance under new national payments entity"
+
+  - id: g02-034
+    label: "MAS — Launch of Real-time Payments between Singapore and India (PayNow–UPI linkage, Feb 2023)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.mas.gov.sg/news/media-releases/2023/launch-of-real-time-payments-between-singapore-and-india"
+    type: html
+    expected_title: "Launch of Real-time Payments between Singapore and India"
+    effective_date: "2023-02-21"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "MAS/RBI announcement of the PayNow–UPI bilateral FPS link — participants, limits, proxy-based cross-border P2P"
+
+  - id: g02-035
+    label: "ABS / Baker McKenzie — PayNow-PromptPay Linkage White Paper: a playbook for ASEAN"
+    source: "The Association of Banks in Singapore"
+    regulator: ABS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1C"
+    url: "https://abs.org.sg/docs/library/PayNow-PromptPay_Linkage_White_Paper.pdf"
+    type: pdf
+    expected_title: "PayNow-PromptPay Linkage White Paper"
+    effective_date: "2021"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05, G11]
+    notes: "Legal, settlement, FX, AML and dispute design of the world's first bilateral FPS link (Singapore–Thailand) — practical interlinking playbook"
+
+  - id: g02-036
+    label: "Bank of Thailand — PromptPay"
+    source: "Bank of Thailand"
+    regulator: BOT
+    jurisdiction: TH
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/promptpay.html"
+    type: html
+    expected_title: "PromptPay"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "BOT description of PromptPay proxy-based instant transfers (phone/citizen ID/e-wallet), Thai QR and regional linkages"
+
+  - id: g02-037
+    label: "CBUAE — Al Etihad Payments launches Aani instant payments platform (Oct 2023)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.centralbank.ae/media/eccjvuib/al-etihad-payments-launches-aani-a-instant-payments-platform-for-digital-transactions-in-the-uae-en.pdf"
+    type: pdf
+    expected_title: "Al Etihad Payments launches Aani"
+    effective_date: "2023-10-16"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Official launch of UAE Instant Payment Platform (IPP) / Aani under CBUAE FIT programme — proxy (mobile, Emirates ID), QR, request-to-pay; no public IPP rulebook found"
+
+  - id: g02-038
+    label: "Al Etihad Payments — Aani instant payments service page"
+    source: "Al Etihad Payments (CBUAE subsidiary)"
+    regulator: AEP
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://aep.ae/en/services/aani/"
+    type: html
+    expected_title: "Aani | Al Etihad Payments"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01, G15]
+    notes: "Operator page for Aani — features (P2P, P2M, request-to-pay), participating institutions; primary public source for UAE IPP"
+
+  - id: g02-039
+    label: "SAMA Rulebook — Instant Payments Launch (sarie) circular (Feb 2021)"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/en/instant-payments-launch-sarie"
+    type: html
+    expected_title: "Instant Payments Launch (SARIE)"
+    effective_date: "2021-02-17"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "SAMA instruction for sarie instant payments go-live — membership agreement, limits, fee caps, branding; full sarie operating rules not public"
+
+  - id: g02-040
+    label: "Central Bank of Bahrain — Payment & Settlement systems (RTGS, EFTS Fawri+ / Fawri / Fawateer)"
+    source: "Central Bank of Bahrain"
+    regulator: CBB
+    jurisdiction: BH
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.cbb.gov.bh/payment-settlement/"
+    type: html
+    expected_title: "Settlement | CBB"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "CBB description of BENEFIT-operated EFTS incl. Fawri+ 24x7 near-real-time transfers and limits, plus RTGS membership docs"
