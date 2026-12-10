@@ -10,6 +10,7 @@
 
 from __future__ import annotations
 
+import re
 import hashlib
 import threading
 import time
@@ -36,6 +37,17 @@ NETWORK_ERROR = "NETWORK_ERROR"
 ROBOTS = "ROBOTS_DISALLOWED"
 TITLE_MISMATCH = "TITLE_MISMATCH"
 WRONG_TYPE = "EXPECTED_PDF_GOT_HTML"
+
+# Bot-protection pages returned with HTTP 200 (web application firewalls, CDN challenges).
+_BLOCK_PAGE = re.compile(
+    rb"request rejected|the requested url was rejected|access denied|attention required! \| cloudflare|"
+    rb"just a moment\.\.\.|enable javascript and cookies to continue|captcha|bot protection",
+    re.I)
+
+
+def looks_like_block_page(body: bytes) -> bool:
+    """True for a short HTML page whose text is a firewall / bot-challenge notice."""
+    return len(body) < 30_000 and bool(_BLOCK_PAGE.search(body[:30_000]))
 TOO_LARGE = "TOO_LARGE"
 EMPTY = "EMPTY"
 
@@ -212,6 +224,10 @@ class Fetcher:
             res.kind, res.content = "html", r.content
         else:
             res.status, res.error = HTTP_ERROR, f"Unsupported content type '{ctype}'"
+            return res
+
+        if res.kind == "html" and looks_like_block_page(r.content):
+            res.status, res.error = BLOCKED, "Site returned a bot-protection page instead of the document"
             return res
 
         # A "PDF" document that now lands on an HTML page: follow the page's PDF link.
