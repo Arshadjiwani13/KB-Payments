@@ -85,15 +85,16 @@ documents:
     jurisdiction: EU
     doc_type: regulation
     tier: "1A"
-    url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng"
-    type: html
+    url: "https://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: ["https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng"]
+    type: pdf
     expected_title: "digital operational resilience for the financial sector"
     effective_date: "2025-01-17"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: [G11, G14, G18]
-    notes: "DORA full text — ICT risk management, incident reporting, resilience testing (TLPT), ICT third-party and CTPP oversight (EUR-Lex returns a bot challenge from this host)"
+    notes: "DORA full text — ICT risk management, incident reporting, resilience testing (TLPT), ICT third-party and CTPP oversight (EUR-Lex returns a bot challenge from this host); EUR-Lex link replaced by OJ PDF (English) from the Publications Office Cellar"
 
   - id: g13-010
     label: "EBA — Guidelines on the sound management of third-party risk regarding non-ICT services (EBA/GL/2026/09)"

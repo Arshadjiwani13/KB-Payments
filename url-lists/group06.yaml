@@ -335,7 +335,7 @@ documents:
     licence: public
     access: open
     also_in: [G10]
-    notes: "Industry financial-crime control standard for LCs, collections, guarantees and open-account/SCF"
+    notes: "Industry financial-crime control standard for LCs, collections, guarantees and open-account/SCF; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g06-019.pdf"
 
   - id: g06-020
     label: "FATF / Egmont Group — Trade-Based Money Laundering: Trends and Developments (December 2020)"

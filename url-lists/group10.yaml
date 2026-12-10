@@ -33,15 +33,16 @@ documents:
     jurisdiction: GLOBAL
     doc_type: standard
     tier: "1A"
-    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/fatf-recommendations-2012.pdf"
+    url: "https://www.cr.gov.hk/en/compliance/aml_cft/FATF/FATF_Recommendations.pdf"
+    alt_urls: ["https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/fatf-recommendations-2012.pdf"]
     type: pdf
     expected_title: "The FATF Recommendations"
     effective_date: "2025-06"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: [G05]
-    notes: "Consolidated FATF 40 Recommendations with Interpretive Notes; fatf-gafi.org returns 403 here (URL confirmed via Wikipedia citation)"
+    notes: "Consolidated FATF 40 Recommendations with Interpretive Notes; fatf-gafi.org returns 403 here (URL confirmed via Wikipedia citation); Verbatim FATF PDF (Updated October 2025) republished by the Hong Kong Companies Registry; FATF original kept in alt_urls"
 
   - id: g10-003
     label: "FATF — Update to Recommendation 16 on Payment Transparency (June 2025)"
@@ -67,15 +68,16 @@ documents:
     jurisdiction: GLOBAL
     doc_type: framework
     tier: "1A"
-    url: "https://www.fatf-gafi.org/en/publications/Mutualevaluations/Fatf-methodology.html"
-    type: html
+    url: "https://www.cbr.ru/Content/Document/File/198771/Methodology.pdf"
+    alt_urls: ["https://www.fatf-gafi.org/en/publications/Mutualevaluations/Fatf-methodology.html"]
+    type: pdf
     expected_title: "FATF Methodology"
     effective_date: "2022"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: []
-    notes: "Mutual-evaluation methodology (technical compliance + immediate outcomes) used for the 5th round; landing page, 403 here"
+    notes: "Mutual-evaluation methodology (technical compliance + immediate outcomes) used for the 5th round; landing page, 403 here; Full Methodology PDF (last updated June 2026) as republished verbatim by the Bank of Russia; FATF landing page kept in alt_urls"
 
   # ── Tier 1A — Sanctions screening ────────────────────────────────────
 
@@ -215,7 +217,7 @@ documents:
     licence: public
     access: open
     also_in: [G05]
-    notes: "Industry principles for correspondent banking due diligence, nested relationships and ongoing monitoring"
+    notes: "Industry principles for correspondent banking due diligence, nested relationships and ongoing monitoring; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-012.pdf"
 
   - id: g10-013
     label: "Wolfsberg Group — Payment Transparency Standards (2023)"
@@ -232,7 +234,7 @@ documents:
     licence: public
     access: open
     also_in: [G05, G09]
-    notes: "Standards for complete originator/beneficiary data in payment messages, ISO 20022 usage and screening across the payment chain"
+    notes: "Standards for complete originator/beneficiary data in payment messages, ISO 20022 usage and screening across the payment chain; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-013.pdf"
 
   - id: g10-014
     label: "Wolfsberg Group — Payment Transparency Roles and Responsibilities (2024)"
@@ -249,7 +251,7 @@ documents:
     licence: public
     access: open
     also_in: [G05]
-    notes: "Clarifies duties of ordering, intermediary and beneficiary FIs (incl. non-bank PSPs) under the Payment Transparency Standards"
+    notes: "Clarifies duties of ordering, intermediary and beneficiary FIs (incl. non-bank PSPs) under the Payment Transparency Standards; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-014.pdf"
 
   - id: g10-015
     label: "Wolfsberg Group — Guidance on Sanctions Screening (2019)"
@@ -266,7 +268,7 @@ documents:
     licence: public
     access: open
     also_in: []
-    notes: "Industry guidance on customer and transaction screening design, list management, fuzzy matching, tuning and testing"
+    notes: "Industry guidance on customer and transaction screening design, list management, fuzzy matching, tuning and testing; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-015.pdf"
 
   - id: g10-016
     label: "Wolfsberg Group — Guidance on the Provision of Banking Services to Non-bank Payment Service Providers (2026)"
@@ -283,7 +285,7 @@ documents:
     licence: public
     access: open
     also_in: [G05]
-    notes: "Risk-based framework for banks serving PSPs/EMIs/MTOs: due diligence, nested flows, de-risking avoidance"
+    notes: "Risk-based framework for banks serving PSPs/EMIs/MTOs: due diligence, nested flows, de-risking avoidance; robots.txt on db.wolfsberg-group.org disallows bots — PDF fetched on request via WebFetch and saved as knowledge-base/_manual/g10-016.pdf"
 
   # ── Tier 1B — APP fraud / scam liability ─────────────────────────────
 
@@ -468,15 +470,16 @@ documents:
     jurisdiction: EU
     doc_type: regulation
     tier: "1A"
-    url: "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng"
-    type: html
+    url: "https://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: ["https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng"]
+    type: pdf
     expected_title: "Regulation (EU) 2024/1624"
     effective_date: "2027-07-10"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: []
-    notes: "Directly applicable EU AML rulebook (applies from July 2027) covering PSPs/EMIs/CASPs; EUR-Lex returns 202 bot challenge here"
+    notes: "Directly applicable EU AML rulebook (applies from July 2027) covering PSPs/EMIs/CASPs; EUR-Lex returns 202 bot challenge here; EUR-Lex link replaced by OJ PDF (English) from the Publications Office Cellar"
 
   - id: g10-028
     label: "EU — Directive (EU) 2018/1673 on combating money laundering by criminal law (6AMLD)"
@@ -485,15 +488,16 @@ documents:
     jurisdiction: EU
     doc_type: regulation
     tier: "1B"
-    url: "https://eur-lex.europa.eu/eli/dir/2018/1673/oj/eng"
-    type: html
+    url: "https://publications.europa.eu/resource/cellar/b925b9e5-e611-11e8-b690-01aa75ed71a1.0006.01/DOC_1"
+    alt_urls: ["https://eur-lex.europa.eu/eli/dir/2018/1673/oj/eng"]
+    type: pdf
     expected_title: "Directive (EU) 2018/1673"
     effective_date: "2020-12-03"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: []
-    notes: "Harmonised ML offence, 22 predicate offences, corporate liability and penalties; EUR-Lex returns 202 bot challenge here"
+    notes: "Harmonised ML offence, 22 predicate offences, corporate liability and penalties; EUR-Lex returns 202 bot challenge here; EUR-Lex link replaced by OJ PDF (English) from the Publications Office Cellar"
 
   - id: g10-029
     label: "AMLA — Final Report: Guidelines on Ongoing Monitoring of a Business Relationship under Art. 26(5) AMLR (Nov 2026)"

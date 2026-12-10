@@ -522,12 +522,13 @@ documents:
     jurisdiction: GLOBAL
     doc_type: guideline
     tier: "1A"
-    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Guidance-RBA-Virtual-Assets-2021.pdf"
+    url: "https://www.onpcsb.ro/2022/01042022/Updated-Guidance-VA-VASP.pdf"
+    alt_urls: ["https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Guidance-RBA-Virtual-Assets-2021.pdf"]
     type: pdf
     expected_title: "Risk-Based Approach to Virtual Assets"
     effective_date: "2021-10"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: [G10]
-    notes: "Core AML/CFT guidance for VASPs and stablecoins incl. Travel Rule; FATF returns 403 (WAF) here"
+    notes: "Core AML/CFT guidance for VASPs and stablecoins incl. Travel Rule; FATF returns 403 (WAF) here; Verbatim FATF October 2021 PDF republished by Romania's FIU (ONPCSB); FATF original kept in alt_urls"

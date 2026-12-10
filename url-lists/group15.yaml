@@ -191,15 +191,16 @@ documents:
     jurisdiction: GLOBAL
     doc_type: framework
     tier: "1A"
-    url: "https://www.oecd.org/en/publications/g20-oecd-high-level-principles-on-financial-consumer-protection-2022_48cc3df0-en.html"
-    type: html
+    url: "https://legalinstruments.oecd.org/public/doc/282/282.en.pdf"
+    alt_urls: ["https://www.oecd.org/en/publications/g20-oecd-high-level-principles-on-financial-consumer-protection-2022_48cc3df0-en.html"]
+    type: pdf
     expected_title: "High-Level Principles on Financial Consumer Protection"
     effective_date: "2022-12"
     status: in-force
     licence: public
-    access: blocked
+    access: open
     also_in: [G10, G17]
-    notes: "Updated global FCP principles incl. digitalisation, scams, access and inclusion; oecd.org returns Cloudflare 403 here"
+    notes: "Updated global FCP principles incl. digitalisation, scams, access and inclusion; oecd.org returns Cloudflare 403 here; Text taken from the official OECD Legal Instrument PDF (OECD/LEGAL/0394, revised 12 Dec 2022, contains the full updated Principles); publication page kept in alt_urls"
 
   - id: g15-018
     label: "World Bank — Good Practices for Financial Consumer Protection (2017 edition)"

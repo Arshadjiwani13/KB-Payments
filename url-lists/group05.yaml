@@ -339,22 +339,6 @@ documents:
     access: open
     also_in: [G02]
     notes: "Singapore-based operator taking Nexus to live implementation (handed over from BIS)"
-  - id: g05-027
-    label: "FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (incl. revised R16, 2025)"
-    source: "Financial Action Task Force"
-    regulator: FATF
-    jurisdiction: GLOBAL
-    doc_type: standard
-    tier: "1A"
-    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/FATF%20Recommendations%202012.pdf"
-    type: pdf
-    expected_title: "The FATF Recommendations"
-    effective_date: "2025-06"
-    status: in-force
-    licence: public
-    access: blocked
-    also_in: [G07]
-    notes: "Recommendation 16 payment transparency (revised June 2025); fatf-gafi.org returns 403 (WAF) from verifier"
   - id: g05-028
     label: "World Bank — Remittance Prices Worldwide (RPW)"
     source: "World Bank"
