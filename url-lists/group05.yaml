@@ -1,143 +1,517 @@
 group: G05
 group_title: "Cross-Border Payments"
 folder: G05-cross-border
-
+last_reviewed: "2026-12-10"
 documents:
-
-  # ── Tier 0 — Global Cross-Border Concepts ──────────────────────────────
-
-  - id: g05-G1
-    label: "Wikipedia — Correspondent Banking"
+  - id: g05-001
+    label: "Wikipedia — Correspondent account (nostro/vostro)"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Correspondent_account"
     type: html
-    notes: "Correspondent banking and nostro/vostro account concept overview"
-
-  - id: g05-G2
-    label: "World Bank — Remittance Prices Worldwide Database"
-    source: "World Bank"
-    tier: "0"
-    url: "https://remittanceprices.worldbank.org/"
-    type: html
-    notes: "World Bank quarterly remittance price monitoring database — G20 5x5 target"
-
-  # ── Tier 1A — FSB G20 Cross-Border Roadmap ────────────────────────────
-
-  - id: g05-D1
-    label: "FSB — Enhancing Cross-Border Payments: Stage 3 Roadmap (Oct 2020)"
+    expected_title: "Correspondent account - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Correspondent banking and nostro/vostro concept overview"
+  - id: g05-002
+    label: "FSB — Enhancing Cross-border Payments: Stage 3 roadmap (Oct 2020)"
     source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1A"
-    url: "https://www.fsb.org/wp-content/uploads/P131020-1.pdf"
+    url: "https://www.fsb.org/uploads/P131020-1.pdf"
     type: pdf
-    notes: "G20 endorsed FSB roadmap — 3-stage plan to improve speed, cost, transparency"
-
-  - id: g05-D2
-    label: "FSB — G20 Roadmap for Enhancing Cross-Border Payments: 2023 Progress Report"
+    expected_title: "Enhancing Cross-border Payments: Stage 3 roadmap"
+    effective_date: "2020-10-13"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "G20-endorsed roadmap; updated redirect target of original link"
+  - id: g05-003
+    label: "FSB — Targets for Addressing the Four Challenges of Cross-Border Payments: Final Report (Oct 2021)"
     source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1A"
-    url: "https://www.fsb.org/2023/10/g20-roadmap-for-enhancing-cross-border-payments-consolidated-progress-report-for-2023/"
-    type: html
-    notes: "FSB annual consolidated progress report on G20 cross-border payment targets"
-
-  - id: g05-D3
-    label: "BIS CPMI — Improving Cross-Border Payments (d193)"
+    url: "https://www.fsb.org/uploads/P131021-2.pdf"
+    type: pdf
+    expected_title: "Targets for Addressing the Four Challenges"
+    effective_date: "2021-10-13"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "G20 quantitative targets for cost, speed, access, transparency by 2027"
+  - id: g05-004
+    label: "FSB — G20 Roadmap: Priority actions for achieving the G20 targets (Feb 2023)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1A"
+    url: "https://www.fsb.org/uploads/P230223.pdf"
+    type: pdf
+    expected_title: "Priority actions for achieving the G20 targets"
+    effective_date: "2023-02-23"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Refocused roadmap: payment system interoperability, legal/regulatory, data frameworks"
+  - id: g05-005
+    label: "FSB — G20 Roadmap for Enhancing Cross-border Payments: Consolidated progress report for 2024"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.fsb.org/uploads/P211024-1.pdf"
+    type: pdf
+    expected_title: "Consolidated progress report for 2024"
+    effective_date: "2024-10-21"
+    status: superseded
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces 404 2022 report and 2023 HTML link; 2024 progress on priority themes"
+  - id: g05-006
+    label: "FSB — Annual Progress Report on Meeting the Targets: 2024 Report on Key Performance Indicators"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.fsb.org/uploads/P211024-3.pdf"
+    type: pdf
+    expected_title: "2024 Report on Key Performance Indicators"
+    effective_date: "2024-10-21"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "KPI baseline/2024 data on cost, speed, access, transparency by segment"
+  - id: g05-007
+    label: "FSB — G20 Roadmap for Enhancing Cross-border Payments: Consolidated progress report for 2025 (incl. KPIs)"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.fsb.org/uploads/P091025-1.pdf"
+    type: pdf
+    expected_title: "Consolidated progress report for 2025"
+    effective_date: "2025-10-09"
+    status: superseded
+    licence: public
+    access: open
+    also_in: []
+    notes: "First report integrating progress and KPI monitoring; finds limited end-user gains"
+  - id: g05-008
+    label: "FSB — G20 Roadmap for Enhancing Cross-border Payments: Consolidated progress report for 2026"
+    source: "Financial Stability Board"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.fsb.org/uploads/P161126.pdf"
+    type: pdf
+    expected_title: "Consolidated progress report for 2026"
+    effective_date: "2026-11-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Latest G20 roadmap progress and KPI status ahead of 2027 target date"
+  - id: g05-009
+    label: "CPMI — Enhancing cross-border payments: building blocks of a global roadmap (Stage 2 report, 2020)"
     source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1A"
-    url: "https://www.bis.org/cpmi/publ/d193.pdf"
+    url: "https://www.bis.org/publications/enhancing-cross-border-payments-building-blocks-global-roadmap.pdf"
     type: pdf
-    notes: "BIS CPMI report on frictions in cross-border payments — correspondent banking analysis"
-
-  # ── Tier 1B — SWIFT and Correspondent Banking ────────────────────────
-
-  - id: g05-D4
-    label: "SWIFT — SWIFT gpi Overview"
+    expected_title: "building blocks of a global roadmap"
+    effective_date: "2020-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Direct PDF (d193 now redirects); the 19 building blocks underlying the G20 roadmap"
+  - id: g05-010
+    label: "CPMI — Building blocks of a global roadmap: technical background report (2020)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/enhancing-cross-border-payments-building-blocks-global-roadmap-technical-background-report.pdf"
+    type: pdf
+    expected_title: "technical background report"
+    effective_date: "2020-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Detailed analysis of frictions (correspondent banking, compliance, FX, liquidity) behind each building block"
+  - id: g05-011
+    label: "CPMI — Correspondent banking: final report (2016)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/correspondent-banking-final-report.pdf"
+    type: pdf
+    expected_title: "Correspondent banking"
+    effective_date: "2016-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Direct PDF; de-risking, KYC utilities, LEI, nostro/vostro decline and recommendations"
+  - id: g05-012
+    label: "CPMI — Facilitating increased adoption of payment versus payment (PvP): final report (2023)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/facilitating-increased-adoption-payment-versus-payment-pvp-final-report.pdf"
+    type: pdf
+    expected_title: "Facilitating increased adoption of PvP"
+    effective_date: "2023-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "FX settlement risk, PvP models and CLS coverage gaps"
+  - id: g05-013
+    label: "CLS Group — CLSSettlement (PvP FX settlement service)"
+    source: "CLS Group"
+    regulator: CLS
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.cls-group.com/products/settlement/clssettlement/"
+    type: html
+    expected_title: "CLSSettlement"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "CLS multilateral PvP FX settlement: currencies, members, settlement cycle"
+  - id: g05-014
+    label: "CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments: updated report (Feb 2026)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report.pdf"
+    type: pdf
+    expected_title: "Harmonised ISO 20022 data requirements"
+    effective_date: "2026-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Latest CPMI harmonised data requirements (structured addresses, LEI, purpose codes) for cross-border ISO 20022"
+  - id: g05-015
+    label: "CPMI Brief No 11 — The future of financial messaging: navigating the ISO 20022 migration journey (Apr 2026)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/cpmi-brief-11-future-financial-messaging-navigating-iso-20022-migration-journey.pdf"
+    type: pdf
+    expected_title: "navigating the ISO 20022 migration journey"
+    effective_date: "2026-04"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Status of ISO 20022 migration across RTGS/CBPR+ and lessons learned"
+  - id: g05-016
+    label: "Swift — Swift gpi (global payments innovation)"
     source: "SWIFT"
+    regulator: SWIFT
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "1B"
     url: "https://www.swift.com/our-solutions/swift-gpi"
     type: html
-    notes: "SWIFT global payments innovation (gpi) — speed, transparency, end-to-end tracking"
-
-  - id: g05-D5
-    label: "SWIFT — SWIFT gpi Rulebook and Standards"
-    source: "SWIFT"
+    expected_title: "Swift gpi"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: []
+    notes: "gpi tracker/UETR and SLA rules for correspondent payments; site returns 403 (WAF) from verifier, exists"
+  - id: g05-017
+    label: "CPMI — Interlinking payment systems and the role of APIs: a framework for cross-border payments (2022)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1B"
-    url: "https://www.swift.com/our-solutions/swift-gpi/about-swift-gpi"
-    type: html
-    notes: "SWIFT gpi scheme rules, UETR, SLA targets and membership requirements"
-
-  - id: g05-D6
-    label: "BIS CPMI — Correspondent Banking (d147)"
+    url: "https://www.bis.org/publications/interlinking-payment-systems-and-role-application-programming-interfaces-framework-cross-border-payments.pdf"
+    type: pdf
+    expected_title: "Interlinking payment systems and the role of application programming interfaces"
+    effective_date: "2022-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Models of payment system interlinking (bilateral, hub-and-spoke, common platform)"
+  - id: g05-018
+    label: "CPMI — Linking fast payment systems across borders: governance and oversight, final report (2024)"
     source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1B"
-    url: "https://www.bis.org/cpmi/publ/d147.pdf"
+    url: "https://www.bis.org/publications/linking-fast-payment-systems-across-borders-governance-and-oversight-final-report.pdf"
     type: pdf
-    notes: "BIS CPMI report on correspondent banking trends — de-risking, access, costs"
-
-  - id: g05-D7
-    label: "BIS CPMI — Interlinking Payment Systems and the Role of APIs (d223)"
+    expected_title: "Linking fast payment systems across borders"
+    effective_date: "2024-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Corrected label for former d223 link; governance/oversight guidance for FPS linkages (e.g., UPI-PayNow, Nexus)"
+  - id: g05-019
+    label: "CPMI — Service level agreements for cross-border payment arrangements (2024)"
     source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1B"
-    url: "https://www.bis.org/cpmi/publ/d223.pdf"
+    url: "https://www.bis.org/publications/service-level-agreements-cross-border-payment-arrangements.pdf"
     type: pdf
-    notes: "CPMI report on FPS interlinking models — Nexus and bilateral approaches"
-
-  # ── Tier 1C — Multi-CBDC and Regional Initiatives ────────────────────
-
-  - id: g05-D8
-    label: "BIS Innovation Hub — Project mBridge: Multi-CBDC Platform"
+    expected_title: "Service level agreements for cross-border payment arrangements"
+    effective_date: "2024-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Recommended SLA features for speed and transparency in cross-border arrangements"
+  - id: g05-020
+    label: "CPMI — Liquidity bridges across central banks for cross-border payments (2022)"
     source: "Bank for International Settlements"
-    tier: "1C"
-    url: "https://www.bis.org/publ/othp50.pdf"
-    type: pdf
-    notes: "BIS mBridge multi-CBDC platform for cross-border payments — feasibility report"
-
-  - id: g05-D9
-    label: "BIS CPMI — Nexus: Interlinking Faster Payment Systems"
-    source: "Bank for International Settlements"
-    tier: "1C"
-    url: "https://www.bis.org/publ/work768.pdf"
-    type: pdf
-    notes: "BIS Nexus blueprint for linking domestic fast payment systems across borders"
-
-  - id: g05-D10
-    label: "CLS Group — CLS Overview and Settlement Services"
-    source: "CLS Group"
-    tier: "1C"
-    url: "https://www.cls-group.com/products/settlement/"
-    type: html
-    notes: "CLS (Continuous Linked Settlement) FX settlement service overview — PvP settlement"
-
-  - id: g05-D11
-    label: "ASEAN — Regional Payment Connectivity (RPC) Overview"
-    source: "ASEAN"
-    tier: "1C"
-    url: "https://asean.org/asean-payment-connectivity/"
-    type: html
-    notes: "ASEAN regional payment connectivity initiative — bilateral FPS linkages"
-
-  # ── Tier 2 — Policy and Research References ───────────────────────────
-
-  - id: g05-D12
-    label: "FSB — 2022 Progress Report: Targets for Cross-Border Payments"
-    source: "Financial Stability Board"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
     tier: "2"
-    url: "https://www.fsb.org/2022/10/2022-progress-report-on-cross-border-payments/"
-    type: html
-    notes: "FSB progress against quantitative targets: speed, cost, transparency, access"
-
-  - id: g05-D13
-    label: "World Bank — The World Bank's Approach to Cross-Border Payments"
-    source: "World Bank"
+    url: "https://www.bis.org/publications/liquidity-bridges-across-central-banks-cross-border-payments.pdf"
+    type: pdf
+    expected_title: "Liquidity bridges across central banks"
+    effective_date: "2022-09"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Central bank liquidity bridges linking RTGS for cross-border settlement"
+  - id: g05-021
+    label: "BIS/CPMI — Exploring multilateral platforms for cross-border payments (2023)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
     tier: "2"
-    url: "https://www.worldbank.org/en/topic/financialsector/brief/remittances"
+    url: "https://www.bis.org/publications/exploring-multilateral-platforms-cross-border-payments.pdf"
+    type: pdf
+    expected_title: "Exploring multilateral platforms for cross-border payments"
+    effective_date: "2023-01"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Analysis of multilateral platforms (e.g., Buna, mBridge) as alternatives to correspondent banking"
+  - id: g05-022
+    label: "BIS Innovation Hub — Nexus: enabling instant cross-border payments (final report, July 2024)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments.pdf"
+    type: pdf
+    expected_title: "Enabling instant cross-border payments"
+    effective_date: "2024-07"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Replaces wrong work768 link; Nexus blueprint with IN/MY/PH/SG/TH central banks"
+  - id: g05-023
+    label: "Nexus Global Payments — Nexus scheme operator"
+    source: "Nexus Global Payments"
+    regulator: NGP
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://nexusglobalpayments.org/"
     type: html
-    notes: "World Bank remittances and cross-border payment development overview"
-
-  - id: g05-D14
-    label: "FATF — Guidance on Payment Transparency (Travel Rule)"
+    expected_title: "Nexus Global Payments"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Singapore-based operator taking Nexus to live implementation (handed over from BIS)"
+  - id: g05-024
+    label: "BIS Innovation Hub — Project mBridge: connecting economies through CBDC (Oct 2022)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/project-mbridge-connecting-economies-through-cbdc.pdf"
+    type: pdf
+    expected_title: "Connecting economies through CBDC"
+    effective_date: "2022-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Replaces wrong othp50 link; multi-CBDC pilot report (HKMA, BOT, PBoC, CBUAE)"
+  - id: g05-025
+    label: "BIS — Project mBridge project page (status and handover)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "2"
+    url: "https://www.bis.org/project/mbridge"
+    type: html
+    expected_title: "Project mBridge"
+    effective_date: "2024-10"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Latest status: MVP 2024, BIS exit and handover to participating central banks incl. CBUAE, SAMA"
+  - id: g05-026
+    label: "BIS Innovation Hub — Project Agorá: a shared programmable platform for wholesale cross-border payments (May 2026)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments.pdf"
+    type: pdf
+    expected_title: "Project Agorá"
+    effective_date: "2026-05-27"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G03, G13]
+    notes: "Tokenised correspondent banking on unified ledger with 7 central banks and 40+ firms"
+  - id: g05-027
+    label: "FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (incl. revised R16, 2025)"
     source: "Financial Action Task Force"
+    regulator: FATF
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/FATF%20Recommendations%202012.pdf"
+    type: pdf
+    expected_title: "The FATF Recommendations"
+    effective_date: "2025-06"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G07]
+    notes: "Recommendation 16 payment transparency (revised June 2025); fatf-gafi.org returns 403 (WAF) from verifier"
+  - id: g05-028
+    label: "World Bank — Remittance Prices Worldwide (RPW)"
+    source: "World Bank"
+    regulator: WB
+    jurisdiction: GLOBAL
+    doc_type: statistics
     tier: "2"
-    url: "https://www.fatf-gafi.org/publications/fatfrecommendations/documents/transparency-r16.html"
+    url: "https://remittanceprices.worldbank.org/"
     type: html
-    notes: "FATF Recommendation 16 — wire transfer transparency requirements"
+    expected_title: "Remittance Prices Worldwide"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: blocked
+    also_in: []
+    notes: "Quarterly remittance cost database (SDG 3% target); Cloudflare 403 from verifier, exists"
+  - id: g05-029
+    label: "MAS — Cross-border Payment Linkages"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.mas.gov.sg/development/e-payments/cross-border-payment-linkages"
+    type: html
+    expected_title: "Cross-border Payment Linkages"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Replaces 404 ASEAN RPC page; Singapore FPS/QR linkages (TH, MY, IN, ID) and ASEAN RPC context"
+  - id: g05-030
+    label: "MAS — Launch of Real-time Payments between Singapore and India (PayNow–UPI, Feb 2023)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
+    tier: "1C"
+    url: "https://www.mas.gov.sg/news/media-releases/2023/launch-of-real-time-payments-between-singapore-and-india"
+    type: html
+    expected_title: "Launch of Real-time Payments between Singapore and India"
+    effective_date: "2023-02-21"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "PayNow–UPI linkage: first FPS link for India; limits, participating banks"
+  - id: g05-031
+    label: "Buna (Arab Regional Payments Clearing and Settlement Organization) — PFMI Disclosure Framework (Apr 2025)"
+    source: "Arab Regional Payments Clearing and Settlement Organization (Arab Monetary Fund)"
+    regulator: BUNA
+    jurisdiction: AE
+    doc_type: report
+    tier: "1C"
+    url: "https://one.buna.co/uploads/media/file_context/0001/01/d18fff856fb219b4cd6b86cf32b7fec3d8456503.pdf"
+    type: pdf
+    expected_title: "PFMI Disclosure Framework"
+    effective_date: "2025-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Arab regional multi-currency RTGS/IPS: legal basis, settlement, PvP, risk management"
+  - id: g05-032
+    label: "Buna — The Organization"
+    source: "Arab Regional Payments Clearing and Settlement Organization (Arab Monetary Fund)"
+    regulator: BUNA
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://one.buna.co/the-organization"
+    type: html
+    expected_title: "Buna | The Organization"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "AMF-owned Abu Dhabi-based regional payment platform overview"

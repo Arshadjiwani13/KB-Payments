@@ -1,159 +1,565 @@
 group: G03
 group_title: "Wholesale & Large-Value Payment Systems (LVPS)"
 folder: G03-wholesale-lvps
-
+last_reviewed: "2026-12-10"
 documents:
-
-  # ── Tier 0 — Global / Foundational RTGS Concepts ───────────────────────
-
-  - id: g03-G1
-    label: "BIS CPMI — Core Principles for Systemically Important Payment Systems (d43)"
-    source: "Bank for International Settlements"
-    tier: "0"
-    url: "https://www.bis.org/cpmi/publ/d43.pdf"
-    type: pdf
-    notes: "BIS CPMI foundational paper — 10 core principles for SIPS, basis for all RTGS oversight"
-
-  - id: g03-G2
-    label: "BIS CPMI — Statistics on Payment, Clearing and Settlement Systems (Red Book)"
-    source: "Bank for International Settlements"
-    tier: "0"
-    url: "https://www.bis.org/statistics/payment_stats.htm"
-    type: html
-    notes: "BIS CPMI annual statistics covering all major LVPS globally"
-
-  - id: g03-G3
-    label: "Wikipedia — Real-Time Gross Settlement"
+  - id: g03-001
+    label: "Wikipedia — Real-time gross settlement"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Real-time_gross_settlement"
     type: html
-    notes: "Global RTGS concept overview — public domain"
-
-  # ── Tier 1A — Primary LVPS Scheme Rules ────────────────────────────────
-
-  - id: g03-D1
-    label: "Federal Reserve — Operating Circular 8: Funds Transfers through Fedwire"
-    source: "Federal Reserve Financial Services"
-    tier: "1A"
-    url: "https://www.frbservices.org/binaries/content/assets/crsocms/resources/rules-regulations/042224-operating-circular-8.pdf"
+    expected_title: "Real-time gross settlement - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Global RTGS concept overview and list of national RTGS systems"
+  - id: g03-002
+    label: "BIS CPSS — Real-time gross settlement systems (1997)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.bis.org/publications/real-time-gross-settlement-systems.pdf"
     type: pdf
-    notes: "Fedwire Funds Service official operating circular — rules governing US LVPS"
-
-  - id: g03-D2
-    label: "Bank of England — CHAPS System Rules"
-    source: "Bank of England"
+    expected_title: "Real-time gross settlement systems"
+    effective_date: "1997-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Foundational CPSS report on RTGS design: settlement, intraday credit, queuing, liquidity"
+  - id: g03-003
+    label: "BIS CPSS — New developments in large-value payment systems (2005)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.bis.org/publications/new-developments-large-value-payment-systems.pdf"
+    type: pdf
+    expected_title: "New developments in large-value payment systems"
+    effective_date: "2005-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces wrong d67 link; LVPS design trends incl. hybrid systems, LSMs, queue management, liquidity"
+  - id: g03-004
+    label: "CPMI-IOSCO — Principles for Financial Market Infrastructures (PFMI, 2012)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: standard
     tier: "1A"
-    url: "https://www.bankofengland.co.uk/payment-and-settlement/chaps/chaps-system-rules"
-    type: html
-    notes: "Official CHAPS scheme rules — UK's sterling same-day RTGS service"
-
-  - id: g03-D3
-    label: "Bank of England — CHAPS Technical Requirements"
-    source: "Bank of England"
+    url: "https://www.bis.org/publications/principles-financial-market-infrastructures.pdf"
+    type: pdf
+    expected_title: "Principles for financial market infrastructures"
+    effective_date: "2012-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G05]
+    notes: "Global standard for systemically important payment systems (RTGS); supersedes 2001 Core Principles"
+  - id: g03-005
+    label: "BCBS — Monitoring tools for intraday liquidity management (bcbs248, 2013)"
+    source: "Bank for International Settlements"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: standard
     tier: "1A"
-    url: "https://www.bankofengland.co.uk/payment-and-settlement/chaps/chaps-technical-requirements"
+    url: "https://www.bis.org/publications/201304-standards-monitoring-tools-intraday-liquidity-management.pdf"
+    type: pdf
+    expected_title: "Monitoring tools for intraday liquidity management"
+    effective_date: "2013-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces wrong d113 link; Basel intraday liquidity monitoring tools for banks using RTGS"
+  - id: g03-006
+    label: "CPMI — Extending and aligning payment system operating hours for cross-border payments: final report (2022)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/extending-and-aligning-payment-system-operating-hours-cross-border-payments-0.pdf"
+    type: pdf
+    expected_title: "Extending and aligning payment system operating hours"
+    effective_date: "2022-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "G20 building block 12: RTGS operating hours, cutoffs, global settlement window"
+  - id: g03-007
+    label: "CPMI — Operational and technical considerations for extending RTGS operating hours: analytical framework (2023)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1B"
+    url: "https://www.bis.org/publications/operational-and-technical-considerations-extending-and-aligning-payment-system-operating-hours-cross-border-payments.pdf"
+    type: pdf
+    expected_title: "Operational and technical considerations for extending"
+    effective_date: "2023-02"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Three-step framework for central banks planning to extend RTGS hours (liquidity, staffing, cutoffs)"
+  - id: g03-008
+    label: "FRBNY Economic Policy Review — An Economic Analysis of Liquidity-Saving Mechanisms (2008)"
+    source: "Federal Reserve Bank of New York"
+    regulator: FRBNY
+    jurisdiction: US
+    doc_type: report
+    tier: "2"
+    url: "https://www.newyorkfed.org/medialibrary/media/research/epr/08v14n2/0809mcan.pdf"
+    type: pdf
+    expected_title: "An Economic Analysis of Liquidity-Saving Mechanisms"
+    effective_date: "2008-09"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces wrong d172 link; core analysis of LSM / queuing / gridlock resolution in RTGS"
+  - id: g03-009
+    label: "BIS Working Paper 1318 — Auction-based liquidity saving mechanisms (2025)"
+    source: "Bank for International Settlements"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/working-paper-1318-auction-based-liquidity-saving-mechanisms.pdf"
+    type: pdf
+    expected_title: "Auction-based liquidity saving mechanisms"
+    effective_date: "2025-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Latest BIS research on novel LSM design for RTGS"
+  - id: g03-010
+    label: "BIS Data Portal — CPMI statistics: financial market infrastructures (Red Book)"
+    source: "Bank for International Settlements"
+    regulator: BIS-CPMI
+    jurisdiction: GLOBAL
+    doc_type: statistics
+    tier: "2"
+    url: "https://data.bis.org/topics/CPMI_FMI"
     type: html
-    notes: "Technical specifications for participation in CHAPS"
-
-  - id: g03-D4
-    label: "ECB — T2 (TARGET2 Successor) Overview"
+    expected_title: "Financial market infrastructures and critical service providers"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Current home of CPMI Red Book statistics incl. RTGS/LVPS volumes and values (old payment_stats URL redirects to generic page)"
+  - id: g03-011
+    label: "Federal Reserve — Operating Circular 6: Funds Transfers through the Fedwire Funds Service (Jan 2026)"
+    source: "Federal Reserve Banks (Federal Reserve Financial Services)"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.frbservices.org/wp-content/uploads/010526-operating-circular-6.pdf"
+    type: pdf
+    expected_title: "Funds Transfers through the Fedwire"
+    effective_date: "2026-01-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces OC8 (which covers FedNow, not Fedwire); binding rules for Fedwire Funds RTGS"
+  - id: g03-012
+    label: "Federal Reserve Board — Federal Reserve Policy on Payment System Risk (amended 2023)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: regulation
+    tier: "1A"
+    url: "https://www.federalreserve.gov/paymentsystems/files/psr_policy.pdf"
+    type: pdf
+    expected_title: "Federal Reserve Policy on Payment System Risk"
+    effective_date: "2023-07-20"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Intraday credit, daylight overdraft caps/fees and collateral policy for Fedwire participants"
+  - id: g03-013
+    label: "Federal Reserve Board — Fedwire Funds Service overview"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.federalreserve.gov/paymentsystems/fedfunds_about.htm"
+    type: html
+    expected_title: "Fedwire Funds Services"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Fedwire Funds Service description: RTGS design, hours, participants"
+  - id: g03-014
+    label: "Federal Reserve Financial Services — Fedwire Funds Service ISO 20022 Implementation Center"
+    source: "Federal Reserve Banks (Federal Reserve Financial Services)"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.frbservices.org/resources/financial-services/wires/fedwire-funds-service-iso-20022-implementation-center/"
+    type: html
+    expected_title: "ISO® 20022 Implementation Center"
+    effective_date: "2025-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Fedwire ISO 20022 migration (go-live July 2025): MyStandards guidelines, readiness, FAQs"
+  - id: g03-015
+    label: "Federal Reserve Financial Services — Fedwire Funds Service PFMI Disclosure (Dec 2025)"
+    source: "Federal Reserve Banks (Federal Reserve Financial Services)"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: report
+    tier: "1B"
+    url: "https://www.frbservices.org/wp-content/uploads/funds-service-disclosure.pdf"
+    type: pdf
+    expected_title: "Fedwire Funds PFMI Disclosure"
+    effective_date: "2025-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Detailed PFMI disclosure: Fedwire legal basis, settlement, liquidity and operational risk"
+  - id: g03-016
+    label: "The Clearing House — CHIPS Rules and Administrative Procedures (June 2026)"
+    source: "The Clearing House Payments Company"
+    regulator: TCH
+    jurisdiction: US
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.theclearinghouse.org/-/media/New/TCH/Documents/Payment-Systems/CHIPS/CHIPS-Rules-and-Administrative-Procedures-June-4-2026.pdf"
+    type: pdf
+    expected_title: "CHIPS® Rules and Administrative Procedures"
+    effective_date: "2026-06-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Current CHIPS rulebook: prefunding, liquidity-saving algorithm, finality, ISO 20022"
+  - id: g03-017
+    label: "The Clearing House — CHIPS Public Disclosure of Legal, Governance, Risk Management and Operating Framework (Oct 2026)"
+    source: "The Clearing House Payments Company"
+    regulator: TCH
+    jurisdiction: US
+    doc_type: report
+    tier: "1B"
+    url: "https://www.theclearinghouse.org/-/media/New/TCH/Documents/Payment-Systems/CHIPS/CHIPS-Public-Disclosure-Oct-2026.pdf"
+    type: pdf
+    expected_title: "CHIPS Public Disclosure of Legal, Governance"
+    effective_date: "2026-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "CHIPS PFMI disclosure: hybrid net settlement with LSM, risk management, operations"
+  - id: g03-018
+    label: "The Clearing House — CHIPS overview"
+    source: "The Clearing House Payments Company"
+    regulator: TCH
+    jurisdiction: US
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.theclearinghouse.org/payment-systems/chips"
+    type: html
+    expected_title: "CHIPS | The Clearing House"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "CHIPS product page: largest private USD large-value system"
+  - id: g03-019
+    label: "Bank of England — CHAPS Reference Manual (June 2026)"
+    source: "Bank of England"
+    regulator: BOE
+    jurisdiction: GB
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.bankofengland.co.uk/-/media/boe/files/payments/chaps/chaps-reference-manual.pdf"
+    type: pdf
+    expected_title: "CHAPS Reference Manual"
+    effective_date: "2026-06-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces dead CHAPS rules/technical pages; CHAPS participation, ISO 20022, settlement rules"
+  - id: g03-020
+    label: "Bank of England — RTGS Rules (V2.2, June 2026)"
+    source: "Bank of England"
+    regulator: BOE
+    jurisdiction: GB
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.bankofengland.co.uk/-/media/boe/files/payments/rtgsrules.pdf"
+    type: pdf
+    expected_title: "RTGS Rules"
+    effective_date: "2026-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Plain-language RTGS account-holder rules for the renewed RTGS (TS3/new core ledger)"
+  - id: g03-021
+    label: "Bank of England — Self-assessment of RTGS and CHAPS against the PFMI (2023, publ. 2024)"
+    source: "Bank of England"
+    regulator: BOE
+    jurisdiction: GB
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bankofengland.co.uk/-/media/boe/files/payments/rtgs-and-chaps-2023-pfmi-self-assessment.pdf"
+    type: pdf
+    expected_title: "Real-Time Gross Settlement and CHAPS services against the Principles"
+    effective_date: "2024-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Comprehensive PFMI self-assessment of UK RTGS/CHAPS: liquidity, settlement, operational risk"
+  - id: g03-022
+    label: "Bank of England — Liquidity Saving Mechanism User Guide (CHAPS, 2021)"
+    source: "Bank of England"
+    regulator: BOE
+    jurisdiction: GB
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.bankofengland.co.uk/-/media/boe/files/payments/liquidity-saving-mechanism-user-guide.pdf"
+    type: pdf
+    expected_title: "Liquidity Saving Mechanism User Guide"
+    effective_date: "2021-02"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Operational guide to the RTGS LSM: queues, offsetting cycles, gridlock resolution"
+  - id: g03-023
+    label: "ECB — What is T2? (TARGET RTGS service)"
     source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: overview
     tier: "1A"
     url: "https://www.ecb.europa.eu/paym/target/t2/html/index.en.html"
     type: html
-    notes: "ECB T2 RTGS system overview — consolidated TARGET2 replacement launched 2023"
-
-  - id: g03-D5
-    label: "The Clearing House — CHIPS System Overview"
-    source: "The Clearing House"
-    tier: "1A"
-    url: "https://www.theclearinghouse.org/payment-systems/chips"
-    type: html
-    notes: "CHIPS (Clearing House Interbank Payments System) — largest private USD LVPS"
-
-  - id: g03-D6
-    label: "Federal Reserve — Fedwire Funds Service Overview"
-    source: "Federal Reserve"
-    tier: "1A"
-    url: "https://www.federalreserve.gov/paymentsystems/fedfunds_about.htm"
-    type: html
-    notes: "Federal Reserve Fedwire Funds Service about page — US RTGS system overview"
-
-  # ── Tier 1B — Liquidity and Settlement Operations ──────────────────────
-
-  - id: g03-D7
-    label: "BIS CPMI — Monitoring Indicators for Intraday Liquidity Management (d113)"
-    source: "Bank for International Settlements"
+    expected_title: "What is T2?"
+    effective_date: "2023-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Eurosystem T2 RTGS + CLM (replaced TARGET2 March 2023), ISO 20022 native"
+  - id: g03-024
+    label: "ECB — TARGET Systems operating schedule"
+    source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: specification
     tier: "1B"
-    url: "https://www.bis.org/cpmi/publ/d113.pdf"
+    url: "https://www.ecb.europa.eu/paym/target/shared/pdf/TARGET_System_operating_schedule.en.pdf"
     type: pdf
-    notes: "BCBS/CPMI guidance on intraday liquidity monitoring — key for RTGS participants"
-
-  - id: g03-D8
-    label: "BIS CPMI — Large-Value Payment Systems in the G10 Countries (d67)"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/cpmi/publ/d67.pdf"
+    expected_title: "TARGET Systems operating schedule"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "T2/T2S/TIPS operational day schedule and cut-off times"
+  - id: g03-025
+    label: "ECB — TARGET Services Annual Report 2025 (June 2026)"
+    source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: report
+    tier: "2"
+    url: "https://www.ecb.europa.eu/press/targetservar/pdf/ecb.targetservar2025.en.pdf"
     type: pdf
-    notes: "BIS CPMI comparative study of LVPS in G10 countries — design, liquidity, risk"
-
-  - id: g03-D9
-    label: "BIS — Liquidity Saving Mechanisms in Collateral Management and Payments (d172)"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/cpmi/publ/d172.pdf"
-    type: pdf
-    notes: "BIS CPMI paper on LSM design in RTGS systems — gridlock, offsetting, queuing"
-
-  - id: g03-D10
-    label: "Bank of England — New RTGS Service: Blueprint"
-    source: "Bank of England"
-    tier: "1B"
-    url: "https://www.bankofengland.co.uk/paper/2017/a-blueprint-for-a-new-rtgs-service-for-the-uk"
-    type: html
-    notes: "Bank of England blueprint for renewed RTGS infrastructure — ISO 20022, resilience, access"
-
-  # ── Tier 1C — Country-Specific LVPS Documents ──────────────────────────
-
-  - id: g03-SG1
-    label: "MAS — MEPS+ (SGD RTGS) Overview"
+    expected_title: "TARGET Services Annual Report 2025"
+    effective_date: "2026-06"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Latest T2/TIPS/T2S/ECMS activity, availability and developments"
+  - id: g03-026
+    label: "MAS — MAS Electronic Payment System (MEPS+)"
     source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: overview
     tier: "1C"
-    url: "https://www.mas.gov.sg/development/payments-infrastructure/meps"
+    url: "https://www.mas.gov.sg/regulation/payments/meps"
     type: html
-    notes: "Singapore MEPS+ RTGS system overview from MAS"
-
-  - id: g03-AU1
-    label: "Reserve Bank of Australia — RITS (RTGS) Information"
-    source: "Reserve Bank of Australia"
+    expected_title: "MAS Electronic Payment System (MEPS+)"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces dead MEPS URL; SGD RTGS hub page with agreements, references and statistics"
+  - id: g03-027
+    label: "MAS — MEPS+ PFMI Disclosure (2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
     tier: "1C"
-    url: "https://www.rba.gov.au/payments-and-infrastructure/rits/"
-    type: html
-    notes: "RBA Reserve Bank Information and Transfer System — Australia's RTGS"
-
-  - id: g03-SA1
-    label: "SAMA — SARIE (Saudi RTGS) Overview"
-    source: "Saudi Central Bank (SAMA)"
-    tier: "1C"
-    url: "https://www.sama.gov.sa/en-US/payment/pages/sariee.aspx"
-    type: html
-    notes: "SARIE — Saudi Arabia's Real-time Interbank Settlement system"
-
-  # ── Tier 2 — Policy and Research References ───────────────────────────
-
-  - id: g03-D11
-    label: "BIS CPMI — Reducing the Risk of Wholesale Payments Fraud (d198)"
-    source: "Bank for International Settlements"
-    tier: "2"
-    url: "https://www.bis.org/cpmi/publ/d198.pdf"
+    url: "https://www.mas.gov.sg/-/media/mas/singapore-financial-centre/why-singapore/meps/references/mepsplus-pfmi-disclosure-2024.pdf"
     type: pdf
-    notes: "CPMI guidance on reducing fraud risk in wholesale/RTGS payment systems"
-
-  - id: g03-D12
-    label: "Federal Reserve — Large-Value Payments Statistics"
-    source: "Federal Reserve"
-    tier: "2"
-    url: "https://www.federalreserve.gov/paymentsystems/psr_data.htm"
+    expected_title: "MEPS+ Principles for Financial Market Infrastructures Disclosure"
+    effective_date: "2024"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "MEPS+ design, intraday liquidity facility, settlement finality and risk management"
+  - id: g03-028
+    label: "MAS — MEPS+ Service Agreement for the provision of an RTGS system (wef 1 Apr 2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: rulebook
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas/singapore-financial-centre/why-singapore/meps/agreements/mepsplus-svc-agreement-clean-wef-01-apr-2026.pdf"
+    type: pdf
+    expected_title: "Electronic Payment and Book-Entry System Service Agreement"
+    effective_date: "2026-04-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Binding MEPS+ participant agreement: operating rules, liquidity, finality"
+  - id: g03-029
+    label: "MAS — MEPS+ Non-Participant STP Fund Transfer pacs.009 Format (Sept 2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: specification
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas/singapore-financial-centre/why-singapore/meps/references/meps-nonparticipant-stp-fund-transfer-pacs009-formatseptember-2026.pdf"
+    type: pdf
+    expected_title: "Non-Participant STP Fund Transfer pacs.009"
+    effective_date: "2026-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "ISO 20022 pacs.009 usage for MEPS+ funds transfers (HVPS-style message spec)"
+  - id: g03-030
+    label: "CBUAE — UAE Funds Transfer System (UAEFTS)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: overview
+    tier: "1C"
+    url: "https://centralbank.ae/en/our-operations/payments-and-settlements/uae-fund-transfer-system-uaefts/"
     type: html
-    notes: "Fed annual data on large-value payment flows through Fedwire and CHIPS"
+    expected_title: "CBUAE | UAEFTS"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "UAE RTGS operated by CBUAE: gross settlement, participants, governance"
+  - id: g03-031
+    label: "CBUAE — Large Value Payment Systems Regulation (Circular 9/2020)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1627_VER1.pdf"
+    type: pdf
+    expected_title: "Large Value Payment Systems Regulation"
+    effective_date: "2021-01-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "UAE licensing/designation of LVPS, settlement finality, PFMI compliance"
+  - id: g03-032
+    label: "SAMA — Rules of Saudi Arabian Riyal Interbank Express (SARIE) Indirect Participation (2021)"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: rulebook
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/en/rules-saudi-arabian-riyal-interbank-express-indirect-participation"
+    type: html
+    expected_title: "Rules of Saudi Arabian Riyal Interbank Express Indirect Participation"
+    effective_date: "2021-12-27"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces dead SARIE page; SAMA rules for indirect participation/settlement agents in SARIE RTGS"
+  - id: g03-033
+    label: "SAMA — Oversight Report on Payment and Settlement Systems in KSA (Issue 1, 2019)"
+    source: "Saudi Central Bank (SAMA)"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: report
+    tier: "1C"
+    url: "https://www.sama.gov.sa/ar-sa/payment/Documents/Payment_Systems_Oversight_Report_AG2020.pdf"
+    type: pdf
+    expected_title: "Oversight Report on Payment and Settlement Systems"
+    effective_date: "2019-09"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "SAMA oversight of SARIE RTGS and other Saudi FMIs; system descriptions and statistics"
+  - id: g03-034
+    label: "RBI — Real Time Gross Settlement (RTGS) System: regulations and directions"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbi.org.in/Scripts/Bs_viewRTGS.aspx?Category=2"
+    type: html
+    expected_title: "Real Time Gross Settlement System"
+    effective_date: "2026-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "RBI RTGS hub listing RTGS System Regulations (latest May 2026 version) and amendments; 24x7 RTGS"
+  - id: g03-035
+    label: "The Peninsula — Qatar Central Bank launches new Real-Time Gross Settlement System (QA-RTGS, Dec 2024)"
+    source: "The Peninsula Qatar"
+    regulator: PENINSULA
+    jurisdiction: QA
+    doc_type: overview
+    tier: "1C"
+    url: "https://thepeninsulaqatar.com/article/16/12/2024/qatar-central-bank-launches-new-real-time-gross-settlement-system"
+    type: html
+    expected_title: "Qatar Central Bank launches new Real-Time Gross Settlement System"
+    effective_date: "2024-12-16"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Secondary source: QCB QA-RTGS launch (qcb.gov.qa fails TLS verification from pipeline)"
