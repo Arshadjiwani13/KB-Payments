@@ -43,4 +43,25 @@ Source list: [`url-lists/group08.yaml`](../../url-lists/group08.yaml) · last re
 | `g08-032` | FATF — Seventh Targeted Update on Implementation of the FATF Standards on Virtual Assets and VASPs (2026) | Financial Action Task Force (copy hosted by FIAU Malta) | GLOBAL | report | 1B | reference | 2026-07 | ⏳ |  |
 | `g08-033` | FATF — Updated Guidance for a Risk-Based Approach to Virtual Assets and VASPs (2021) | Financial Action Task Force | GLOBAL | guideline | 1A | in-force | 2021-10 | ⏳ |  |
 
-_Generated 2026-12-10 12:47 UTC by `python main.py build`._
+## Also relevant — stored in other groups
+
+Each document is stored once; these live in another group but cover this group's topics.
+
+| ID | Document | Stored in | Juris. | Type | Library |
+|---|---|---|---|---|---|
+| `g02-033` | [MAS & ABS — PayNow Generation 2: Phase 2 Report (Nov 2026)](https://www.mas.gov.sg/-/media/PayNow-Gen2-Phase-2/PayNow-Gen2-Phase-2-report.pdf) | G02 | SG | report | 🔗 source link |
+| `g04-008` | [EMVCo — EMV Payment Tokenisation overview](https://www.emvco.com/emv-technologies/payment-tokenisation/) | G04 | GLOBAL | specification | 🔗 source link |
+| `g06-007` | [ICC — eUCP Version 2.1: Supplement to UCP 600 for Electronic Presentation](https://iccwbo.org/wp-content/uploads/sites/3/2022/03/823E_eUCP_FInal.pdf) | G06 | GLOBAL | rulebook | 🔗 source link |
+| `g06-008` | [ICC — eURC Version 1.1: Supplement to URC 522 for Electronic Presentation](https://iccwbo.org/wp-content/uploads/sites/3/2019/06/825E_eURC_Final.pdf) | G06 | GLOBAL | rulebook | 🔗 source link |
+| `g06-009` | [UNCITRAL — Model Law on Electronic Transferable Records (MLETR, 2017) with Explanatory Note](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/mletr_ebook_e.pdf) | G06 | GLOBAL | regulation | 🔗 source link |
+| `g06-013` | [Singapore — Electronic Transactions Act 2010 (as amended 2021 for electronic transferable records)](https://sso.agc.gov.sg/Act/ETA2010) | G06 | SG | regulation | 🔗 source link |
+| `g06-034` | [WEF / Graduate Institute — Trade Finance Digitalization: Scaling Enabling Frameworks (2023)](https://www3.weforum.org/docs/WEF_Trade_Finance_Digitalization_Research_Report_2023.pdf) | G06 | GLOBAL | report | 🔗 source link |
+| `g12-004` | [CPMI & World Bank — Payment aspects of financial inclusion in the fintech era (2020)](https://www.bis.org/publications/payment-aspects-financial-inclusion-fintech-era.pdf) | G12 | GLOBAL | framework | 🔗 source link |
+| `g12-017` | [World Bank — The Global Findex Database 2025: Connectivity and Financial Inclusion in the Digital Economy](https://microdata.worldbank.org/catalog/7860/download/351893) | G12 | GLOBAL | statistics | 🔗 source link |
+| `g13-018` | [CBUAE, SCA, DFSA, FSRA — Guidelines for Financial Institutions adopting Enabling Technologies (2021)](https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_2413_VER1.pdf) | G13 | AE | guideline | 🔗 source link |
+| `g15-010` | [GSMA — Mobile Money API developer portal (specification)](https://developer.mobilemoneyapi.io/) | G15 | GLOBAL | specification | 🔗 source link |
+| `g16-001` | [World Bank — The Global Findex Database 2025](https://www.worldbank.org/en/publication/globalfindex) | G16 | GLOBAL | statistics | 🔗 source link |
+| `g16-002` | [World Bank — The Little Data Book on Financial Inclusion 2025](https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf) | G16 | GLOBAL | statistics | 🔗 source link |
+| `g16-013` | [IMF — Financial Access Survey (FAS)](https://data.imf.org/en/datasets/IMF.STA:FAS) | G16 | GLOBAL | statistics | 🔗 source link |
+
+_Generated 2026-12-10 12:56 UTC by `python main.py build`._

@@ -97,7 +97,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G05, G03]
+    also_in: [G03, G05]
     notes: "mBridge multi-CBDC pilot report (HKMA, BoT, PBoC DCI, CBUAE); replaces wrong link othp50 (Inequality hysteresis)"
   - id: g08-007
     label: "BIS — Project mBridge project page (MVP status, 2024 onward)"
@@ -129,7 +129,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G05, G03]
+    also_in: [G03, G05]
     notes: "Final Agorá report: tokenised reserves and deposits on a unified ledger, atomic cross-border settlement, ISO 20022 integration"
   - id: g08-009
     label: "CPMI — Considerations for the use of stablecoin arrangements in cross-border payments (2023)"
@@ -417,7 +417,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G01, G05]
+    also_in: [G01, G05, G15]
     notes: "Annual global mobile money accounts, volumes, remittances and interoperability statistics"
   - id: g08-027
     label: "BIS FSI Insights No 33 — Fintech and payments: regulating digital payment services and e-money (2021)"

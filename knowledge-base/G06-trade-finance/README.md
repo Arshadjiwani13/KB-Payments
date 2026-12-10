@@ -44,4 +44,4 @@ Source list: [`url-lists/group06.yaml`](../../url-lists/group06.yaml) · last re
 | `g06-033` | WTO — WTO and multilateral partners review progress on supply chain finance initiative (Oct 2026) | World Trade Organization | GLOBAL | overview | 2 | reference | 2026-10-16 | ⏳ |  |
 | `g06-034` | WEF / Graduate Institute — Trade Finance Digitalization: Scaling Enabling Frameworks (2023) | World Economic Forum / Graduate Institute Geneva | GLOBAL | report | 2 | reference | 2023 | ⏳ |  |
 
-_Generated 2026-12-10 12:47 UTC by `python main.py build`._
+_Generated 2026-12-10 12:56 UTC by `python main.py build`._

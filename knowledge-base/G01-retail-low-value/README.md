@@ -4,7 +4,7 @@
 
 **Sub-topics:** individual/bulk/batch booking · mandate lifecycle · PAIN.003 · return codes · EPC scheme rules · future-dated scheduling · SEPA SCT/SDD · NACHA ACH · BACS direct credit/debit · NACH India · BECS Australia · GIRO Singapore
 
-Documents: **35** · available **30** · stale **0** · restricted (link only) **2** · missing **3**  
+Documents: **34** · available **29** · stale **0** · restricted (link only) **2** · missing **3**  
 Source list: [`url-lists/group01.yaml`](../../url-lists/group01.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -42,7 +42,67 @@ Source list: [`url-lists/group01.yaml`](../../url-lists/group01.yaml) · last re
 | `g01-031` | [SAMA — Rules, Procedures and Instructions Regulating Saudi Payment Systems (incl. SARIE Direct Debit Guide)](docs/g01-031-sama-rules-procedures-and-instructions-regulating-saudi-paym.md) | Saudi Central Bank (SAMA) | SA | regulation | 1C | in-force |  | ❌ ROBOTS_DISALLOWED |  |
 | `g01-032` | [BIS CPSS / SAMA — Payment Systems in Saudi Arabia (Red Book, 2003)](docs/g01-032-bis-cpss-sama-payment-systems-in-saudi-arabia-red-book-2003.md) | Bank for International Settlements — Committee on Payment and Settlement Systems | SA | report | 1C | reference | 2003-11 | ✅ | [PDF](originals/g01-032-bis-cpss-sama-payment-systems-in-saudi-arabia-red-book-2003.pdf) |
 | `g01-033` | [World Bank — Global Payment Systems Survey 6th Iteration (GPSS 2021, data tables)](docs/g01-033-world-bank-global-payment-systems-survey-6th-iteration-gpss.md) | World Bank Group | GLOBAL | statistics | 2 | reference | 2023-10 | ✅ | [PDF](originals/g01-033-world-bank-global-payment-systems-survey-6th-iteration-gpss.pdf) |
-| `g01-034` | [Federal Reserve — Federal Reserve Payments Study (FRPS)](docs/g01-034-federal-reserve-federal-reserve-payments-study-frps.md) | Board of Governors of the Federal Reserve System | US | statistics | 2 | reference |  | ✅ |  |
 | `g01-035` | [Payments Canada — Clearing and Settlement Systems from Around the World: A Qualitative Analysis (2016)](docs/g01-035-payments-canada-clearing-and-settlement-systems-from-around.md) | Payments Canada / Bank of Canada | GLOBAL | report | 2 | reference | 2016-06 | ✅ | [PDF](originals/g01-035-payments-canada-clearing-and-settlement-systems-from-around.pdf) |
 
-_Generated 2026-12-10 12:47 UTC by `python main.py build`._
+## Also relevant — stored in other groups
+
+Each document is stored once; these live in another group but cover this group's topics.
+
+| ID | Document | Stored in | Juris. | Type | Library |
+|---|---|---|---|---|---|
+| `g02-002` | [BIS CPMI — Fast payments: Enhancing the speed and availability of retail payments (Nov 2016)](https://www.bis.org/publications/fast-payments-enhancing-speed-and-availability-retail-payments_1.pdf) | G02 | GLOBAL | report | 🔗 source link |
+| `g02-004` | [World Bank — Fast Payment Systems: Preliminary Analysis of Global Developments (FPS Toolkit preview, 2020)](https://thedocs.worldbank.org/en/doc/449461608572673957-0130022020/original/FPSPreviewReportWBDec17.pdf) | G02 | GLOBAL | report | 🔗 source link |
+| `g02-012` | [Banco Central do Brasil — Resolution BCB 1/2020: Pix payment scheme and its Regulation (English)](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Pix_Regulation/Resolution_BCB_1.pdf) | G02 | BR | regulation | 🔗 source link |
+| `g02-029` | [RBI — Payments Vision 2025 (June 2022)](https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/PAYMENTSVISION2025844D11300C884DC4ACB8E56B7348F4D4.PDF) | G02 | IN | framework | 🔗 source link |
+| `g02-031` | [MAS — About PayNow](https://www.mas.gov.sg/development/e-payments/paynow) | G02 | SG | overview | 🔗 source link |
+| `g02-032` | [ABS — FAST (Fast And Secure Transfers) FAQ (July 2026)](https://abs.org.sg/docs/library/fast-faq---23-jul-2026.pdf) | G02 | SG | overview | 🔗 source link |
+| `g02-036` | [Bank of Thailand — PromptPay](https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/promptpay.html) | G02 | TH | overview | 🔗 source link |
+| `g02-037` | [CBUAE — Al Etihad Payments launches Aani instant payments platform (Oct 2023)](https://www.centralbank.ae/media/eccjvuib/al-etihad-payments-launches-aani-a-instant-payments-platform-for-digital-transactions-in-the-uae-en.pdf) | G02 | AE | overview | 🔗 source link |
+| `g02-038` | [Al Etihad Payments — Aani instant payments service page](https://aep.ae/en/services/aani/) | G02 | AE | overview | 🔗 source link |
+| `g03-010` | [BIS Data Portal — CPMI statistics: financial market infrastructures (Red Book)](https://data.bis.org/topics/CPMI_FMI) | G03 | GLOBAL | statistics | 🔗 source link |
+| `g03-031` | [CBUAE — Large Value Payment Systems Regulation (Circular 9/2020)](https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1627_VER1.pdf) | G03 | AE | regulation | 🔗 source link |
+| `g03-033` | [SAMA — Oversight Report on Payment and Settlement Systems in KSA (Issue 1, 2019)](https://www.sama.gov.sa/ar-sa/payment/Documents/Payment_Systems_Oversight_Report_AG2020.pdf) | G03 | SA | report | 🔗 source link |
+| `g04-003` | [BIS CPMI — Non-banks in retail payments (2014)](https://www.bis.org/publications/non-banks-retail-payments.pdf) | G04 | GLOBAL | report | 🔗 source link |
+| `g04-019` | [CBUAE — Retail Payment Services and Card Schemes Regulation (Circular 15/2021)](https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1580_VER1.pdf) | G04 | AE | regulation | 🔗 source link |
+| `g07-007` | [EPC — SEPA Credit Transfer Inter-PSP Implementation Guidelines (EPC115-06, 2025 v1.0)](https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC115-06%20SCT%20Inter-PSP%20IG%202025%20V1.0.pdf) | G07 | EU | specification | 🔗 source link |
+| `g07-008` | [EPC — SEPA Instant Credit Transfer Inter-PSP Implementation Guidelines (EPC122-16, 2025 v1.0)](https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC122-16%20SCT%20Inst%20Inter-PSP%20IG%202025%20V1.0.pdf) | G07 | EU | specification | 🔗 source link |
+| `g07-010` | [EPC — SEPA Credit Transfer Customer-to-PSP Implementation Guidelines (EPC132-08, 2025 v1.0)](https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf) | G07 | EU | specification | 🔗 source link |
+| `g08-018` | [CBUAE — Digital Dirham: a primer on the UAE's central bank digital currency (Policy Paper 1/2025)](https://www.centralbank.ae/media/lczb23l4/cbdc-short-report_july.pdf) | G08 | AE | report | 🔗 source link |
+| `g08-023` | [RBI — Concept Note on Central Bank Digital Currency (e-Rupee) (2022)](https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/CONCEPTNOTEACB531172E0B4DFC9A6E506C2C24FFB6.PDF) | G08 | IN | report | 🔗 source link |
+| `g08-024` | [ECB — Preparation phase of a digital euro: Closing report (2025)](https://www.ecb.europa.eu/euro/digital_euro/progress/shared/pdf/ecb.deprp202510.en.pdf) | G08 | EU | report | 🔗 source link |
+| `g08-025` | [European Commission — Proposal for a Regulation on the establishment of the digital euro (COM(2023) 369)](https://publications.europa.eu/resource/cellar/6f2f669f-1686-11ee-806b-01aa75ed71a1.0001.02/DOC_1) | G08 | EU | regulation | 🔗 source link |
+| `g08-026` | [GSMA — State of the Industry Report on Mobile Money 2026](https://www.gsma.com/sotir/wp-content/plugins/plugin_gsma_sotir/reports/The-State-of-the-Industry-Report-2026_English.pdf) | G08 | GLOBAL | statistics | 🔗 source link |
+| `g08-027` | [BIS FSI Insights No 33 — Fintech and payments: regulating digital payment services and e-money (2021)](https://www.bis.org/publications/fsi-insight-33-fintech-and-payments-regulating-digital-payment-services-and-e-money.pdf) | G08 | GLOBAL | report | 🔗 source link |
+| `g08-028` | [MAS — Singapore Quick Response Code (SGQR)](https://www.mas.gov.sg/development/e-payments/sgqr) | G08 | SG | overview | 🔗 source link |
+| `g08-029` | [MAS — Interoperable QR Payments in Singapore: Proof of Concept Report (SGQR+)](https://www.mas.gov.sg/-/media/mas-media-library/development/e-payments/sgqr/interoperable-qr-payments-in-singapore---poc-report.pdf) | G08 | SG | report | 🔗 source link |
+| `g08-030` | [EMVCo — EMV QR Codes overview (merchant- and consumer-presented)](https://www.emvco.com/emv-technologies/qr-codes/) | G08 | GLOBAL | standard | 🔗 source link |
+| `g09-005` | [EU — Directive (EU) 2015/2366 on payment services (PSD2)](https://publications.europa.eu/resource/cellar/dd85ef2e-a953-11e5-b528-01aa75ed71a1.0006.01/DOC_1) | G09 | EU | regulation | 🔗 source link |
+| `g09-008` | [Council of the EU — PSD3 final compromise text (ST 8222/26, Apr 2026)](https://data.consilium.europa.eu/doc/document/ST-8222-2026-INIT/en/pdf) | G09 | EU | regulation | 🔗 source link |
+| `g09-009` | [Council of the EU — Payment Services Regulation (PSR) final compromise text (ST 8221/26, Apr 2026)](https://data.consilium.europa.eu/doc/document/ST-8221-2026-INIT/en/pdf) | G09 | EU | regulation | 🔗 source link |
+| `g11-002` | [BIS CPMI — CPMI Glossary](https://www.bis.org/committees/cpmi/glossary) | G11 | GLOBAL | glossary | 🔗 source link |
+| `g12-003` | [CPMI & World Bank — Payment aspects of financial inclusion (PAFI, 2016)](https://www.bis.org/publications/payment-aspects-financial-inclusion.pdf) | G12 | GLOBAL | framework | 🔗 source link |
+| `g12-004` | [CPMI & World Bank — Payment aspects of financial inclusion in the fintech era (2020)](https://www.bis.org/publications/payment-aspects-financial-inclusion-fintech-era.pdf) | G12 | GLOBAL | framework | 🔗 source link |
+| `g12-010` | [World Bank — Retail Payments: A Practical Guide for Measuring Retail Payment Costs (2016)](https://documents1.worldbank.org/curated/en/255851482286959215/pdf/IBArchive-16358400-89fb-4430-852e-8d0439961bdc.pdf) | G12 | GLOBAL | guideline | 🔗 source link |
+| `g12-011` | [World Bank — Incentives for Electronic Payment Acceptance (2022)](https://documents1.worldbank.org/curated/en/099835105172221271/pdf/P164770-87f3b9f1-d576-4dc2-b094-940e7944a13a.pdf) | G12 | GLOBAL | guideline | 🔗 source link |
+| `g12-013` | [World Bank — Launching an Acceptance Development Fund (December 2025)](https://documents1.worldbank.org/curated/en/099010526121532739/pdf/P510699-ed2bea77-c875-40ce-9096-b9dbc99fbbb1.pdf) | G12 | GLOBAL | guideline | 🔗 source link |
+| `g12-016` | [World Bank — Digital Connectivity and Financial Inclusion in Arab Countries (Findex 2025 note)](https://thedocs.worldbank.org/en/doc/145df06f1b02813f508616d49c7d37d3-0050012026/original/Findex-Note-Arab-World.pdf) | G12 | GCC | statistics | 🔗 source link |
+| `g12-017` | [World Bank — The Global Findex Database 2025: Connectivity and Financial Inclusion in the Digital Economy](https://microdata.worldbank.org/catalog/7860/download/351893) | G12 | GLOBAL | statistics | 🔗 source link |
+| `g12-023` | [ECB — Occasional Paper 137: The social and private costs of retail payment instruments (2012)](https://www.ecb.europa.eu/pub/pdf/scpops/ecbocp137.pdf) | G12 | EU | report | 🔗 source link |
+| `g12-029` | [World Bank — Balancing cooperation and competition in retail payment systems (2008)](https://documents1.worldbank.org/curated/en/180751468053710688/pdf/IBArchive-73de098a-47f6-48bf-a477-ecd491c57604.pdf) | G12 | GLOBAL | report | 🔗 source link |
+| `g14-007` | [Federal Reserve Banks — Operating Circular 8: Funds Transfers through the FedNow Service (effective Jan 2027)](https://www.frbservices.org/wp-content/uploads/010427-operating-circular-8.pdf) | G14 | US | rulebook | 🔗 source link |
+| `g14-011` | [EPC — Guidance on reason codes for SCT Inst R-transactions (EPC059-18 v7.1, 2026)](https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC059-18%20v7.1%20Guidance%20on%20Reason%20Codes%20for%20SCT%20Inst%20R-transactions.pdf) | G14 | EU | guideline | 🔗 source link |
+| `g14-016` | [CPMI — Developments in retail fast payments and implications for RTGS systems (2021)](https://www.bis.org/publications/developments-retail-fast-payments-and-implications-rtgs-systems.pdf) | G14 | GLOBAL | report | 🔗 source link |
+| `g14-024` | [RBI — Harmonisation of Turn Around Time and customer compensation for failed transactions (2019)](https://rbidocs.rbi.org.in/rdocs/notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF) | G14 | IN | regulation | 🔗 source link |
+| `g15-002` | [ECB — Study on the payment attitudes of consumers in the euro area (SPACE) 2026](https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf) | G15 | EU | report | 🔗 source link |
+| `g15-014` | [ABS — PayNow (Singapore proxy-based real-time transfers)](https://www.abs.org.sg/e-payments/pay-now) | G15 | SG | overview | 🔗 source link |
+| `g15-021` | [ERPB — Proposed follow-up on accessibility to retail payments (ERPB/2024/014)](https://www.ecb.europa.eu/paym/groups/erpb/shared/pdf/22nd-ERPB-meeting/Accessibility_to_retail_payments_proposed_follow_up.pdf) | G15 | EU | report | 🔗 source link |
+| `g15-031` | [Federal Reserve Financial Services — 2026 Findings from the Diary of Consumer Payment Choice](https://www.frbservices.org/wp-content/uploads/2026-diary-consumer-payments-choice.pdf) | G15 | US | statistics | 🔗 source link |
+| `g16-003` | [BIS Data Portal — CPMI Red Book: retail payments, currency and related indicators](https://data.bis.org/topics/CPMI_CT) | G16 | GLOBAL | statistics | 🔗 source link |
+| `g16-005` | [CPMI Brief No 12 — Tap a card, pay by phone, but cash still holds its own (Red Book commentary 2026)](https://www.bis.org/publications/202604-commentary-red-book.pdf) | G16 | GLOBAL | statistics | 🔗 source link |
+| `g16-006` | [ECB — Payments statistics (euro area) portal](https://www.ecb.europa.eu/stats/payment_statistics/html/index.en.html) | G16 | EU | statistics | 🔗 source link |
+| `g16-007` | [ECB — Payments statistics: second half of 2025 (press release)](https://www.ecb.europa.eu/press/stats/paysec/html/ecb.pis2025h2~23986fb4a6.en.html) | G16 | EU | statistics | 🔗 source link |
+| `g16-009` | [Federal Reserve — Federal Reserve Payments Study (FRPS)](https://www.federalreserve.gov/paymentsystems/fr-payments-study.htm) | G16 | US | statistics | 🔗 source link |
+| `g16-010` | [Federal Reserve — Initial findings from the 2025 triennial payments study (press release)](https://www.federalreserve.gov/newsevents/pressreleases/other20260701a.htm) | G16 | US | statistics | 🔗 source link |
+| `g16-012` | [RBI — Monthly Payment System Indicators (October 2026)](https://www.rbi.org.in/Scripts/TrendsPSIUserView.aspx?Id=59) | G16 | IN | statistics | 🔗 source link |
+
+_Generated 2026-12-10 12:56 UTC by `python main.py build`._

@@ -141,6 +141,19 @@ def write_exports(L, groups, manifests, state, cfg) -> None:
                      "missing": f"❌ {st.get('retrieval_status', '')}", "not built": "⏳"}[avail]
             lines.append(f"| `{d.id}` | {link} | {_md_escape(d.source)} | {d.jurisdiction} | {d.doc_type} | "
                          f"{d.tier} | {d.status} | {d.effective_date} | {badge} | {orig_link} |")
+        related = [(om, d) for om in manifests if om.group.id != m.group.id
+                   for d in om.documents if m.group.id in (d.also_in or [])]
+        if related:
+            lines += ["", "## Also relevant — stored in other groups", "",
+                      "Each document is stored once; these live in another group but cover this group's topics.", "",
+                      "| ID | Document | Stored in | Juris. | Type | Library |", "|---|---|---|---|---|---|"]
+            for om, d in related:
+                st = state.get(d.id)
+                md_rel = st.get("md_path", "")
+                title = _md_escape(d.label)
+                link = f"[{title}](../{md_rel})" if md_rel else f"[{title}]({d.url})"
+                lines.append(f"| `{d.id}` | {link} | {om.group.id} | {d.jurisdiction} | {d.doc_type} | "
+                             f"{'✅' if _availability(st) in ('available', 'stale') else '🔗 source link'} |")
         lines += ["", f"_Generated {now} by `python main.py build`._", ""]
         (gdir / "README.md").write_text("\n".join(lines), encoding="utf-8")
 

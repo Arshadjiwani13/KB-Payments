@@ -37,7 +37,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01, G16]
+    also_in: [G01, G12, G16]
     notes: "Latest SPACE edition (Nov 2026, supersedes 2022/2024): cash vs card vs mobile use and preferences at POS and online"
 
   # ── Tier 1A — Strong Customer Authentication ─────────────────────────
@@ -93,41 +93,7 @@ documents:
     also_in: [G10, G13]
     notes: "Replaced the PSD2 security-measures GL; consolidated with EBA/GL/2025/02 (DORA carve-out) — PSP security incl. customer channels"
 
-  - id: g15-006
-    label: "EMVCo — EMV 3-D Secure overview"
-    source: "EMVCo"
-    regulator: EMVCO
-    jurisdiction: GLOBAL
-    doc_type: overview
-    tier: "1B"
-    url: "https://www.emvco.com/emv-technologies/3-d-secure/"
-    type: html
-    expected_title: "EMV 3-D Secure"
-    effective_date: ""
-    status: reference
-    licence: public
-    access: open
-    also_in: [G04, G10]
-    notes: "Card-not-present authentication protocol used to deliver SCA / frictionless flows in e-commerce checkout"
-
   # ── Tier 1B — Corporate channels ─────────────────────────────────────
-
-  - id: g15-007
-    label: "EPC — SEPA Credit Transfer Customer-to-PSP Implementation Guidelines (EPC132-08, 2025 v1.0)"
-    source: "European Payments Council"
-    regulator: EPC
-    jurisdiction: EU
-    doc_type: specification
-    tier: "1B"
-    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2025-10/EPC132-08%20SCT%20C2PSP%20IG%202025%20V1.0.pdf"
-    type: pdf
-    expected_title: "Customer-to-PSP Implementation Guidelines"
-    effective_date: "2025-10-05"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G07]
-    notes: "ISO 20022 pain.001.001.09 / pain.002 usage for corporate-to-bank file channels — reference for C2B integration"
 
   - id: g15-008
     label: "Swift / CGI-MP — Common Global Implementation Market Practice (ISO 20022 corporate-to-bank)"
@@ -182,57 +148,6 @@ documents:
     also_in: [G08, G09]
     notes: "Harmonised API for merchant payments, P2P, bill pay, disbursements and international transfers over mobile money"
 
-  - id: g15-011
-    label: "GSMA — State of the Industry Report on Mobile Money 2026"
-    source: "GSMA"
-    regulator: GSMA
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "2"
-    url: "https://www.gsma.com/sotir/wp-content/plugins/plugin_gsma_sotir/reports/The-State-of-the-Industry-Report-2026_English.pdf"
-    type: pdf
-    expected_title: "State of the Industry Report on Mobile Money"
-    effective_date: "2026-03"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G08, G12]
-    notes: "Global mobile money adoption, usage and channel trends (2025 data, >USD 2tn transacted)"
-
-  - id: g15-012
-    label: "MAS — Singapore Quick Response Code (SGQR)"
-    source: "Monetary Authority of Singapore"
-    regulator: MAS
-    jurisdiction: SG
-    doc_type: overview
-    tier: "1C"
-    url: "https://www.mas.gov.sg/development/e-payments/sgqr"
-    type: html
-    expected_title: "Singapore Quick Response Code"
-    effective_date: ""
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G01, G08]
-    notes: "Singapore's unified EMVCo-based merchant QR label; page links the interoperable QR PoC report"
-
-  - id: g15-013
-    label: "EMVCo — EMV QR Codes (merchant- and consumer-presented specifications)"
-    source: "EMVCo"
-    regulator: EMVCO
-    jurisdiction: GLOBAL
-    doc_type: specification
-    tier: "1A"
-    url: "https://www.emvco.com/emv-technologies/qr-codes/"
-    type: html
-    expected_title: "EMV QR Codes"
-    effective_date: ""
-    status: in-force
-    licence: restricted
-    access: open
-    also_in: [G01, G04, G08]
-    notes: "Landing page for EMV QR Code Specification (MPM/CPM) — basis of SGQR, UAE, Saudi and other national QR standards; spec download requires EMVCo terms"
-
   - id: g15-014
     label: "ABS — PayNow (Singapore proxy-based real-time transfers)"
     source: "The Association of Banks in Singapore"
@@ -266,23 +181,6 @@ documents:
     access: open
     also_in: [G12]
     notes: "Merchant/POS rule: no surcharging consumers for PayNow (incl. SGQR) payments — checkout UX and pricing"
-
-  - id: g15-016
-    label: "CPMI–World Bank — Payment aspects of financial inclusion in the fintech era (2020)"
-    source: "Bank for International Settlements — CPMI / World Bank Group"
-    regulator: CPMI
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "2"
-    url: "https://www.bis.org/publications/payment-aspects-financial-inclusion-fintech-era.pdf"
-    type: pdf
-    expected_title: "Payment aspects of financial inclusion in the fintech era"
-    effective_date: "2020-04"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G08]
-    notes: "Replaces wrong BIS link (d193 = cross-border roadmap): access points, mobile/QR channels, consumer awareness and protection"
 
   # ── Tier 1A/2 — Financial consumer protection (global) ───────────────
 
@@ -374,40 +272,6 @@ documents:
     notes: "Market follow-up on EAA implications for payment terminals, apps and authentication for users with disabilities"
 
   # ── Tier 1C — Regional consumer protection & security (SG, AE, SA, IN) ──
-
-  - id: g15-022
-    label: "MAS — E-Payments User Protection Guidelines (effective 16 Dec 2024)"
-    source: "Monetary Authority of Singapore"
-    regulator: MAS
-    jurisdiction: SG
-    doc_type: guideline
-    tier: "1C"
-    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf"
-    type: pdf
-    expected_title: "E-PAYMENTS USER PROTECTION GUIDELINES"
-    effective_date: "2024-12-16"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G10]
-    notes: "Latest EUPG: transaction notifications, cooling-off, kill switch, liability for unauthorised/erroneous payments"
-
-  - id: g15-023
-    label: "MAS — Guidelines on Shared Responsibility Framework (phishing scams)"
-    source: "Monetary Authority of Singapore"
-    regulator: MAS
-    jurisdiction: SG
-    doc_type: guideline
-    tier: "1C"
-    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf"
-    type: pdf
-    expected_title: "SHARED RESPONSIBILITY FRAMEWORK"
-    effective_date: "2024-12-16"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G10]
-    notes: "FI and telco duties and waterfall loss-sharing for phishing scams; drives anti-scam UX controls"
 
   - id: g15-024
     label: "CBUAE — Consumer Protection Regulation"

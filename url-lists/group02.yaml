@@ -6,23 +6,6 @@ documents:
 
   # ── Tier 0 — Global context: fast payment concepts, design, glossary ──────
 
-  - id: g02-001
-    label: "BIS CPMI — Glossary of terms used in payments and settlement systems"
-    source: "Bank for International Settlements — Committee on Payments and Market Infrastructures"
-    regulator: CPMI
-    jurisdiction: GLOBAL
-    doc_type: glossary
-    tier: "0"
-    url: "https://www.bis.org/committees/cpmi/glossary"
-    type: html
-    expected_title: "CPMI glossary"
-    effective_date: ""
-    status: reference
-    licence: public
-    access: open
-    also_in: [G01, G03, G11]
-    notes: "Authoritative CPMI definitions (fast payment, settlement finality, prefunding, proxy) used across all RTP rulebooks"
-
   - id: g02-002
     label: "BIS CPMI — Fast payments: Enhancing the speed and availability of retail payments (Nov 2016)"
     source: "Bank for International Settlements — Committee on Payments and Market Infrastructures"
@@ -37,7 +20,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G01, G11]
+    also_in: [G01, G11, G14]
     notes: "Foundational CPMI definition of fast payments, 24x7 availability, settlement models (deferred net vs real-time gross, prefunded) and overlay services"
 
   - id: g02-003
@@ -367,23 +350,6 @@ documents:
     also_in: [G10]
     notes: "Legal basis for mandatory 50:50 sending/receiving PSP reimbursement of APP fraud on Faster Payments — global benchmark for instant-payment fraud liability"
 
-  - id: g02-022
-    label: "UK Payment Systems Regulator — PS25/5 APP scams reimbursement requirement: consolidated policy statement (May 2025)"
-    source: "Payment Systems Regulator"
-    regulator: PSR
-    jurisdiction: GB
-    doc_type: guideline
-    tier: "1B"
-    url: "https://www.psr.org.uk/media/rhelv4op/ps25-5-app-scams-reimbursement-consolidated-policy-statement-may-2025.pdf"
-    type: pdf
-    expected_title: "APP scams reimbursement requirement"
-    effective_date: "2025-05"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G10]
-    notes: "Consolidated policy on the FPS/CHAPS reimbursement regime — cap, excess, consumer standard of caution, Pay.UK rules and monitoring"
-
   - id: g02-023
     label: "Australian Payments Plus — NPP Payment Initiation Messages: technical guidance v4.0 (2026)"
     source: "Australian Payments Plus"
@@ -434,57 +400,6 @@ documents:
     access: open
     also_in: [G03, G10]
     notes: "India's payee-name verification mandate extended from UPI/IMPS to RTGS/NEFT via NPCI — confirmation-of-payee benchmark (title phrase is on page 1 after the letterhead)"
-
-  - id: g02-026
-    label: "MAS — Guidelines on Shared Responsibility Framework (phishing scams, 2024)"
-    source: "Monetary Authority of Singapore"
-    regulator: MAS
-    jurisdiction: SG
-    doc_type: guideline
-    tier: "1B"
-    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf"
-    type: pdf
-    expected_title: "Guidelines on Shared Responsibility Framework"
-    effective_date: "2024-12-16"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G10]
-    notes: "Singapore loss-allocation waterfall between FIs and telcos for phishing scams — anti-scam duties (cooling-off, real-time alerts, kill switch) applicable to FAST/PayNow"
-
-  - id: g02-027
-    label: "BIS CPMI — Linking fast payment systems across borders: governance and oversight, final report to the G20 (Oct 2024)"
-    source: "Bank for International Settlements — Committee on Payments and Market Infrastructures"
-    regulator: CPMI
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "1B"
-    url: "https://www.bis.org/publications/linking-fast-payment-systems-across-borders-governance-and-oversight-final-report.pdf"
-    type: pdf
-    expected_title: "Linking fast payment systems across borders"
-    effective_date: "2024-10"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G05, G11]
-    notes: "Considerations for legal set-up, ownership, governance and oversight of FPS interlinking (bilateral vs hub, e.g. UPI–PayNow, Nexus)"
-
-  - id: g02-028
-    label: "BIS Innovation Hub — Project Nexus: Enabling instant cross-border payments, Phase 3 report (July 2024)"
-    source: "Bank for International Settlements — Innovation Hub"
-    regulator: BISIH
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "1B"
-    url: "https://www.bis.org/publications/nexus-enabling-instant-cross-border-payments.pdf"
-    type: pdf
-    expected_title: "Enabling instant cross-border payments"
-    effective_date: "2024-07"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G05, G07]
-    notes: "Multilateral FPS interlinking blueprint with India, Malaysia, Philippines, Singapore, Thailand — FX provider, settlement access provider, proxy resolution, now run by Nexus Global Payments"
 
   # ── Tier 1C — Country / regional systems (India, Singapore, Thailand, GCC) ─
 
@@ -572,23 +487,6 @@ documents:
     access: open
     also_in: [G08, G09, G15]
     notes: "Roadmap for Singapore's next-gen instant payments — P2M scheme rules, request-to-pay, disputes/refunds, scam recovery, governance under new national payments entity"
-
-  - id: g02-034
-    label: "MAS — Launch of Real-time Payments between Singapore and India (PayNow–UPI linkage, Feb 2023)"
-    source: "Monetary Authority of Singapore"
-    regulator: MAS
-    jurisdiction: SG
-    doc_type: overview
-    tier: "1C"
-    url: "https://www.mas.gov.sg/news/media-releases/2023/launch-of-real-time-payments-between-singapore-and-india"
-    type: html
-    expected_title: "Launch of Real-time Payments between Singapore and India"
-    effective_date: "2023-02-21"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G05]
-    notes: "MAS/RBI announcement of the PayNow–UPI bilateral FPS link — participants, limits, proxy-based cross-border P2P"
 
   - id: g02-035
     label: "ABS / Baker McKenzie — PayNow-PromptPay Linkage White Paper: a playbook for ASEAN"

@@ -1,4 +1,4 @@
-# Build report — 2026-12-10 12:47 UTC
+# Build report — 2026-12-10 12:56 UTC
 
 3 document(s) need attention.
 
@@ -12,8 +12,8 @@
 
 | Status | Count |
 |---|---|
-| not built yet | 475 |
-| OK | 30 |
+| not built yet | 424 |
+| OK | 29 |
 | RESTRICTED | 2 |
 | ROBOTS_DISALLOWED | 2 |
 | BLOCKED | 1 |

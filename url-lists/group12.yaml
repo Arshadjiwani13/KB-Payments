@@ -71,7 +71,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01, G08]
+    also_in: [G01, G08, G15]
     notes: "PAFI update on fintech business models, big tech platforms and competition implications"
 
   - id: g12-005
@@ -366,23 +366,6 @@ documents:
     access: open
     also_in: [G04, G10]
     notes: "Latest Reg II biennial data on issuer costs, interchange revenue and issuer/merchant fraud loss split"
-
-  - id: g12-022
-    label: "ECB — Study on the payment attitudes of consumers in the euro area (SPACE) 2026"
-    source: "European Central Bank"
-    regulator: ECB
-    jurisdiction: EU
-    doc_type: statistics
-    tier: "2"
-    url: "https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf"
-    type: pdf
-    expected_title: "Study on the payment attitudes of consumers in the euro area"
-    effective_date: "2026-11"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G01, G15]
-    notes: "Latest SPACE (replaces 2022): cash vs card vs mobile shares at POS and online, consumer preferences"
 
   # ── Tier 2 — Research: cost of payments, interchange, competition ────
   - id: g12-023

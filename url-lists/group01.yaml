@@ -575,23 +575,6 @@ documents:
     also_in: [G03, G05, G11]
     notes: "Latest GPSS data: retail payment systems and instruments (ACH, direct debit) by country incl. GCC, SG, IN"
 
-  - id: g01-034
-    label: "Federal Reserve — Federal Reserve Payments Study (FRPS)"
-    source: "Board of Governors of the Federal Reserve System"
-    regulator: FRB
-    jurisdiction: US
-    doc_type: statistics
-    tier: "2"
-    url: "https://www.federalreserve.gov/paymentsystems/fr-payments-study.htm"
-    type: html
-    expected_title: "Federal Reserve Payments Study"
-    effective_date: ""
-    status: reference
-    licence: public
-    access: open
-    also_in: [G16]
-    notes: "Triennial US non-cash payment volumes incl. ACH credit/debit trends"
-
   - id: g01-035
     label: "Payments Canada — Clearing and Settlement Systems from Around the World: A Qualitative Analysis (2016)"
     source: "Payments Canada / Bank of Canada"

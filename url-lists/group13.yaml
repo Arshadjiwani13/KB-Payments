@@ -42,40 +42,6 @@ documents:
 
   # ── Tier 1A — Cyber and operational resilience standards ───────────────
 
-  - id: g13-003
-    label: "CPMI-IOSCO — Guidance on cyber resilience for financial market infrastructures (2016)"
-    source: "Bank for International Settlements — CPMI and IOSCO"
-    regulator: CPMI
-    jurisdiction: GLOBAL
-    doc_type: guideline
-    tier: "1A"
-    url: "https://www.bis.org/publications/guidance-cyber-resilience-financial-market-infrastructures.pdf"
-    type: pdf
-    expected_title: "Guidance on cyber resilience for financial market infrastructures"
-    effective_date: "2016-06"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G03, G11]
-    notes: "Global cyber resilience baseline for FMIs (RTGS, ACH, IPS) — governance, protection, detection, 2-hour recovery objective"
-
-  - id: g13-004
-    label: "CPMI — Reducing the risk of wholesale payments fraud related to endpoint security (2018)"
-    source: "Bank for International Settlements — CPMI"
-    regulator: CPMI
-    jurisdiction: GLOBAL
-    doc_type: framework
-    tier: "1A"
-    url: "https://www.bis.org/publications/reducing-risk-wholesale-payments-fraud-related-endpoint-security.pdf"
-    type: pdf
-    expected_title: "wholesale payments fraud related to endpoint security"
-    effective_date: "2018-05"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G03, G10]
-    notes: "Seven-element strategy for securing payment system endpoints after the Bangladesh Bank/SWIFT heist"
-
   - id: g13-005
     label: "Swift — Customer Security Programme (CSP) and Customer Security Controls Framework"
     source: "Society for Worldwide Interbank Financial Telecommunication (Swift)"
@@ -90,25 +56,8 @@ documents:
     status: in-force
     licence: public
     access: blocked
-    also_in: [G03, G05, G07]
+    also_in: [G03, G05, G07, G10]
     notes: "Swift CSP/CSCF mandatory and advisory controls with annual attestation — baseline for any Swift-connected payment hub (403 from this host)"
-
-  - id: g13-006
-    label: "BCBS — Principles for operational resilience (2021)"
-    source: "Bank for International Settlements — Basel Committee on Banking Supervision"
-    regulator: BCBS
-    jurisdiction: GLOBAL
-    doc_type: standard
-    tier: "1A"
-    url: "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
-    type: pdf
-    expected_title: "Principles for operational resilience"
-    effective_date: "2021-03"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G11, G14]
-    notes: "Critical operations, impact tolerances, mapping, third-party dependency, ICT incl. cyber — global op-res benchmark"
 
   - id: g13-007
     label: "FSB — Enhancing Third-Party Risk Management and Oversight: a toolkit (2023)"
@@ -424,58 +373,7 @@ documents:
     also_in: [G04]
     notes: "Landing page for PCI PIN Security, PCI HSM, P2PE and new Key Management Operations (KMO) standards — documents require licence click-through"
 
-  - id: g13-025
-    label: "EMVCo — EMV Payment Tokenisation"
-    source: "EMVCo"
-    regulator: EMVCo
-    jurisdiction: GLOBAL
-    doc_type: specification
-    tier: "1A"
-    url: "https://www.emvco.com/emv-technologies/payment-tokenisation/"
-    type: html
-    expected_title: "EMV® Payment Tokenisation"
-    effective_date: ""
-    status: in-force
-    licence: restricted
-    access: open
-    also_in: [G04, G08]
-    notes: "EMV tokenisation framework overview — token service provider, token requestor, domain controls; spec downloads need EMVCo terms"
-
   # ── Tier 1B — APIs and payment-system interlinking ─────────────────────
-
-  - id: g13-026
-    label: "CPMI — Promoting the harmonisation of APIs to enhance cross-border payments: recommendations and toolkit (2024)"
-    source: "Bank for International Settlements — CPMI"
-    regulator: CPMI
-    jurisdiction: GLOBAL
-    doc_type: framework
-    tier: "1B"
-    url: "https://www.bis.org/publications/promoting-harmonisation-application-programming-interfaces-enhance-cross-border-payments-recommendations-and-toolkit.pdf"
-    type: pdf
-    expected_title: "harmonisation of application programming interfaces"
-    effective_date: "2024-10"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G05, G09]
-    notes: "10 CPMI/APEX recommendations for payment APIs — ISO 20022 alignment, security, versioning, developer experience"
-
-  - id: g13-027
-    label: "CPMI — Interlinking payment systems and the role of APIs: a framework for cross-border payments (2022)"
-    source: "Bank for International Settlements — CPMI"
-    regulator: CPMI
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "1B"
-    url: "https://www.bis.org/publications/interlinking-payment-systems-and-role-application-programming-interfaces-framework-cross-border-payments.pdf"
-    type: pdf
-    expected_title: "Interlinking payment systems and the role of application programming interfaces"
-    effective_date: "2022-07"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G05, G09]
-    notes: "Architecture options for linking payment systems (hub vs bilateral, single access point) and how APIs enable them"
 
   # ── Tier 2 — AI and quantum readiness research ─────────────────────────
 

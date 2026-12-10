@@ -301,41 +301,7 @@ documents:
     also_in: [G11]
     notes: "Periodic returns (volumes, values, accounts, float) required from Singapore payment service licensees"
 
-  - id: g16-018
-    label: "CBUAE — Retail Payment Services and Card Schemes Regulation"
-    source: "Central Bank of the UAE"
-    regulator: CBUAE
-    jurisdiction: AE
-    doc_type: regulation
-    tier: "1C"
-    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1580_VER1.pdf"
-    type: pdf
-    expected_title: "Retail Payment Services and Card Schemes Regulation"
-    effective_date: "2021-07"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G01, G04, G11]
-    notes: "UAE PSP licensing incl. ongoing reporting, record-keeping and data-localisation obligations to CBUAE"
-
   # ── Tier 1A/1B — Data standards (ISO 20022, LEI) ─────────────────────
-
-  - id: g16-019
-    label: "CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments (updated report, Feb 2026)"
-    source: "Bank for International Settlements — CPMI"
-    regulator: CPMI
-    jurisdiction: GLOBAL
-    doc_type: standard
-    tier: "1A"
-    url: "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report.pdf"
-    type: pdf
-    expected_title: "Harmonised ISO 20022 data requirements"
-    effective_date: "2026-02"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G05, G07]
-    notes: "Structured address, LEI, purpose/remittance data requirements — the data model enabling payment analytics"
 
   - id: g16-020
     label: "GLEIF — The Legal Entity Identifier (LEI)"
@@ -406,40 +372,6 @@ documents:
     access: open
     also_in: [G13]
     notes: "Replaces dead bispap100a link: survey of big-data platforms, governance and payment/transaction data use at central banks"
-
-  - id: g16-024
-    label: "BIS Annual Economic Report 2024 — Ch. III: Artificial intelligence and the economy: implications for central banks"
-    source: "Bank for International Settlements"
-    regulator: BIS
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "2"
-    url: "https://www.bis.org/publications/artificial-intelligence-economy-implications-central-banks.pdf"
-    type: pdf
-    expected_title: "Artificial intelligence and the economy"
-    effective_date: "2024-06"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G10, G13]
-    notes: "AI/LLM use cases in payments, fraud detection and data governance; data-sharing and model risk"
-
-  - id: g16-025
-    label: "BIS Innovation Hub — Project Aurora: the power of data, technology and collaboration to combat money laundering"
-    source: "Bank for International Settlements — Innovation Hub"
-    regulator: BIS
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "2"
-    url: "https://www.bis.org/publications/project-aurora-power-data-technology-and-collaboration-combat-money-laundering-across-institutions-and-borders.pdf"
-    type: pdf
-    expected_title: "Project Aurora"
-    effective_date: "2023-05"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G10]
-    notes: "Payment-data sharing with privacy-enhancing tech, network analytics and ML across institutions/borders for AML"
 
   # ── Tier 1C — Data privacy (SG, AE, IN) ──────────────────────────────
 

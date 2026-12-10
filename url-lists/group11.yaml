@@ -38,7 +38,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G01]
+    also_in: [G01, G02]
     notes: "Authoritative definitions of payment, clearing and settlement terms (finality, DvP, netting, RTGS, etc.)"
 
   # ── Tier 1A — CPMI-IOSCO standards ───────────────────────────────────
@@ -125,7 +125,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G13]
     notes: "Cyber guidance supplementing PFMI 17: governance, identification, protection, detection, response/recovery (2-hour RTO), testing"
 
   - id: g11-008
@@ -314,7 +314,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G03]
+    also_in: [G03, G14]
     notes: "Fed risk-management expectations for FMIs (Part I, PFMI-based) and intraday credit/daylight overdraft policy (Part II)"
 
   - id: g11-019
@@ -386,23 +386,6 @@ documents:
     access: blocked
     also_in: [G03]
     notes: "Settlement finality and netting protection for MAS-designated systems against insolvency; SSO returned 403/504 for this Act here"
-
-  - id: g11-023
-    label: "CBUAE — Large Value Payment Systems Regulation (Circular 9/2020)"
-    source: "Central Bank of the UAE"
-    regulator: CBUAE
-    jurisdiction: AE
-    doc_type: regulation
-    tier: "1C"
-    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1627_VER1.pdf"
-    type: pdf
-    expected_title: "Large Value Payment Systems Regulation"
-    effective_date: "2021-02-10"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G03]
-    notes: "Licensing, designation and PFMI-based oversight of LVPS in the UAE (bilingual EN/AR)"
 
   - id: g11-024
     label: "CBUAE — Retail Payment Systems Regulation"

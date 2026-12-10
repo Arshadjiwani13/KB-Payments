@@ -4,7 +4,7 @@
 
 **Sub-topics:** interchange · acquiring P&L · processor revenue · scheme fees · network effects · open/closed loop · billing framework · fees lookup · billing tariff · scheme commercial models · issuer economics · four-party model · payment value chain economics
 
-Documents: **29** · available **0** · stale **0** · restricted (link only) **0** · missing **29**  
+Documents: **28** · available **0** · stale **0** · restricted (link only) **0** · missing **28**  
 Source list: [`url-lists/group12.yaml`](../../url-lists/group12.yaml) · last reviewed 2026-12-10
 
 | ID | Document | Publisher | Juris. | Type | Tier | Status | Date | Library | Original |
@@ -30,7 +30,6 @@ Source list: [`url-lists/group12.yaml`](../../url-lists/group12.yaml) · last re
 | `g12-019` | World Bank — Remittance Prices Worldwide main report and annex, Q1 2025 (Issue 53) | World Bank Group | GLOBAL | statistics | 2 | reference | 2025-03 | ⏳ |  |
 | `g12-020` | Federal Reserve — Regulation II average debit card interchange fee by payment card network | Board of Governors of the Federal Reserve System | US | statistics | 2 | reference |  | ⏳ |  |
 | `g12-021` | Federal Reserve — 2023 Interchange Fee Revenue, Covered Issuer Costs and Fraud Losses (Dec 2025) | Board of Governors of the Federal Reserve System | US | statistics | 2 | reference | 2025-12 | ⏳ |  |
-| `g12-022` | ECB — Study on the payment attitudes of consumers in the euro area (SPACE) 2026 | European Central Bank | EU | statistics | 2 | reference | 2026-11 | ⏳ |  |
 | `g12-023` | ECB — Occasional Paper 137: The social and private costs of retail payment instruments (2012) | European Central Bank | EU | report | 2 | reference | 2012-09 | ⏳ |  |
 | `g12-024` | World Bank — Comparative methodology for measuring supply-side domestic payment costs: pilot results (2025) | World Bank Group | GLOBAL | report | 2 | reference | 2025-12 | ⏳ |  |
 | `g12-025` | RBA — Issuer Cost Study (Review of Merchant Card Payment Costs and Surcharging, Aug 2025) | Reserve Bank of Australia | AU | statistics | 2 | reference | 2025-08-19 | ⏳ |  |
@@ -39,4 +38,31 @@ Source list: [`url-lists/group12.yaml`](../../url-lists/group12.yaml) · last re
 | `g12-028` | Weiner & Wright (Kansas City Fed) — Interchange Fees in Various Countries: Developments and Determinants (2005) | Federal Reserve Bank of Kansas City (via New York Fed conference) | GLOBAL | report | 2 | reference | 2005-09 | ⏳ |  |
 | `g12-029` | World Bank — Balancing cooperation and competition in retail payment systems (2008) | World Bank Group | GLOBAL | report | 2 | reference | 2008-11 | ⏳ |  |
 
-_Generated 2026-12-10 12:47 UTC by `python main.py build`._
+## Also relevant — stored in other groups
+
+Each document is stored once; these live in another group but cover this group's topics.
+
+| ID | Document | Stored in | Juris. | Type | Library |
+|---|---|---|---|---|---|
+| `g01-003` | [World Bank — Developing a Comprehensive National Retail Payments Strategy (2012)](../G01-retail-low-value/docs/g01-003-world-bank-developing-a-comprehensive-national-retail-paymen.md) | G01 | GLOBAL | framework | ✅ |
+| `g02-003` | [BIS Quarterly Review — Fast payments: design and adoption (March 2024)](https://www.bis.org/publications/fast-payments-design-and-adoption_1.pdf) | G02 | GLOBAL | report | 🔗 source link |
+| `g02-004` | [World Bank — Fast Payment Systems: Preliminary Analysis of Global Developments (FPS Toolkit preview, 2020)](https://thedocs.worldbank.org/en/doc/449461608572673957-0130022020/original/FPSPreviewReportWBDec17.pdf) | G02 | GLOBAL | report | 🔗 source link |
+| `g04-003` | [BIS CPMI — Non-banks in retail payments (2014)](https://www.bis.org/publications/non-banks-retail-payments.pdf) | G04 | GLOBAL | report | 🔗 source link |
+| `g04-015` | [Visa — Visa USA Interchange Reimbursement Fees (October 2026)](https://usa.visa.com/content/dam/VCOM/download/merchants/visa-usa-interchange-reimbursement-fees.pdf) | G04 | US | rulebook | 🔗 source link |
+| `g04-017` | [EU — Regulation (EU) 2015/751 on interchange fees for card-based payment transactions (IFR)](https://publications.europa.eu/resource/cellar/62bab217-fdf3-11e4-a4c8-01aa75ed71a1.0006.01/DOC_1) | G04 | EU | regulation | 🔗 source link |
+| `g04-018` | [Federal Reserve — Regulation II (Debit Card Interchange Fees and Routing)](https://www.federalreserve.gov/paymentsystems/regii-about.htm) | G04 | US | regulation | 🔗 source link |
+| `g04-022` | [SAMA Rulebook — Use of mada bank cards for buying products through internet](https://rulebook.sama.gov.sa/en/node/4689) | G04 | SA | regulation | 🔗 source link |
+| `g04-031` | [ECB — Card payments in Europe: current landscape and future prospects (2019)](https://www.ecb.europa.eu/pub/pdf/other/ecb.cardpaymentsineu_currentlandscapeandfutureprospects201904~30d4de2fc4.en.pdf) | G04 | EU | report | 🔗 source link |
+| `g04-033` | [BIS — Working Paper 1163: Interchange fees, access pricing and sub-acquirers in payment markets (2024)](https://www.bis.org/publications/working-paper-1163-interchange-fees-access-pricing-and-sub-acquirers-payment-markets.pdf) | G04 | GLOBAL | report | 🔗 source link |
+| `g04-034` | [UK PSR — Market review of card scheme and processing fees: final report (2025)](https://www.psr.org.uk/media/sogjjvl4/mr22-110-card-sp-fees-mr-final-report-publication-redacted-mar-2025-updated.pdf) | G04 | GB | report | 🔗 source link |
+| `g06-028` | [ADB — Global Trade Finance Gap Survey (ADB Brief 378, 2025 edition, published Jan 2026)](https://www.adb.org/sites/default/files/publication/1109006/adb-brief-378-adb-global-trade-finance-gap-survey.pdf) | G06 | GLOBAL | statistics | 🔗 source link |
+| `g06-029` | [ADB — 2023 Trade Finance Gaps, Growth, and Jobs Survey (ADB Brief 256)](https://www.adb.org/sites/default/files/publication/906596/adb-brief-256-2023-trade-finance-gaps-growth-jobs-survey.pdf) | G06 | GLOBAL | statistics | 🔗 source link |
+| `g06-030` | [BIS CGFS — Trade finance: developments and issues (CGFS Papers No 50, 2014)](https://www.bis.org/publications/cgfs-paper-50-trade-finance-developments-and-issues.pdf) | G06 | GLOBAL | report | 🔗 source link |
+| `g06-031` | [WTO — Trade finance and SMEs: Bridging the gaps in provision (2016)](https://www.wto.org/english/res_e/booksp_e/tradefinsme_e.pdf) | G06 | GLOBAL | report | 🔗 source link |
+| `g08-031` | [BIS Quarterly Review — Buy now, pay later: a cross-country analysis (Dec 2023)](https://www.bis.org/publications/buy-now-pay-later-cross-country-analysis_1.pdf) | G08 | GLOBAL | report | 🔗 source link |
+| `g15-002` | [ECB — Study on the payment attitudes of consumers in the euro area (SPACE) 2026](https://www.ecb.europa.eu/stats/ecb_surveys/space/shared/pdf/ecb.space2026.en.pdf) | G15 | EU | report | 🔗 source link |
+| `g15-015` | [ABS — PayNow merchant charging prohibition FAQ (June 2026)](https://abs.org.sg/docs/library/merchant-surcharge-prohibition-faq_5jun2026.pdf?sfvrsn=1f20d96f_1) | G15 | SG | guideline | 🔗 source link |
+| `g16-001` | [World Bank — The Global Findex Database 2025](https://www.worldbank.org/en/publication/globalfindex) | G16 | GLOBAL | statistics | 🔗 source link |
+| `g16-003` | [BIS Data Portal — CPMI Red Book: retail payments, currency and related indicators](https://data.bis.org/topics/CPMI_CT) | G16 | GLOBAL | statistics | 🔗 source link |
+
+_Generated 2026-12-10 12:56 UTC by `python main.py build`._

@@ -1,28 +1,33 @@
 # Payments Knowledge Library
 
-Curated, verified reference documents on payments — rails, standards, regulation, risk, operations and data — organised by the 16-group taxonomy in [`taxonomy.yaml`](../taxonomy.yaml). Built automatically from the source lists in [`url-lists/`](../url-lists/).
+Curated, verified reference documents on payments — rails, standards, regulation, risk, operations and data — organised by the 21-group taxonomy in [`taxonomy.yaml`](../taxonomy.yaml). Built automatically from the source lists in [`url-lists/`](../url-lists/).
 
-**510** catalogued documents · **30** available in full · **0** stale · **2** restricted (link only) · **478** missing · **1,408** retrieval chunks  
-Last build: 2026-12-10 12:47 UTC
+**458** catalogued documents · **29** available in full · **0** stale · **2** restricted (link only) · **427** missing · **1,407** retrieval chunks  
+Last build: 2026-12-10 12:56 UTC
 
 | Group | Title | Docs | Available | Missing |
 |---|---|---|---|---|
-| G01 | [Retail Low-Value Payments](G01-retail-low-value/README.md) | 35 | 30 | 3 |
-| G02 | [Faster & Real-Time Payments](G02-faster-rtp/README.md) | 40 | 0 | 40 |
-| G03 | [Wholesale & Large-Value Payment Systems (LVPS)](G03-wholesale-lvps/README.md) | 35 | 0 | 35 |
-| G04 | [Card Payments](G04-card-payments/README.md) | 34 | 0 | 34 |
-| G05 | [Cross-Border Payments](G05-cross-border/README.md) | 32 | 0 | 32 |
+| G01 | [Retail Low-Value Payments](G01-retail-low-value/README.md) | 34 | 29 | 3 |
+| G02 | [Faster & Real-Time Payments](G02-faster-rtp/README.md) | 34 | 0 | 34 |
+| G03 | [Wholesale & Large-Value Payment Systems (LVPS)](G03-wholesale-lvps/README.md) | 33 | 0 | 33 |
+| G04 | [Card Payments](G04-card-payments/README.md) | 32 | 0 | 32 |
+| G05 | [Cross-Border Payments](G05-cross-border/README.md) | 27 | 0 | 27 |
 | G06 | [Trade Finance Payments](G06-trade-finance/README.md) | 34 | 0 | 34 |
-| G07 | [Payment Messaging Standards](G07-messaging-standards/README.md) | 30 | 0 | 30 |
+| G07 | [Payment Messaging Standards](G07-messaging-standards/README.md) | 27 | 0 | 27 |
 | G08 | [Digital & Emerging Payments](G08-digital-emerging/README.md) | 33 | 0 | 33 |
 | G09 | [Open Banking & APIs](G09-open-banking-apis/README.md) | 30 | 0 | 30 |
-| G10 | [Payment Risk, Fraud, Screening & Compliance](G10-risk-fraud-compliance/README.md) | 34 | 0 | 34 |
-| G11 | [FMI Governance & Regulation](G11-fmi-governance/README.md) | 27 | 0 | 27 |
-| G12 | [Payment Economics & Business Models](G12-payment-economics/README.md) | 29 | 0 | 29 |
-| G13 | [Payment Technology Stack](G13-technology-stack/README.md) | 33 | 0 | 33 |
-| G14 | [Payment Operations](G14-payment-operations/README.md) | 24 | 0 | 24 |
-| G15 | [Payment User Experience & Channels](G15-ux-channels/README.md) | 31 | 0 | 31 |
-| G16 | [Payments Data Platform, Analytics & Reporting](G16-data-analytics/README.md) | 29 | 0 | 29 |
+| G10 | [Payment Risk, Fraud, Screening & Compliance](G10-risk-fraud-compliance/README.md) | 33 | 0 | 33 |
+| G11 | [FMI Governance & Regulation](G11-fmi-governance/README.md) | 26 | 0 | 26 |
+| G12 | [Payment Economics & Business Models](G12-payment-economics/README.md) | 28 | 0 | 28 |
+| G13 | [Payment Technology Stack](G13-technology-stack/README.md) | 27 | 0 | 27 |
+| G14 | [Payment Operations](G14-payment-operations/README.md) | 12 | 0 | 12 |
+| G15 | [Payment User Experience & Channels](G15-ux-channels/README.md) | 23 | 0 | 23 |
+| G16 | [Payments Data Platform, Analytics & Reporting](G16-data-analytics/README.md) | 25 | 0 | 25 |
+| G17 | Payments Licensing, Safeguarding, Conduct & Consumer Protection | 0 | 0 | — no source list yet |
+| G18 | Operational Resilience, Technology & Third-Party Risk | 0 | 0 | — no source list yet |
+| G19 | Merchant Acquiring, Checkout Performance & Payment Orchestration | 0 | 0 | — no source list yet |
+| G20 | AI in Payments & Agentic Commerce | 0 | 0 | — no source list yet |
+| G21 | Payments Strategy, Market Intelligence & Product Craft | 0 | 0 | — no source list yet |
 
 ## How to use
 

@@ -56,7 +56,7 @@ documents:
     status: in-force
     licence: public
     access: blocked
-    also_in: []
+    also_in: [G14]
     notes: "Official ISO 20022 message catalogue and schemas; returns 403 (WAF) to bots — confirmed live, fetch manually"
 
   - id: g07-004
@@ -73,7 +73,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G03, G05]
+    also_in: [G03, G05, G14, G16]
     notes: "CPMI d230 — current G20 harmonised ISO 20022 requirements (structured address, LEI, UETR, purpose codes); align by end-2027"
 
   - id: g07-005
@@ -146,23 +146,6 @@ documents:
     also_in: [G01, G02]
     notes: "ISO 20022 message rules for SCT Inst (10-second instant payments) incl. VoP-era 2025 rulebook changes"
 
-  - id: g07-009
-    label: "EPC — SEPA Direct Debit Core Inter-PSP Implementation Guidelines (EPC114-06, 2025 v1.0)"
-    source: "European Payments Council"
-    regulator: EPC
-    jurisdiction: EU
-    doc_type: specification
-    tier: "1A"
-    url: "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC114-06%20SDD%20Core%20Inter-PSP%20IG%202025%20V1.0.pdf"
-    type: pdf
-    expected_title: "SEPA Direct Debit Core Scheme Inter-PSP Implementation Guidelines"
-    effective_date: "2025-10-05"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G01]
-    notes: "pacs.003/pacs.002/pacs.007 rules for SDD Core under the 2025 rulebook v1.1"
-
   - id: g07-010
     label: "EPC — SEPA Credit Transfer Customer-to-PSP Implementation Guidelines (EPC132-08, 2025 v1.0)"
     source: "European Payments Council"
@@ -177,7 +160,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01]
+    also_in: [G01, G15]
     notes: "Recommended pain.001/pain.002 usage for corporate/customer initiation of SEPA credit transfers"
 
   - id: g07-011
@@ -303,23 +286,6 @@ documents:
 
   # ── Tier 1C — Domestic ISO 20022 implementations ──────────────────────
 
-  - id: g07-018
-    label: "Federal Reserve — Fedwire Funds Service ISO 20022 Implementation Center"
-    source: "Federal Reserve Financial Services"
-    regulator: FRB
-    jurisdiction: US
-    doc_type: specification
-    tier: "1C"
-    url: "https://www.frbservices.org/resources/financial-services/wires/fedwire-funds-service-iso-20022-implementation-center/"
-    type: html
-    expected_title: "Fedwire® Funds Service ISO® 20022 Implementation Center"
-    effective_date: "2025-07-14"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G03]
-    notes: "Fedwire ISO 20022 (single-day cutover July 2025) specs, readiness, FAQs and MyStandards links"
-
   - id: g07-019
     label: "Federal Reserve — FedNow Service Operating Procedures v3.2 (June 2025)"
     source: "Federal Reserve Financial Services"
@@ -439,23 +405,6 @@ documents:
     also_in: [G03]
     notes: "Design choices for MEPS+ ISO 20022 migration (big-bang, like-for-like then full ISO) in Singapore's RTGS"
 
-  - id: g07-026
-    label: "MAS — MEPS+ Non-Participant STP Fund Transfer pacs.009 Format (September 2026)"
-    source: "Monetary Authority of Singapore"
-    regulator: MAS
-    jurisdiction: SG
-    doc_type: specification
-    tier: "1C"
-    url: "https://www.mas.gov.sg/-/media/mas/singapore-financial-centre/why-singapore/meps/references/meps-nonparticipant-stp-fund-transfer-pacs009-formatseptember-2026.pdf"
-    type: pdf
-    expected_title: "MEPS+ Non-Participant STP Fund Transfer pacs.009 Format"
-    effective_date: "2026-09"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G03]
-    notes: "Current MAS-mandated ISO 20022 pacs.009 field usage for instructions to MAS (MEPS+ current account T&Cs)"
-
   - id: g07-027
     label: "CBUAE — CBUAE collaborates with SWIFT to enhance speed and transparency of cross-border payments (UAEFTS gpi/UETR, 2021)"
     source: "Central Bank of the UAE"
@@ -506,7 +455,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G03, G13]
+    also_in: [G03, G05, G13]
     notes: "Latest CPMI analysis of ISO 20022 migrations (phases, big-bang vs phased, post-migration data use) — replaces wrong FSI Insights 48"
 
   - id: g07-030

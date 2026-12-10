@@ -177,7 +177,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: []
+    also_in: [G14]
     notes: "Direct PDF; de-risking, KYC utilities, LEI, nostro/vostro decline and recommendations"
   - id: g05-012
     label: "CPMI — Facilitating increased adoption of payment versus payment (PvP): final report (2023)"
@@ -211,38 +211,6 @@ documents:
     access: open
     also_in: []
     notes: "CLS multilateral PvP FX settlement: currencies, members, settlement cycle"
-  - id: g05-014
-    label: "CPMI — Harmonised ISO 20022 data requirements for enhancing cross-border payments: updated report (Feb 2026)"
-    source: "Bank for International Settlements"
-    regulator: BIS-CPMI
-    jurisdiction: GLOBAL
-    doc_type: standard
-    tier: "1A"
-    url: "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report.pdf"
-    type: pdf
-    expected_title: "Harmonised ISO 20022 data requirements"
-    effective_date: "2026-02"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G03]
-    notes: "Latest CPMI harmonised data requirements (structured addresses, LEI, purpose codes) for cross-border ISO 20022"
-  - id: g05-015
-    label: "CPMI Brief No 11 — The future of financial messaging: navigating the ISO 20022 migration journey (Apr 2026)"
-    source: "Bank for International Settlements"
-    regulator: BIS-CPMI
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "2"
-    url: "https://www.bis.org/publications/cpmi-brief-11-future-financial-messaging-navigating-iso-20022-migration-journey.pdf"
-    type: pdf
-    expected_title: "navigating the ISO 20022 migration journey"
-    effective_date: "2026-04"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G03]
-    notes: "Status of ISO 20022 migration across RTGS/CBPR+ and lessons learned"
   - id: g05-016
     label: "Swift — Swift gpi (global payments innovation)"
     source: "SWIFT"
@@ -257,7 +225,7 @@ documents:
     status: in-force
     licence: public
     access: blocked
-    also_in: []
+    also_in: [G14]
     notes: "gpi tracker/UETR and SLA rules for correspondent payments; site returns 403 (WAF) from verifier, exists"
   - id: g05-017
     label: "CPMI — Interlinking payment systems and the role of APIs: a framework for cross-border payments (2022)"
@@ -273,7 +241,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G02]
+    also_in: [G02, G13]
     notes: "Models of payment system interlinking (bilateral, hub-and-spoke, common platform)"
   - id: g05-018
     label: "CPMI — Linking fast payment systems across borders: governance and oversight, final report (2024)"
@@ -371,54 +339,6 @@ documents:
     access: open
     also_in: [G02]
     notes: "Singapore-based operator taking Nexus to live implementation (handed over from BIS)"
-  - id: g05-024
-    label: "BIS Innovation Hub — Project mBridge: connecting economies through CBDC (Oct 2022)"
-    source: "Bank for International Settlements"
-    regulator: BIS
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "1B"
-    url: "https://www.bis.org/publications/project-mbridge-connecting-economies-through-cbdc.pdf"
-    type: pdf
-    expected_title: "Connecting economies through CBDC"
-    effective_date: "2022-10"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G13]
-    notes: "Replaces wrong othp50 link; multi-CBDC pilot report (HKMA, BOT, PBoC, CBUAE)"
-  - id: g05-025
-    label: "BIS — Project mBridge project page (status and handover)"
-    source: "Bank for International Settlements"
-    regulator: BIS
-    jurisdiction: GLOBAL
-    doc_type: overview
-    tier: "2"
-    url: "https://www.bis.org/project/mbridge"
-    type: html
-    expected_title: "Project mBridge"
-    effective_date: "2024-10"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G13]
-    notes: "Latest status: MVP 2024, BIS exit and handover to participating central banks incl. CBUAE, SAMA"
-  - id: g05-026
-    label: "BIS Innovation Hub — Project Agorá: a shared programmable platform for wholesale cross-border payments (May 2026)"
-    source: "Bank for International Settlements"
-    regulator: BIS
-    jurisdiction: GLOBAL
-    doc_type: report
-    tier: "1B"
-    url: "https://www.bis.org/publications/project-agora-shared-programmable-platform-wholesale-cross-border-payments.pdf"
-    type: pdf
-    expected_title: "Project Agorá"
-    effective_date: "2026-05-27"
-    status: reference
-    licence: public
-    access: open
-    also_in: [G03, G13]
-    notes: "Tokenised correspondent banking on unified ledger with 7 central banks and 40+ firms"
   - id: g05-027
     label: "FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (incl. revised R16, 2025)"
     source: "Financial Action Task Force"

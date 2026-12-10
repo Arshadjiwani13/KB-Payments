@@ -335,7 +335,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G02]
+    also_in: [G02, G15]
     notes: "Singapore phishing-scam loss-sharing waterfall between FIs and telcos; duties on cooling-off, alerts, kill switch, fraud surveillance"
 
   - id: g10-020
@@ -352,7 +352,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G02]
+    also_in: [G02, G04, G15]
     notes: "Liability allocation for unauthorised/erroneous e-payments, transaction notifications and FI duties; companion to the SRF"
 
   # ── Tier 1C — AML/CFT rules for payment providers (SG, AE, SA, IN) ──
@@ -545,7 +545,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G11]
+    also_in: [G11, G13]
     notes: "Seven principles: governance, op-risk management, BCP, mapping interconnections, third-party, incident management, ICT/cyber"
 
   - id: g10-032
@@ -562,25 +562,8 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G03, G11]
+    also_in: [G03, G11, G13]
     notes: "CPMI seven-element strategy against endpoint fraud in wholesale payment systems/messaging (post-Bangladesh Bank heist)"
-
-  - id: g10-033
-    label: "SWIFT — Customer Security Programme (CSP) and Customer Security Controls Framework"
-    source: "SWIFT"
-    regulator: SWIFT
-    jurisdiction: GLOBAL
-    doc_type: framework
-    tier: "1B"
-    url: "https://www.swift.com/myswift/customer-security-programme-csp"
-    type: html
-    expected_title: "Customer Security Programme"
-    effective_date: ""
-    status: in-force
-    licence: public
-    access: blocked
-    also_in: [G05]
-    notes: "Public overview of CSP/CSCF mandatory controls and annual attestation; full CSCF is member-only; swift.com returns 403 here"
 
   - id: g10-034
     label: "BIS Innovation Hub — Project Aurora: data, technology and collaboration to combat money laundering (2023)"
@@ -596,5 +579,5 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: []
+    also_in: [G16]
     notes: "Tests network analytics, ML and privacy-enhancing tech for payment-flow AML monitoring across institutions and borders (instant-payment relevant)"

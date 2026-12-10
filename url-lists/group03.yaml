@@ -51,22 +51,6 @@ documents:
     access: open
     also_in: []
     notes: "Replaces wrong d67 link; LVPS design trends incl. hybrid systems, LSMs, queue management, liquidity"
-  - id: g03-004
-    label: "CPMI-IOSCO — Principles for Financial Market Infrastructures (PFMI, 2012)"
-    source: "Bank for International Settlements"
-    regulator: BIS-CPMI
-    jurisdiction: GLOBAL
-    doc_type: standard
-    tier: "1A"
-    url: "https://www.bis.org/publications/principles-financial-market-infrastructures.pdf"
-    type: pdf
-    expected_title: "Principles for financial market infrastructures"
-    effective_date: "2012-04"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G01, G05]
-    notes: "Global standard for systemically important payment systems (RTGS); supersedes 2001 Core Principles"
   - id: g03-005
     label: "BCBS — Monitoring tools for intraday liquidity management (bcbs248, 2013)"
     source: "Bank for International Settlements"
@@ -81,7 +65,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: []
+    also_in: [G14]
     notes: "Replaces wrong d113 link; Basel intraday liquidity monitoring tools for banks using RTGS"
   - id: g03-006
     label: "CPMI — Extending and aligning payment system operating hours for cross-border payments: final report (2022)"
@@ -97,7 +81,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G05]
+    also_in: [G05, G14]
     notes: "G20 building block 12: RTGS operating hours, cutoffs, global settlement window"
   - id: g03-007
     label: "CPMI — Operational and technical considerations for extending RTGS operating hours: analytical framework (2023)"
@@ -113,7 +97,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G05]
+    also_in: [G05, G14]
     notes: "Three-step framework for central banks planning to extend RTGS hours (liquidity, staffing, cutoffs)"
   - id: g03-008
     label: "FRBNY Economic Policy Review — An Economic Analysis of Liquidity-Saving Mechanisms (2008)"
@@ -177,24 +161,8 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: []
+    also_in: [G14]
     notes: "Replaces OC8 (which covers FedNow, not Fedwire); binding rules for Fedwire Funds RTGS"
-  - id: g03-012
-    label: "Federal Reserve Board — Federal Reserve Policy on Payment System Risk (amended 2023)"
-    source: "Board of Governors of the Federal Reserve System"
-    regulator: FRB
-    jurisdiction: US
-    doc_type: regulation
-    tier: "1A"
-    url: "https://www.federalreserve.gov/paymentsystems/files/psr_policy.pdf"
-    type: pdf
-    expected_title: "Federal Reserve Policy on Payment System Risk"
-    effective_date: "2023-07-20"
-    status: in-force
-    licence: public
-    access: open
-    also_in: []
-    notes: "Intraday credit, daylight overdraft caps/fees and collateral policy for Fedwire participants"
   - id: g03-013
     label: "Federal Reserve Board — Fedwire Funds Service overview"
     source: "Board of Governors of the Federal Reserve System"
@@ -225,7 +193,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: []
+    also_in: [G07]
     notes: "Fedwire ISO 20022 migration (go-live July 2025): MyStandards guidelines, readiness, FAQs"
   - id: g03-015
     label: "Federal Reserve Financial Services — Fedwire Funds Service PFMI Disclosure (Dec 2025)"
@@ -465,7 +433,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: []
+    also_in: [G07]
     notes: "ISO 20022 pacs.009 usage for MEPS+ funds transfers (HVPS-style message spec)"
   - id: g03-030
     label: "CBUAE — UAE Funds Transfer System (UAEFTS)"
@@ -497,7 +465,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01]
+    also_in: [G01, G11]
     notes: "UAE licensing/designation of LVPS, settlement finality, PFMI compliance"
   - id: g03-032
     label: "SAMA — Rules of Saudi Arabian Riyal Interbank Express (SARIE) Indirect Participation (2021)"

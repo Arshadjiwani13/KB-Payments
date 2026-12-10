@@ -5,23 +5,6 @@ last_reviewed: "2026-12-10"
 documents:
 
   # ── Tier 0 — Global context ──────────────────────────────────────────
-  - id: g04-001
-    label: "Wikipedia — ISO 8583 card transaction messaging standard"
-    source: "Wikipedia"
-    regulator: WIKI
-    jurisdiction: GLOBAL
-    doc_type: overview
-    tier: "0"
-    url: "https://en.wikipedia.org/wiki/ISO_8583"
-    type: html
-    expected_title: "ISO 8583 - Wikipedia"
-    effective_date: ""
-    status: reference
-    licence: public
-    access: open
-    also_in: [G07]
-    notes: "Open overview of ISO 8583 MTIs, bitmaps and data elements; the ISO standard itself is licence-only"
-
   - id: g04-002
     label: "Wikipedia — EMV chip payment standard"
     source: "Wikipedia"
@@ -105,7 +88,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G15]
     notes: "EMVCo landing page for EMV 3DS 2.x protocol and SDK specs used for card-not-present authentication"
 
   - id: g04-007
@@ -139,7 +122,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G08]
+    also_in: [G08, G13]
     notes: "Network tokenisation technical framework (token service provider, token requestor, PAR) landing page"
 
   # ── Tier 1A — PCI SSC ─────────────────────────────────────────────────
@@ -330,7 +313,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01, G11]
+    also_in: [G01, G11, G16]
     notes: "Licensing and conduct regime for UAE PSPs and card schemes (bilingual EN/AR full text, 91 pp)"
 
   - id: g04-020
@@ -436,23 +419,6 @@ documents:
     access: open
     also_in: [G02, G11]
     notes: "MAS description of designated systems incl. NETS EFTPOS national PIN-debit scheme (operator, processor, acquirer)"
-
-  - id: g04-026
-    label: "MAS — E-Payments User Protection Guidelines (effective 16 Dec 2024)"
-    source: "Monetary Authority of Singapore"
-    regulator: MAS
-    jurisdiction: SG
-    doc_type: guideline
-    tier: "1C"
-    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf"
-    type: pdf
-    expected_title: "E-PAYMENTS USER PROTECTION GUIDELINES"
-    effective_date: "2024-12-16"
-    status: in-force
-    licence: public
-    access: open
-    also_in: [G01, G10]
-    notes: "Liability/notification rules for unauthorised e-payments; defines carve-out for cards covered by ABS card code"
 
   - id: g04-027
     label: "MAS — Written reply on credit card fraud liability and dispute resolution (Feb 2026)"
