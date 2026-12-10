@@ -104,7 +104,8 @@ def write_exports(L, groups, manifests, state, cfg) -> None:
                     "heading_path": c["heading_path"], "tokens": c["tokens"],
                     "md_path": st["md_path"], "retrieved_at": st.get("retrieved_at", ""),
                     "text": c["text"],
-                    "text_for_embedding": f"{d.label}" + (f" — {heading}" if heading else "") + f"\n\n{c['text']}",
+                    # Embed `context + "\n\n" + text`; kept separate so the text is not stored twice.
+                    "context": f"{d.label}" + (f" — {heading}" if heading else ""),
                 })
         total_chunks += len(out)
         path = L.export / "chunks" / f"{m.group.id}.jsonl"
@@ -170,7 +171,7 @@ def write_exports(L, groups, manifests, state, cfg) -> None:
         "", "## How to use", "",
         "- **Browse:** open a group folder; each document is a Markdown file in `docs/` with its original PDF in `originals/`.",
         "- **Search / RAG:** `_export/chunks/<GROUP>.jsonl` holds heading-aware chunks (~900 tokens) with full metadata "
-        "(jurisdiction, regulator, tier, status, page numbers, source URL). Use `text_for_embedding` for vectors.",
+        "(jurisdiction, regulator, tier, status, page numbers, source URL). Embed `context + \"\\n\\n\" + text` (document title and heading path, then the chunk).",
         "- **Catalogue:** `_export/catalog.csv` / `catalog.json` list every document and its retrieval status.",
         "- **Problems:** [`_reports/build-report.md`](_reports/build-report.md) lists documents that need attention.",
         "- **Add a blocked document by hand:** save it as `_manual/<document-id>.pdf` (or `.html`) and push; "
@@ -190,5 +191,5 @@ def write_exports(L, groups, manifests, state, cfg) -> None:
                      f"{_md_escape(r['last_error'])[:160]} | {PROBLEM_HELP.get(r['retrieval_status'], '')} |")
     counts = Counter(r["retrieval_status"] for r in catalog)
     lines += ["", "## Retrieval status counts", "", "| Status | Count |", "|---|---|"]
-    lines += [f"| {k or '—'} | {v} |" for k, v in counts.most_common()]
+    lines += [f"| {k or 'not built yet'} | {v} |" for k, v in counts.most_common()]
     (L.reports / "build-report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
