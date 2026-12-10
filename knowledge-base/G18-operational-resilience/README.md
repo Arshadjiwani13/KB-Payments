@@ -70,4 +70,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-024` | [MAS — Information Paper: Cyber Risks Associated with Generative Artificial Intelligence (July 2024)](../G20-ai-agentic-payments/docs/g20-024-mas-information-paper-cyber-risks-associated-with-generative.md) | G20 | SG | report | ✅ |
 | `g20-031` | [NIST — AI 100-1 Artificial Intelligence Risk Management Framework (AI RMF 1.0) (Jan 2023)](../G20-ai-agentic-payments/docs/g20-031-nist-ai-100-1-artificial-intelligence-risk-management-framew.md) | G20 | US | framework | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

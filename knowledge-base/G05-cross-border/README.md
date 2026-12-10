@@ -93,4 +93,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-013` | [Wise — FY26 Results announcement (Jun 2026)](../G21-strategy-market-intelligence/docs/g21-013-wise-fy26-results-announcement-jun-2026.md) | G21 | UK | report | ✅ |
 | `g21-015` | [Airwallex — 2025 End of Year Mission Update (CEO letter)](../G21-strategy-market-intelligence/docs/g21-015-airwallex-2025-end-of-year-mission-update-ceo-letter.md) | G21 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

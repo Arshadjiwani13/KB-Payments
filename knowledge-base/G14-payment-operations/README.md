@@ -67,4 +67,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g19-029` | [Adyen Docs — Reversal (cancel or refund)](../G19-acquiring-performance/docs/g19-029-adyen-docs-reversal-cancel-or-refund.md) | G19 | GLOBAL | guideline | ✅ |
 | `g19-034` | [Stripe Docs — Receive payouts (payout schedules and timing)](../G19-acquiring-performance/docs/g19-034-stripe-docs-receive-payouts-payout-schedules-and-timing.md) | G19 | GLOBAL | guideline | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

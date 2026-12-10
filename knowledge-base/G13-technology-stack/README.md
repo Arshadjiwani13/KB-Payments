@@ -95,4 +95,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-015` | [IETF — HTTP Message Signatures for automated traffic: Architecture (Web Bot Auth, Internet-Draft)](../G20-ai-agentic-payments/docs/g20-015-ietf-http-message-signatures-for-automated-traffic-architect.md) | G20 | GLOBAL | specification | ✅ |
 | `g20-022` | [MAS — Response to Feedback Received on Guidelines on Artificial Intelligence Risk Management (P017-2025, Oct 2026)](../G20-ai-agentic-payments/docs/g20-022-mas-response-to-feedback-received-on-guidelines-on-artificia.md) | G20 | SG | guideline | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

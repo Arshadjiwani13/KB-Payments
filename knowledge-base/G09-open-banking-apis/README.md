@@ -73,4 +73,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-006` | [OpenAI & Stripe — Agentic Commerce Protocol (ACP) documentation](../G20-ai-agentic-payments/docs/g20-006-openai-stripe-agentic-commerce-protocol-acp-documentation.md) | G20 | GLOBAL | specification | ✅ |
 | `g20-008` | [Google et al. — Universal Commerce Protocol (UCP) specification overview](../G20-ai-agentic-payments/docs/g20-008-google-et-al-universal-commerce-protocol-ucp-specification-o.md) | G20 | GLOBAL | specification | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

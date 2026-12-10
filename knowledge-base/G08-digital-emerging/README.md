@@ -71,4 +71,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-003` | [Capgemini — World Payments Report 2027: The rise of accelerated intelligent money in B2B payments (Sep 2026)](../G21-strategy-market-intelligence/docs/g21-003-capgemini-world-payments-report-2027-the-rise-of-accelerated.md) | G21 | GLOBAL | report | ✅ |
 | `g21-018` | [MAS — Annual Report 2025/2026: Innovative and Inclusive Financial Centre (payments chapter)](../G21-strategy-market-intelligence/docs/g21-018-mas-annual-report-20252026-innovative-and-inclusive-financia.md) | G21 | SG | report | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

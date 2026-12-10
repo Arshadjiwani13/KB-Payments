@@ -70,4 +70,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g21-002` | [BCG — 2026 Global Payments Report: The Burden of Proof (Sep 2026)](../G21-strategy-market-intelligence/docs/g21-002-bcg-2026-global-payments-report-the-burden-of-proof-sep-2026.md) | G21 | GLOBAL | report | ✅ |
 | `g21-004` | [McKinsey — Charting a path to increasing transaction banking value by 50 percent](../G21-strategy-market-intelligence/docs/g21-004-mckinsey-charting-a-path-to-increasing-transaction-banking-v.md) | G21 | GLOBAL | report | 🔗 source link |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

@@ -133,4 +133,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g20-026` | [EU — Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)](../G20-ai-agentic-payments/docs/g20-026-eu-regulation-eu-20241689-laying-down-harmonised-rules-on-ar.md) | G20 | EU | regulation | ✅ |
 | `g20-028` | [EBA — Letter on outcome of the AI Act mapping exercise against EU banking and payments law (Nov 2025)](../G20-ai-agentic-payments/docs/g20-028-eba-letter-on-outcome-of-the-ai-act-mapping-exercise-against.md) | G20 | EU | report | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

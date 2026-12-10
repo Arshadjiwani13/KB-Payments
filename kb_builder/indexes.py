@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+from urllib.parse import urlparse
 from collections import Counter
 from datetime import datetime, timezone
 
@@ -61,7 +62,7 @@ def write_exports(L, groups, manifests, state, cfg) -> None:
             "id": d.id, "group": g.id, "also_in": d.also_in, "title": d.label, "source": d.source,
             "regulator": d.regulator, "jurisdiction": d.jurisdiction, "doc_type": d.doc_type,
             "tier": d.tier, "status": d.status, "effective_date": d.effective_date,
-            "licence": d.licence, "url": d.url, "availability": avail,
+            "licence": d.licence, "url": d.url, "type": d.type, "availability": avail,
             "retrieval_status": st.get("retrieval_status", ""), "last_error": st.get("last_error", ""),
             "checked_at": st.get("checked_at", ""), "retrieved_at": st.get("retrieved_at", ""),
             "page_count": st.get("page_count"), "word_count": st.get("word_count"),
@@ -186,7 +187,8 @@ def write_exports(L, groups, manifests, state, cfg) -> None:
         "- **Search / RAG:** `_export/chunks/<GROUP>.jsonl` holds heading-aware chunks (~900 tokens) with full metadata "
         "(jurisdiction, regulator, tier, status, page numbers, source URL). Embed `context + \"\\n\\n\" + text` (document title and heading path, then the chunk).",
         "- **Catalogue:** `_export/catalog.csv` / `catalog.json` list every document and its retrieval status.",
-        "- **Problems:** [`_reports/build-report.md`](_reports/build-report.md) lists documents that need attention.",
+        "- **Problems:** [`_reports/build-report.md`](_reports/build-report.md) lists documents that need attention; "
+        "[`_reports/manual-downloads.md`](_reports/manual-downloads.md) is the checklist for adding blocked ones by hand.",
         "- **Add a blocked document by hand:** save it as `_manual/<document-id>.pdf` (or `.html`) and push; "
         "the next build converts it.", "",
         "Content belongs to the respective publishers and is reproduced for reference with attribution; "
@@ -206,3 +208,27 @@ def write_exports(L, groups, manifests, state, cfg) -> None:
     lines += ["", "## Retrieval status counts", "", "| Status | Count |", "|---|---|"]
     lines += [f"| {k or 'not built yet'} | {v} |" for k, v in counts.most_common()]
     (L.reports / "build-report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    # Manual-download checklist: documents the builder cannot fetch, with the exact file name to save as.
+    todo = [r for r in problems if r["availability"] == "missing"]
+    by_host: dict[str, list] = {}
+    for r in todo:
+        by_host.setdefault(urlparse(r["url"]).netloc.removeprefix("www."), []).append(r)
+    lines = [f"# Manual downloads — {now}", "",
+             f"{len(todo)} document(s) cannot be downloaded automatically (publisher blocks bots, robots.txt, or "
+             "site errors). For each one:", "",
+             "1. Open the link in your browser (sign in if the publisher requires it) and save the file.",
+             "2. Rename it exactly as shown in **Save as** (`.pdf` for PDFs; for web pages use the browser's "
+             "*Save page as → Webpage, HTML only* and the `.html` name).",
+             "3. Upload it to `knowledge-base/_manual/` — on GitHub: open that folder → **Add file → Upload files** "
+             "→ commit.",
+             "4. The next build converts it to Markdown, chunks it and lists it as available.", ""]
+    for host in sorted(by_host, key=lambda h: (-len(by_host[h]), h)):
+        lines += [f"## {host} ({len(by_host[host])})", "", "| Done | ID | Document | Download | Save as |",
+                  "|---|---|---|---|---|"]
+        for r in sorted(by_host[host], key=lambda r: r["id"]):
+            ext = "pdf" if r["type"] == "pdf" else "html"
+            lines.append(f"| ☐ | `{r['id']}` | {_md_escape(r['title'])} | [link]({r['url']}) | "
+                         f"`_manual/{r['id']}.{ext}` |")
+        lines.append("")
+    (L.reports / "manual-downloads.md").write_text("\n".join(lines), encoding="utf-8")

@@ -56,4 +56,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g13-028` | [BIS — Annual Economic Report 2024, Chapter III: Artificial intelligence and the economy: implications for central banks](../G13-technology-stack/docs/g13-028-bis-annual-economic-report-2024-chapter-iii-artificial-intel.md) | G13 | GLOBAL | report | ✅ |
 | `g21-007` | [Stripe — 2025 annual letter (Feb 2026)](../G21-strategy-market-intelligence/docs/g21-007-stripe-2025-annual-letter-feb-2026.md) | G21 | GLOBAL | report | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._

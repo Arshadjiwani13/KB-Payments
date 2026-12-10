@@ -100,4 +100,4 @@ Each document is stored once; these live in another group but cover this group's
 | `g18-020` | [PRA — SS1/21 Operational resilience: Impact tolerances for important business services (March 2022 update)](../G18-operational-resilience/docs/g18-020-pra-ss121-operational-resilience-impact-tolerances-for-impor.md) | G18 | UK | guideline | ✅ |
 | `g18-023` | [PRA/FCA — PS16/24 Operational resilience: Critical third parties to the UK financial sector (Nov 2024)](../G18-operational-resilience/docs/g18-023-prafca-ps1624-operational-resilience-critical-third-parties.md) | G18 | UK | regulation | ✅ |
 
-_Generated 2026-12-10 16:38 UTC by `python main.py build`._
+_Generated 2026-12-10 16:56 UTC by `python main.py build`._
