@@ -314,7 +314,8 @@ documents:
     jurisdiction: SA
     doc_type: regulation
     tier: "1C"
-    url: "https://rulebook.sama.gov.sa/sites/default/files/en_net_file_store/SAMA_EN_1989_VER1.pdf"
+    url: "https://www.americanexpress.com.sa/sites/default/files/2025-02/sama-en-1989-ver1.pdf"
+    alt_urls: ["https://rulebook.sama.gov.sa/sites/default/files/en_net_file_store/SAMA_EN_1989_VER1.pdf"]
     type: pdf
     expected_title: "Financial Consumer Protection Principles and Rules"
     effective_date: "2022-08-23"
@@ -322,7 +323,7 @@ documents:
     licence: public
     access: open
     also_in: [G10, G17]
-    notes: "Saudi consolidated conduct rules for banks, finance and payment companies — disclosure, complaints, digital channels"
+    notes: "Saudi consolidated conduct rules for banks, finance and payment companies — disclosure, complaints, digital channels. Rulebook PDF is robots-disallowed; url is the official SAMA_EN_1989_VER1 file republished by American Express Saudi Arabia (text verified identical to the rulebook PDF, 16 pp)"
 
   - id: g15-027
     label: "RBI — Master Direction on Digital Payment Security Controls (2021)"
