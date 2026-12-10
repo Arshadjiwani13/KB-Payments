@@ -296,7 +296,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G01, G08]
+    also_in: [G01, G08, G21]
     notes: "Latest Findex full report (342 pp, 141 economies): accounts, digital payments, remittances; replaces Findex 2021 page"
 
   - id: g12-018
@@ -330,7 +330,7 @@ documents:
     status: reference
     licence: public
     access: blocked
-    also_in: [G05]
+    also_in: [G05, G21]
     notes: "Global average 6.49% (Q1 2025); remittanceprices host is behind Cloudflare (403) — fetch manually; check for newer issue"
 
   - id: g12-020

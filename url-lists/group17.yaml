@@ -492,7 +492,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G04, G05]
+    also_in: [G04, G05, G19]
     notes: "Consolidated PA-Online, PA-Physical and PA-Cross Border rules: authorisation, net worth, escrow safeguarding, merchant due diligence, dispute management"
 
   - id: g17-027

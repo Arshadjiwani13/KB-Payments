@@ -88,7 +88,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10, G15]
+    also_in: [G10, G15, G19]
     notes: "EMVCo landing page for EMV 3DS 2.x protocol and SDK specs used for card-not-present authentication"
 
   - id: g04-007
@@ -105,7 +105,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G19]
     notes: "Openly readable explainer of 3DS 2.x flows, frictionless risk-based authentication and data elements"
 
   - id: g04-008
@@ -122,7 +122,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G08, G13]
+    also_in: [G08, G13, G19]
     notes: "Network tokenisation technical framework (token service provider, token requestor, PAR) landing page"
 
   # ── Tier 1A — PCI SSC ─────────────────────────────────────────────────
@@ -226,7 +226,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G14]
+    also_in: [G14, G19]
     notes: "Visa Claims Resolution dispute categories, reason codes, time limits and compelling evidence"
 
   - id: g04-015
@@ -260,7 +260,7 @@ documents:
     status: in-force
     licence: public
     access: blocked
-    also_in: [G14]
+    also_in: [G14, G19]
     notes: "Public Mastercard dispute/chargeback rulebook; mastercard.us WAF returns 403 to scripts, fetch manually"
 
   # ── Tier 1A — Card regulation (EU, US) ───────────────────────────────
@@ -434,7 +434,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G10]
+    also_in: [G10, G19]
     notes: "Current MAS position on card fraud liability, 3DS use and issuer dispute handling in Singapore"
 
   - id: g04-028
@@ -486,7 +486,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G16]
+    also_in: [G16, G21]
     notes: "Latest FRPS card volume/value and fraud trends (replaces 2024 page covering CY2021-22)"
 
   - id: g04-031

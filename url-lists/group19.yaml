@@ -1,0 +1,663 @@
+group: G19
+group_title: "Merchant Acquiring, Checkout Performance & Payment Orchestration"
+folder: G19-acquiring-performance
+last_reviewed: "2026-12-10"
+# Central documents held in other groups (not repeated here):
+#   G04 — Visa Core Rules & Visa Product and Service Rules (Oct 2026), Visa Dispute Management Guide for Merchants,
+#         Mastercard Chargeback Guide, EMV 3-D Secure overview + Whitepaper v2 (frictionless flow), EMV Payment
+#         Tokenisation, PCI DSS v4.0.1, Visa USA interchange, RBI card directions 2025, MAS EUPG.
+#   G13 — EMV Payment Tokenisation (TSP / token requestor model).
+#   G14 — RBI TAT and compensation for failed transactions (reversal timelines).
+#   G15/G16 — EBA/ECB payment fraud reports (SCA vs non-SCA fraud rates); MAS EUPG; RBI authentication directions.
+#   G12 — interchange, merchant service charge and acquiring economics.
+# Mastercard rule manuals (mastercard.com) return 403 to scripts: listed as access: blocked for manual drop-in.
+documents:
+
+  # ── Tier 1A — Scheme rules: decline response codes, reattempts, merchant risk ──
+
+  - id: g19-001
+    label: "Visa — Updates to Rules for Declined Transaction Resubmission and Use of Authorization Response Codes (AI10325, 2020; effective Apr 2021)"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://usa.visa.com/content/dam/VCOM/global/support-legal/documents/updates-to-rules-for-declined-transaction-resubmission-and-use-of-authorization-response-codes.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Declined Transaction Resubmission and Use of Authorization Response Codes"
+    effective_date: "2021-04-17"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Visa's four decline-code categories (1 never approve, 2 retry later, 3 data quality, 4 generic) and reattempt limits (15 in 30 days) that underpin the excessive-reattempt fee"
+
+  - id: g19-002
+    label: "PayPal Business Resource Center — How to avoid excessive retries penalties (Visa and Mastercard retry programs)"
+    source: "PayPal"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.paypal.com/us/brc/article/avoid-excessive-retries-penalties"
+    alt_urls: []
+    type: html
+    expected_title: "excessive retries penalties"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Acquirer-side summary of Visa excessive-reattempt fees and Mastercard Transaction Processing Excellence (MAC 03/21 retry fees, per-credential counting, token vs PAN)"
+
+  - id: g19-003
+    label: "Braintree (PayPal) — Merchant Advice Codes reference (Mastercard MAC 01–30, Visa retry advice)"
+    source: "PayPal Braintree"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+    alt_urls: []
+    type: html
+    expected_title: "Merchant Advice Codes"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Mastercard Merchant Advice Codes (e.g. 01 updated info, 03 do not try again, 21 cancel recurring, 24–30 timed retry) and how gateways surface them for retry logic"
+
+  - id: g19-004
+    label: "Mastercard — Transaction Processing Rules (incl. authorization reattempt and MAC rules)"
+    source: "Mastercard"
+    regulator: MASTERCARD
+    jurisdiction: GLOBAL
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.mastercard.com/content/dam/mccom/shared/business/support/rules-pdfs/transaction-processing-rules.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Transaction Processing Rules"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G04]
+    notes: "Authorization, reversal, refund, recurring/stored-credential and resubmission rules behind Mastercard's Transaction Processing Excellence fees; mastercard.com returns 403 (Akamai) to scripts — URL confirmed via search, drop PDF into _manual/"
+
+  - id: g19-005
+    label: "Mastercard — Security Rules and Procedures: Merchant Edition (Feb 2025)"
+    source: "Mastercard"
+    regulator: MASTERCARD
+    jurisdiction: GLOBAL
+    doc_type: rulebook
+    tier: "1A"
+    url: "https://www.mastercard.com/content/dam/mccom/shared/business/support/rules-pdfs/SPME-Manual.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Security Rules and Procedures"
+    effective_date: "2025-02-11"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G10]
+    notes: "Merchant-facing extract: acquirer merchant due diligence and onboarding, MATCH listing, excessive chargeback/fraud programs, Business Risk Assessment and Mitigation (BRAM); mastercard.com returns 403 to scripts"
+
+  - id: g19-006
+    label: "Visa — Visa Acceptance Risk Standards / Visa Ecosystem Risk Programs Guide (Oct 2024)"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://usa.visa.com/dam/VCOM/download/merchants/visa-acceptance-risk-standards.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Visa Acceptance Risk Standards"
+    effective_date: "2024-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Acquirer obligations for merchant/PayFac underwriting, due diligence, monitoring, high-risk MCC registration, VAMP and VIRP — the public acquirer risk baseline for merchant onboarding"
+
+  - id: g19-007
+    label: "Visa — Visa Integrity Risk Program (VIRP) guide (Apr 2023)"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.visa.cl/content/dam/VCOM/regional/lac/SPA/chile/Documents/visa-integrity-risk-program-chile.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Visa Integrity Risk Program"
+    effective_date: "2023-04-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Successor to the Global Brand Protection Program: Tier 1/Tier 2 high-integrity-risk merchant categories, acquirer registration, controls and fines (English text hosted on Visa Chile site)"
+
+  - id: g19-008
+    label: "Visa — Visa Acquirer Monitoring Program (VAMP) overview fact sheet (2025)"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1A"
+    url: "https://corporate.visa.com/content/dam/VCOM/corporate/visa-perspectives/security-and-trust/documents/visa-acquirer-monitoring-program-fact-sheet-2025.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Visa Acquirer Monitoring Program"
+    effective_date: "2025-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G10]
+    notes: "2025 consolidation of VDMP/VFMP into VAMP: combined fraud + dispute ratio, acquirer and merchant thresholds and fees — drives merchant risk reserves and dispute strategy"
+
+  # ── Tier 1C — Country rules: aggregator onboarding & card-on-file tokenisation ──
+
+  - id: g19-010
+    label: "RBI — Tokenisation – Card Transactions: Permitting Card-on-File Tokenisation (CoFT) Services (Sep 2021)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/DPSSCOFTBA69C3B5B8CC4025AD089456DD857C5F.PDF"
+    alt_urls: []
+    type: pdf
+    expected_title: "Card-on-File Tokenisation"
+    effective_date: "2021-09-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G04, G13]
+    notes: "World's first mandatory merchant card-on-file purge (from 2022) forcing network tokenisation; extended to issuer-level CoFT by RBI/2023-24/91 (Dec 2023)"
+
+  # ── Tier 1B — Network tokens & account updater ──────────────────────────────
+
+  - id: g19-011
+    label: "Visa — Visa Token Service (VTS) product page"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://www.visa.com/en-us/products/visa-token-service"
+    alt_urls: []
+    type: html
+    expected_title: "Visa Token Service"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04, G13]
+    notes: "Visa network tokens: lifecycle management, cryptograms, claimed authorization uplift and fraud reduction for card-on-file and e-commerce"
+
+  - id: g19-012
+    label: "Visa Developer — Visa Account Updater (VAU) documentation"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://developer.visa.com/capabilities/vau"
+    alt_urls: []
+    type: html
+    expected_title: "Visa Account Updater"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Batch and real-time account updater for stored credentials (new PAN/expiry, closed account, contact cardholder) — reduces recurring-payment declines"
+
+  - id: g19-013
+    label: "Adyen Docs — Network tokenization"
+    source: "Adyen"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://docs.adyen.com/online-payments/network-tokenization"
+    alt_urls: []
+    type: html
+    expected_title: "Network tokenization"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Acquirer implementation of Visa/Mastercard/Amex network tokens, token lifecycle updates and interaction with account updater and recurring flows"
+
+  - id: g19-014
+    label: "Stripe — Understanding the benefits of network tokens (guide)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "2"
+    url: "https://stripe.com/guides/understanding-benefits-of-network-tokens"
+    alt_urls: []
+    type: html
+    expected_title: "Understanding the benefits of network tokens"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Network token economics: authorization-rate uplift, lower fraud, interchange incentives, lifecycle updates vs card account updater"
+
+  # ── Tier 1B — Decline codes & authorization optimisation (PSP docs) ─────────
+
+  - id: g19-015
+    label: "Stripe Docs — Declines (issuer, blocked and invalid declines; retry guidance)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://docs.stripe.com/declines"
+    alt_urls: []
+    type: html
+    expected_title: "Declines"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Taxonomy of issuer declines vs PSP risk blocks vs invalid API calls, soft vs hard declines and how to reduce them"
+
+  - id: g19-016
+    label: "Stripe Docs — Stripe decline codes"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://docs.stripe.com/declines/codes"
+    alt_urls: []
+    type: html
+    expected_title: "Stripe decline codes"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Normalised decline codes (insufficient_funds, do_not_honor, try_again_later, etc.) with next-step guidance for each"
+
+  - id: g19-017
+    label: "Adyen Docs — Refusal reasons"
+    source: "Adyen"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://docs.adyen.com/development-resources/refusal-reasons"
+    alt_urls: []
+    type: html
+    expected_title: "Refusal reasons"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Adyen refusal reason taxonomy (issuer vs Adyen risk vs 3DS) mapped to raw acquirer responses; basis for retry and routing rules"
+
+  - id: g19-018
+    label: "Checkout.com Docs — API response codes"
+    source: "Checkout.com"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+    alt_urls: []
+    type: html
+    expected_title: "API response codes"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Approved / soft decline (20xxx) / hard decline (30xxx) / risk (40xxx) code ranges — a clean model for retryable vs non-retryable outcomes"
+
+  - id: g19-019
+    label: "Stripe — Optimizing authorization rates: how to reduce network declines (guide)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "2"
+    url: "https://stripe.com/guides/optimizing-authorization-rates"
+    alt_urls: []
+    type: html
+    expected_title: "Optimizing authorization rates"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Drivers of authorization rate (issuer, BIN, cross-border, MCC, data quality), adaptive acceptance, retries, network tokens and account updater"
+
+  - id: g19-020
+    label: "Checkout.com Docs — Boost acceptance rates"
+    source: "Checkout.com"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.checkout.com/docs/payments/optimize-payments/boost-acceptance-rates"
+    alt_urls: []
+    type: html
+    expected_title: "Boost acceptance rates"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Acquirer levers for acceptance: intelligent acceptance (message optimisation, retries), network tokens, account updater, local acquiring"
+
+  - id: g19-021
+    label: "Adyen Docs — Adyen Uplift (Protect, Tokenize, Authenticate, Optimize, Personalize)"
+    source: "Adyen"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://docs.adyen.com/uplift"
+    alt_urls: []
+    type: html
+    expected_title: "Adyen Uplift"
+    effective_date: "2026"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Adyen's conversion suite: risk/false-decline tuning, network tokens, 3DS exemption strategy, intelligent routing and Auto Rescue retries in one optimisation loop"
+
+  # ── Tier 1B — Payment orchestration & routing ───────────────────────────────
+
+  - id: g19-022
+    label: "Stripe Docs — Orchestration (multi-processor routing and retries)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://docs.stripe.com/payments/orchestration"
+    alt_urls: []
+    type: html
+    expected_title: "Orchestration"
+    effective_date: "2025"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Routing rules across Stripe and third-party processors, retries/failover, vaulted credentials forwarding — the PSP-hosted orchestration model"
+
+  # ── Tier 1A — Idempotency & safe retries ────────────────────────────────────
+
+  - id: g19-023
+    label: "IETF HTTPAPI WG — The Idempotency-Key HTTP Header Field (draft-ietf-httpapi-idempotency-key-header-09)"
+    source: "Internet Engineering Task Force"
+    regulator: IETF
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1A"
+    url: "https://www.ietf.org/archive/id/draft-ietf-httpapi-idempotency-key-header-09.html"
+    alt_urls: []
+    type: html
+    expected_title: "The Idempotency-Key HTTP Header Field"
+    effective_date: ""
+    status: consultation
+    licence: public
+    access: open
+    also_in: [G09, G13]
+    notes: "Emerging standard for making POST/PATCH fault-tolerant: key uniqueness, fingerprinting, expiry, 409/422 error semantics (Internet-Draft, not yet an RFC)"
+
+  - id: g19-024
+    label: "Stripe API Reference — Idempotent requests"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://docs.stripe.com/api/idempotent_requests"
+    alt_urls: []
+    type: html
+    expected_title: "Idempotent requests"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "De-facto industry pattern: Idempotency-Key header, 24h key retention, replay of saved result including 500s, parameter-mismatch errors"
+
+  - id: g19-025
+    label: "Adyen Docs — API idempotency"
+    source: "Adyen"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://docs.adyen.com/development-resources/api-idempotency"
+    alt_urls: []
+    type: html
+    expected_title: "API idempotency"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "Idempotency-key semantics, key scope/expiry, transient errors and safe retry with exponential back-off for payments, captures, refunds"
+
+  # ── Tier 1B — Payment status models, refunds, reversals, disputes ───────────
+
+  - id: g19-026
+    label: "Stripe Docs — How PaymentIntents and SetupIntents work (payment status lifecycle)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://docs.stripe.com/payments/paymentintents/lifecycle"
+    alt_urls: []
+    type: html
+    expected_title: "How Payment Intents and Setup Intents work"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13, G14]
+    notes: "State machine requires_payment_method → requires_action → processing → requires_capture → succeeded/canceled — canonical payment status model"
+
+  - id: g19-027
+    label: "Adyen Docs — Result codes"
+    source: "Adyen"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: specification
+    tier: "1B"
+    url: "https://docs.adyen.com/online-payments/build-your-integration/payment-result-codes"
+    alt_urls: []
+    type: html
+    expected_title: "Result codes"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Authorised / Refused / Pending / Received / IdentifyShopper / ChallengeShopper / Error outcomes and when to rely on webhooks for final status"
+
+  - id: g19-028
+    label: "Stripe Docs — Refund and cancel payments"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://docs.stripe.com/refunds"
+    alt_urls: []
+    type: html
+    expected_title: "Refund and cancel payments"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Cancel (void/reversal before capture) vs refund after capture, partial refunds, refund failures and timing to cardholder"
+
+  - id: g19-029
+    label: "Adyen Docs — Reversal (cancel or refund)"
+    source: "Adyen"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://docs.adyen.com/online-payments/reversal"
+    alt_urls: []
+    type: html
+    expected_title: "Reversal"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Authorisation reversal vs refund semantics and the 'reverse when state unknown' pattern for timeouts — key for safe retries and fund release"
+
+  - id: g19-030
+    label: "Stripe Docs — Disputes (merchant dispute lifecycle and evidence)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://docs.stripe.com/disputes"
+    alt_urls: []
+    type: html
+    expected_title: "Disputes"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Merchant-side view of chargebacks: inquiry vs dispute, evidence windows, fees, dispute-rate monitoring; complements scheme guides in G04"
+
+  - id: g19-031
+    label: "Stripe Docs — 3D Secure authentication (frictionless vs challenge, liability shift)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://docs.stripe.com/payments/3d-secure"
+    alt_urls: []
+    type: html
+    expected_title: "3D Secure authentication"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04, G15]
+    notes: "Merchant view of 3DS2: frictionless flow, challenge rates, SCA exemptions, liability shift and conversion trade-off (EMVCo specs in G04)"
+
+  # ── Tier 1B — Merchant onboarding, reserves & payouts ──────────────────────
+
+  - id: g19-032
+    label: "Stripe Docs — Required verification information (Connect KYC/KYB by country)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://docs.stripe.com/connect/required-verification-information"
+    alt_urls: []
+    type: html
+    expected_title: "Required verification information"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Country-by-country merchant onboarding data requirements (incl. SG, AE, IN, UK, EU) for platforms/sub-merchants"
+
+  - id: g19-033
+    label: "Stripe Docs — Set reserves on your connected accounts"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://docs.stripe.com/connect/connected-account-reserves"
+    alt_urls: []
+    type: html
+    expected_title: "Set reserves on your connected accounts"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G12]
+    notes: "Fixed vs rolling reserves, reserve holds and plans, 180-day maximum — mechanics of merchant risk reserves and payout deductions"
+
+  - id: g19-034
+    label: "Stripe Docs — Receive payouts (payout schedules and timing)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://docs.stripe.com/payouts"
+    alt_urls: []
+    type: html
+    expected_title: "Receive payouts"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G14]
+    notes: "Settlement-to-payout timing by country, payout schedules, balance types, negative balances and instant payouts"
+
+  # ── Tier 2 — Research: fraud vs false declines, authorization performance ───
+
+  - id: g19-035
+    label: "Visa Acceptance Solutions & MRC — 2026 Global eCommerce Payments & Fraud Report"
+    source: "Visa Acceptance Solutions / Merchant Risk Council"
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.visaacceptance.com/content/dam/documents/campaign/fraud-report/global-fraud-report-2026.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "2026 Global eCommerce Payments & Fraud Report"
+    effective_date: "2026"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Merchant survey: authorization/acceptance metrics, fraud rates, false-positive/order-rejection rates, retries and post-purchase abuse (supersedes the 2025 edition)"
+
+  - id: g19-036
+    label: "Visa Consulting & Analytics — Helping to maximize merchant success through authorization and fraud prevention"
+    source: "Visa Inc."
+    regulator: VISA
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://corporate.visa.com/content/dam/VCOM/corporate/services/documents/vca-helping-maximize-merchant-success.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Helping to maximize merchant success through authorization and fraud prevention"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "VCA analysis of approval-rate drivers, issuer/BIN segmentation, false declines vs fraud trade-off and data-quality levers"
+

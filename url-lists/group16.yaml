@@ -20,7 +20,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G08, G12]
+    also_in: [G08, G12, G21]
     notes: "Findex 2025 hub (141 economies, 2024 survey): account ownership, digital payments, mobile connectivity; links report and data"
 
   - id: g16-002
@@ -56,7 +56,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01, G02, G12]
+    also_in: [G01, G02, G12, G21]
     notes: "Replaces redirected payment_stats.htm: Red Book time series by country incl. fast payments, cards, credit transfers (CSV/SDMX)"
 
   - id: g16-004
@@ -90,7 +90,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G01, G02]
+    also_in: [G01, G02, G21]
     notes: "Latest Red Book commentary on 2024 data: fast payment share of cashless payments (~49% in EMEs), cards, mobile"
 
   # ── Tier 1B — Regional / national payment statistics ─────────────────
@@ -126,7 +126,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G01]
+    also_in: [G01, G21]
     notes: "Latest semi-annual euro-area release: volumes/values by instrument incl. instant credit transfers"
 
   - id: g16-008
@@ -160,7 +160,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: [G01]
+    also_in: [G01, G21]
     notes: "FRPS hub: triennial and annual supplement releases on ACH, card, check, alternative payments"
 
   - id: g16-010
@@ -211,7 +211,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G01, G02]
+    also_in: [G01, G02, G21]
     notes: "India digital payments volumes/values (UPI, IMPS, NEFT, cards, acceptance infrastructure); NPCI stats pages are WAF-blocked"
 
   - id: g16-013

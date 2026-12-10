@@ -1,0 +1,474 @@
+group: G21
+group_title: "Payments Strategy, Market Intelligence & Product Craft"
+folder: G21-strategy-market-intelligence
+last_reviewed: "2026-12-10"
+# Central documents held in other groups (not repeated here):
+#   G12/G16 — World Bank Global Findex 2025 (report + hub), Little Data Book 2025, Findex Arab-countries note.
+#   G16 — BIS CPMI Red Book statistics (data portal + methodology, CPMI Brief 12), ECB payments statistics (portal +
+#         H2 2025 release), Federal Reserve Payments Study (2025 triennial findings, top-line volumes), RBI Monthly
+#         Payment System Indicators (Oct 2026), IMF Financial Access Survey.
+#   G12/G15 — ECB SPACE 2026 study; Fed Diary of Consumer Payment Choice 2026; RBA card cost reviews.
+#   G05 — FSB G20 cross-border roadmap consolidated progress reports 2024/2025/2026 incl. KPI reports.
+#   G05/G12 — World Bank Remittance Prices Worldwide.  G01 — World Bank Global Payment Systems Survey.
+#   G02 — RBI Payments Vision 2025.  G09 — HM Treasury National Payments Vision.
+# mckinsey.com, bcg.com, SEC EDGAR, owners.wise.com and ukfinance.org.uk refuse scripted downloads (403 /
+# connection reset) — those entries are access: blocked (link-only stub; drop the PDF into _manual/).
+documents:
+
+  # ── Tier 0 — Global payments revenue pools & industry outlook ────────────────
+
+  - id: g21-001
+    label: "McKinsey — The 2026 Global Payments Report: Operational excellence in an invisible world (Sep 2026)"
+    source: "McKinsey & Company"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.mckinsey.com/industries/financial-services/our-insights/global-payments-report"
+    alt_urls: []
+    type: html
+    expected_title: "Global Payments Report"
+    effective_date: "2026-09-25"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G12]
+    notes: "Global payments revenue pools from the McKinsey Global Payments Map (~$2.5T), slowing growth, value shifting to the control layer, rails competition, agentic payments; mckinsey.com unreachable from verifier (connection reset) — URL confirmed via search"
+
+  - id: g21-002
+    label: "BCG — 2026 Global Payments Report: The Burden of Proof (Sep 2026)"
+    source: "Boston Consulting Group"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.bcg.com/publications/2026/global-payments-market-outlook-2030"
+    alt_urls: []
+    type: html
+    expected_title: "Global Payments Report"
+    effective_date: "2026-09-23"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G12]
+    notes: "Revenue pools ~$2.0T (2025) to ~$2.6T (2030) at ~5% CAGR, valuation discount of payments firms, payment sovereignty, merchant survey; bcg.com returns 403 (Akamai) to scripts — page and PDF download confirmed via WebFetch/search"
+
+  - id: g21-003
+    label: "Capgemini — World Payments Report 2027: The rise of accelerated intelligent money in B2B payments (Sep 2026)"
+    source: "Capgemini Research Institute"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "0"
+    url: "https://www.capgemini.com/wp-content/uploads/2026/04/WPR_2027.pdf"
+    alt_urls: ["https://www.capgemini.com/de-de/wp-content/uploads/sites/8/2026/09/Capgemini-World-Payments-Report-2027.pdf"]
+    type: pdf
+    expected_title: "World Payments Report 2027"
+    effective_date: "2026-09-24"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G06, G08]
+    notes: "22nd edition: B2B/cross-border pain points, stablecoins/tokenised deposits/wCBDC ('accelerated intelligent money'), $230bn bank payments revenue at risk; corporate and bank executive surveys"
+
+  - id: g21-004
+    label: "McKinsey — Charting a path to increasing transaction banking value by 50 percent"
+    source: "McKinsey & Company"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.mckinsey.com/industries/financial-services/our-insights/charting-a-path-to-increasing-transaction-banking-value-by-50-percent"
+    alt_urls: []
+    type: html
+    expected_title: "increasing transaction banking value"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G03, G06, G12]
+    notes: "Transaction-banking P&L: ~$1.3T revenue pool across wholesale payments, trade finance and liquidity/deposits; levers for value creation; mckinsey.com unreachable from verifier — URL confirmed via search"
+
+  # ── Tier 1B — Competitor annual reports, 10-Ks and shareholder letters ────────
+
+  - id: g21-005
+    label: "Adyen — 2025 Annual Report & Consolidated Financial Statements (Mar 2026)"
+    source: "Adyen N.V."
+    regulator: INDUSTRY
+    jurisdiction: EU
+    doc_type: report
+    tier: "1B"
+    url: "https://brand.adyen.com/api/asset/eyJjbGllbnRJZCI6bnVsbCwiaWQiOjEyMjMwOCwidGltZXN0YW1wIjoxNzc1NTY0MjQ0LCJ2ZXJzaW9uIjoxNzcyNjkwMjA3fQ:adyen:DEcCEo4XPo3eDfzj-fjMZ366g2pQkuoZMPARCHC5BoE/download"
+    alt_urls: []
+    type: pdf
+    expected_title: "2025 Annual Report"
+    effective_date: "2026-03-05"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G19]
+    notes: "Verified PDF (233 pp) but 138 MB exceeds the builder's 80 MB limit and brand.adyen.com robots.txt disallows bots — link-only; landing page https://investors.adyen.com/financials/2025. FY2025 processed volume ~EUR 1.39T, net revenue ~EUR 2.36bn, unified platform strategy"
+
+  - id: g21-006
+    label: "Adyen — H1 2026 Shareholder letter"
+    source: "Adyen N.V."
+    regulator: INDUSTRY
+    jurisdiction: EU
+    doc_type: report
+    tier: "1B"
+    url: "https://brand.adyen.com/api/asset/eyJjbGllbnRJZCI6bnVsbCwiaWQiOjEzNjc2OSwidGltZXN0YW1wIjoxNzg2NjAzNzE2LCJ2ZXJzaW9uIjoxNzg2NjAzNzExfQ:adyen:XGlhBkieVPoOb5QUYl1kHKT87C66iBYXjr2Pk52kHIE/download"
+    alt_urls: []
+    type: pdf
+    expected_title: "H1 2026 Shareholder letter"
+    effective_date: "2026"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G19]
+    notes: "brand.adyen.com robots.txt disallows bots — link-only (verified PDF, 46 pp; landing page https://investors.adyen.com/financials/h1-2026-c2a1a). Latest Adyen half-year letter: volume and take-rate by segment (digital, unified commerce, platforms), cost discipline, product roadmap — competitor teardown input"
+
+  - id: g21-007
+    label: "Stripe — 2025 annual letter (Feb 2026)"
+    source: "Stripe"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://stripe.com/annual-updates/2025"
+    alt_urls: []
+    type: html
+    expected_title: "Stripe’s 2025 annual letter"
+    effective_date: "2026-02"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G19, G20]
+    notes: "$1.9T total volume (+34%), stablecoin/Bridge growth, Agentic Commerce Protocol, revenue suite ~$1bn run-rate, product strategy — the only public 'annual report' from a private PSP"
+
+  - id: g21-008
+    label: "Visa — Form 10-K for fiscal year 2026 (FYE 30 Sep 2026, filed Nov 2026)"
+    source: "Visa Inc. (SEC EDGAR)"
+    regulator: SEC
+    jurisdiction: US
+    doc_type: report
+    tier: "1B"
+    url: "https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000134/v-20260930.htm"
+    alt_urls: []
+    type: html
+    expected_title: "Visa Inc."
+    effective_date: "2026-11"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G04]
+    notes: "Latest Visa 10-K: business model, network/value-added services revenue, client incentives, litigation and regulatory risks; SEC EDGAR blocks undeclared automated clients (403) — URL confirmed via search"
+
+  - id: g21-009
+    label: "Visa — Fiscal 2025 Annual Report (incl. Form 10-K)"
+    source: "Visa Inc."
+    regulator: INDUSTRY
+    jurisdiction: US
+    doc_type: report
+    tier: "1B"
+    url: "https://s29.q4cdn.com/385744025/files/doc_downloads/2025/Visa-Fiscal-2025-Annual-Report.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Annual Report 2025"
+    effective_date: "2025-11"
+    status: superseded
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Downloadable Visa annual report with CEO letter and FY2025 10-K; kept as the open copy until the FY2026 annual report PDF is posted"
+
+  - id: g21-010
+    label: "Mastercard — Form 10-K for fiscal year 2025 (filed Feb 2026)"
+    source: "Mastercard Incorporated"
+    regulator: INDUSTRY
+    jurisdiction: US
+    doc_type: report
+    tier: "1B"
+    url: "https://s25.q4cdn.com/479285134/files/doc_financials/2025/q4/MA-12-31-2025-10-K-as-filed-with-standard-exhibits.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Mastercard Incorporated"
+    effective_date: "2026-02-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04]
+    notes: "Net revenue $32.8bn (+16%), payment network vs value-added services and solutions, open banking/A2A and tokenisation strategy, regulatory risk (interchange, routing)"
+
+  - id: g21-011
+    label: "PayPal — 2025 Annual Report and 2026 Proxy Statement (incl. Form 10-K)"
+    source: "PayPal Holdings, Inc."
+    regulator: INDUSTRY
+    jurisdiction: US
+    doc_type: report
+    tier: "1B"
+    url: "https://pdf.dfcfw.com/pdf/H2_AN202604081821052155_1.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "2025 Annual Report"
+    effective_date: "2026-04"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G19]
+    notes: "Third-party mirror (East Money) of PayPal's 2025 annual report package with new-CEO letter and FY2025 10-K: branded checkout, Braintree, Venmo, PayPal World/agentic commerce; official copy on investor.pypl.com"
+
+  - id: g21-012
+    label: "Wise — Annual Report and Accounts 2026 (FY to 31 Mar 2026)"
+    source: "Wise Limited (formerly Wise plc)"
+    regulator: INDUSTRY
+    jurisdiction: UK
+    doc_type: report
+    tier: "1B"
+    url: "https://wise.gcs-web.com/static-files/98dfe75b-6f0d-49a6-96c5-aece68c07816"
+    alt_urls: []
+    type: pdf
+    expected_title: "Annual Report and Accounts 2026"
+    effective_date: "2026-06"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G05]
+    notes: "Cross-border infrastructure strategy (Wise Platform, direct scheme access), take-rate reductions, US listing and Wise Group plc holding-company restructuring; owners.wise.com returns 403 (Akamai) — URL confirmed via search"
+
+  - id: g21-013
+    label: "Wise — FY26 Results announcement (Jun 2026)"
+    source: "Wise Group plc (RNS via Investegate)"
+    regulator: INDUSTRY
+    jurisdiction: UK
+    doc_type: report
+    tier: "1B"
+    url: "https://www.investegate.co.uk/announcement/rns/wise-class-a--wise/wise-fy26-results/9637901"
+    alt_urls: []
+    type: html
+    expected_title: "Wise FY26 Results"
+    effective_date: "2026-06-26"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Open copy of FY26 results: cross-border volume, active customers, underlying income, take rate and interest income — key Wise KPIs"
+
+  - id: g21-014
+    label: "Network International — Annual Report and Accounts 2023 (last public annual report)"
+    source: "Network International Holdings plc"
+    regulator: INDUSTRY
+    jurisdiction: AE
+    doc_type: report
+    tier: "1C"
+    url: "https://investors.networkinternational.ae/media/1552/net-ar23-270324-2200.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Network International Holdings Plc Annual Report and Accounts"
+    effective_date: "2024-03"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G04, G19]
+    notes: "UAE/MEA acquirer and issuer processor: merchant solutions vs outsourced processing economics; last report before Brookfield take-private (completed Sep 2024)"
+
+  - id: g21-015
+    label: "Airwallex — 2025 End of Year Mission Update (CEO letter)"
+    source: "Airwallex"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.airwallex.com/en-us/blog/2025-eoy-mission-update"
+    alt_urls: []
+    type: html
+    expected_title: "2025 End of Year Mission Update"
+    effective_date: "2025-12"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Private competitor disclosure: crossed US$1bn ARR in Oct 2025 (~90% YoY growth), market and product expansion — Airwallex teardown input"
+
+  # ── Tier 1C — Central-bank payment statistics (priority markets) ─────────────
+
+  - id: g21-016
+    label: "MAS — Semi-Annual Retail Payment Statistics (H2 2025)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: statistics
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/statistics/payment-statistics/semi-annual-retail-payment-statistics/retail-payment-statistics-h2-2025.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Retail Payment Statistics"
+    effective_date: "2026"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G01, G02, G16]
+    notes: "Singapore volumes/values for cheques, GIRO, FAST, cards and e-payments by half-year 2024–2025; index page https://www.mas.gov.sg/statistics/payment-statistics/semi-annual-retail-payment-statistics"
+
+  - id: g21-017
+    label: "CBUAE — Monthly Statistical Bulletin: Monetary & Financial Statistics (September 2026)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: statistics
+    tier: "1C"
+    url: "https://centralbank.ae/media/cysbl3ar/statistical-bulletin-september-2026.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Monthly Statistical Bulletin"
+    effective_date: "2026-11"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02, G03, G16]
+    notes: "Latest bulletin (published Nov 2026) incl. UAE Domestic Fund Transfer System (UAEFTS) statistics, cheque clearing, banking network and monetary aggregates"
+
+  - id: g21-018
+    label: "MAS — Annual Report 2025/2026: Innovative and Inclusive Financial Centre (payments chapter)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: report
+    tier: "1C"
+    url: "https://www.mas.gov.sg/publications/annual-report/2026/annual-report-2025-2026/innovative-and-inclusive-financial-centre"
+    alt_urls: []
+    type: html
+    expected_title: "Innovative and Inclusive Financial Centre"
+    effective_date: "2026-07-28"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G02, G08]
+    notes: "MAS FY2025/26 review of payments and fintech: PayNow/FAST and cross-border linkages, tokenisation (Project Guardian/BLOOM), payments licensing and market development"
+
+  - id: g21-019
+    label: "UK Finance — UK Payment Markets Report 2026: Summary (Aug 2026)"
+    source: "UK Finance"
+    regulator: INDUSTRY
+    jurisdiction: UK
+    doc_type: statistics
+    tier: "1C"
+    url: "https://www.ukfinance.org.uk/system/files/2026-08/PaymentMarketsReport_2026Summary.pdf"
+    alt_urls: []
+    type: pdf
+    expected_title: "Payment Markets Report"
+    effective_date: "2026-08-19"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: [G01, G15]
+    notes: "UK 2025 payment volumes (49.7bn, +2%), debit card dominance, mobile wallets, forecasts to 2035 (full report paid); ukfinance.org.uk returns 403 to scripts — URL confirmed via search"
+
+  - id: g21-020
+    label: "ACI Worldwide — Prime Time for Real-Time global payments report (latest: 2024 edition)"
+    source: "ACI Worldwide / GlobalData"
+    regulator: INDUSTRY
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.aciworldwide.com/real-time-payments-report"
+    alt_urls: []
+    type: html
+    expected_title: "Prime time for real-time"
+    effective_date: "2024-04"
+    status: reference
+    licence: restricted
+    access: open
+    also_in: [G02]
+    notes: "Real-time payment volumes by country (266bn transactions in 2023, forecast 575bn by 2028) and economic impact; download is form-gated; no newer edition found as of Dec 2026"
+
+  # ── Tier 2 — Product strategy, discovery & communication (books) ─────────────
+
+  - id: g21-021
+    label: "Marty Cagan — INSPIRED: How to Create Tech Products Customers Love (2nd ed., 2017)"
+    source: "Silicon Valley Product Group / Wiley"
+    regulator: BOOK
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "2"
+    url: "https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/"
+    alt_urls: []
+    type: html
+    expected_title: "INSPIRED"
+    effective_date: "2017"
+    status: reference
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "Empowered product teams, product discovery vs delivery, risk types (value, usability, feasibility, viability) — reference model for the product operating model"
+
+  - id: g21-022
+    label: "Teresa Torres — Continuous Discovery Habits (2021)"
+    source: "Product Talk"
+    regulator: BOOK
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "2"
+    url: "https://www.producttalk.org/continuous-discovery-habits/"
+    alt_urls: []
+    type: html
+    expected_title: "Continuous Discovery Habits"
+    effective_date: "2021"
+    status: reference
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "Opportunity solution trees, weekly customer interviews, assumption testing — discovery cadence for payments products"
+
+  - id: g21-023
+    label: "Richard Rumelt — Good Strategy Bad Strategy: The Difference and Why It Matters (2011)"
+    source: "Crown Business / Penguin Random House"
+    regulator: BOOK
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "2"
+    url: "https://www.penguinrandomhouse.com/books/208668/good-strategy-bad-strategy-by-richard-rumelt/"
+    alt_urls: []
+    type: html
+    expected_title: "Good Strategy Bad Strategy"
+    effective_date: "2011"
+    status: reference
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "Strategy kernel (diagnosis, guiding policy, coherent actions) — basis for market prioritisation and right-to-win arguments"
+
+  - id: g21-024
+    label: "Melissa Perri — Escaping the Build Trap: How Effective Product Management Creates Real Value (2018)"
+    source: "O'Reilly Media"
+    regulator: BOOK
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "2"
+    url: "https://melissaperri.com/book"
+    alt_urls: []
+    type: html
+    expected_title: "Build Trap"
+    effective_date: "2018"
+    status: reference
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "Outcome-oriented product management, strategy deployment, product KPIs and portfolio decisions (build/buy/partner trade-offs)"
+
+  - id: g21-025
+    label: "Barbara Minto — The Pyramid Principle: Logic in Writing and Thinking"
+    source: "Barbara Minto / Pearson (FT Prentice Hall)"
+    regulator: BOOK
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "2"
+    url: "https://www.barbaraminto.com/"
+    alt_urls: []
+    type: html
+    expected_title: "Pyramid Principle"
+    effective_date: ""
+    status: reference
+    licence: restricted
+    access: open
+    also_in: []
+    notes: "Top-down, MECE structuring of recommendations — standard for strategy memos, board papers and business cases"

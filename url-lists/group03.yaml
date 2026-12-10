@@ -145,7 +145,7 @@ documents:
     status: reference
     licence: public
     access: open
-    also_in: [G01]
+    also_in: [G01, G21]
     notes: "Current home of CPMI Red Book statistics incl. RTGS/LVPS volumes and values (old payment_stats URL redirects to generic page)"
   - id: g03-011
     label: "Federal Reserve — Operating Circular 6: Funds Transfers through the Fedwire Funds Service (Jan 2026)"

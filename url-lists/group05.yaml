@@ -81,7 +81,7 @@ documents:
     status: superseded
     licence: public
     access: open
-    also_in: []
+    also_in: [G21]
     notes: "Replaces 404 2022 report and 2023 HTML link; 2024 progress on priority themes"
   - id: g05-006
     label: "FSB — Annual Progress Report on Meeting the Targets: 2024 Report on Key Performance Indicators"
@@ -113,7 +113,7 @@ documents:
     status: superseded
     licence: public
     access: open
-    also_in: []
+    also_in: [G21]
     notes: "First report integrating progress and KPI monitoring; finds limited end-user gains"
   - id: g05-008
     label: "FSB — G20 Roadmap for Enhancing Cross-border Payments: Consolidated progress report for 2026"
@@ -129,7 +129,7 @@ documents:
     status: in-force
     licence: public
     access: open
-    also_in: []
+    also_in: [G21]
     notes: "Latest G20 roadmap progress and KPI status ahead of 2027 target date"
   - id: g05-009
     label: "CPMI — Enhancing cross-border payments: building blocks of a global roadmap (Stage 2 report, 2020)"
@@ -369,7 +369,7 @@ documents:
     status: reference
     licence: public
     access: blocked
-    also_in: []
+    also_in: [G21]
     notes: "Quarterly remittance cost database (SDG 3% target); Cloudflare 403 from verifier, exists"
   - id: g05-029
     label: "MAS — Cross-border Payment Linkages"
