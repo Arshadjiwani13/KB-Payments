@@ -58,3 +58,10 @@ def test_repository_manifests_have_no_errors():
     manifests, errors, _ = load_all(REPO_ROOT / "url-lists", GROUPS)
     assert manifests, "no manifests found in url-lists/"
     assert errors == [], "\n".join(errors)
+
+
+def test_repository_manifests_have_no_duplicate_urls():
+    """Each document is stored once; other groups reference it through also_in."""
+    _, _, warnings = load_all(REPO_ROOT / "url-lists", GROUPS)
+    dupes = [w for w in warnings if "same URL" in w]
+    assert dupes == [], "\n".join(dupes)
