@@ -1,111 +1,475 @@
 group: G11
 group_title: "FMI Governance & Regulation"
 folder: G11-fmi-governance
+last_reviewed: "2026-12-10"
 
 documents:
 
-  # ── Tier 0 — PFMI Foundations ─────────────────────────────────────────
+  # ── Tier 0 — Global context ──────────────────────────────────────────
 
-  - id: g11-G1
+  - id: g11-001
     label: "Wikipedia — Financial Market Infrastructure"
     source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
     url: "https://en.wikipedia.org/wiki/Financial_market_infrastructure"
     type: html
-    notes: "FMI concept overview — payment systems, CSDs, CCPs, TRs — PFMI context"
+    expected_title: "Financial market infrastructure - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Concept overview of FMIs (payment systems, CSDs, SSSs, CCPs, TRs) and the PFMI context"
 
-  - id: g11-G2
-    label: "BIS CPMI — Payment Statistics Glossary"
-    source: "Bank for International Settlements"
+  - id: g11-002
+    label: "BIS CPMI — CPMI Glossary"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: glossary
     tier: "0"
-    url: "https://www.bis.org/cpmi/publ/d00b.htm"
+    url: "https://www.bis.org/committees/cpmi/glossary"
     type: html
-    notes: "BIS CPMI glossary of payment, clearing, and settlement terms"
+    expected_title: "CPMI glossary"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: [G01]
+    notes: "Authoritative definitions of payment, clearing and settlement terms (finality, DvP, netting, RTGS, etc.)"
 
-  # ── Tier 1A — PFMI Core Documents ────────────────────────────────────
+  # ── Tier 1A — CPMI-IOSCO standards ───────────────────────────────────
 
-  - id: g11-D1
-    label: "BIS CPMI / IOSCO — Principles for Financial Market Infrastructures (d101a)"
-    source: "Bank for International Settlements / IOSCO"
+  - id: g11-003
+    label: "CPSS-IOSCO — Principles for Financial Market Infrastructures (PFMI, April 2012)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: standard
     tier: "1A"
-    url: "https://www.bis.org/cpmi/publ/d101a.pdf"
+    url: "https://www.bis.org/publications/principles-financial-market-infrastructures.pdf"
     type: pdf
-    notes: "PFMI — 24 principles for FMIs (payment systems, CSDs, CCPs, TRs) — definitive standard"
+    expected_title: "Principles for financial market infrastructures"
+    effective_date: "2012-04"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "The 24 principles and 5 authority responsibilities (incl. Responsibility B oversight, E cooperation) — global FMI standard"
 
-  - id: g11-D2
-    label: "BIS CPMI / IOSCO — Assessment Methodology for PFMI (d106)"
-    source: "Bank for International Settlements / IOSCO"
+  - id: g11-004
+    label: "CPSS-IOSCO — PFMI: Disclosure Framework and Assessment Methodology (Dec 2012)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: framework
     tier: "1A"
-    url: "https://www.bis.org/cpmi/publ/d106.pdf"
+    url: "https://www.bis.org/publications/principles-financial-market-infrastructures-disclosure-framework-and-assessment-methodology.pdf"
     type: pdf
-    notes: "PFMI assessment methodology — rating scale, key considerations, disclosure framework"
+    expected_title: "Disclosure framework and Assessment methodology"
+    effective_date: "2012-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Template for FMI public disclosures and the rating methodology (observed/broadly/partly/not observed) used by overseers and IMF/WB"
 
-  - id: g11-D3
-    label: "BIS CPMI / IOSCO — Recovery of Financial Market Infrastructures (d162)"
-    source: "Bank for International Settlements / IOSCO"
+  - id: g11-005
+    label: "CPMI-IOSCO — Recovery of Financial Market Infrastructures (Oct 2014, revised July 2017)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1A"
-    url: "https://www.bis.org/cpmi/publ/d162.pdf"
+    url: "https://www.bis.org/publications/recovery-financial-market-infrastructures-revised-report.pdf"
     type: pdf
-    notes: "CPMI-IOSCO guidance on FMI recovery planning — tools, triggers, governance"
+    expected_title: "Recovery of financial market infrastructures"
+    effective_date: "2017-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Guidance on FMI recovery plans and tools (loss allocation, liquidity shortfalls, replenishment, wind-down) under PFMI 3 and 15"
 
-  # ── Tier 1B — FSB Resolution and Oversight ───────────────────────────
-
-  - id: g11-D4
-    label: "FSB — Key Attributes of Effective Resolution Regimes for Financial Institutions"
+  - id: g11-006
+    label: "FSB — Key Attributes of Effective Resolution Regimes for Financial Institutions (revised 2024, incl. FMI annex)"
     source: "Financial Stability Board"
-    tier: "1B"
-    url: "https://www.fsb.org/wp-content/uploads/r_141015.pdf"
+    regulator: FSB
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://www.fsb.org/uploads/P250424-3.pdf"
     type: pdf
-    notes: "FSB Key Attributes — FMI resolution annex, bail-in, continuity of critical services"
+    expected_title: "Key Attributes of Effective Resolution Regimes"
+    effective_date: "2024-04-25"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Resolution standard; Appendix II-Annex 1 sets FMI and FMI-participant resolution (updated 2024 for CCP resources and tools)"
 
-  - id: g11-D5
-    label: "BIS CPMI — Oversight of Payment and Settlement Systems"
-    source: "Bank for International Settlements"
-    tier: "1B"
-    url: "https://www.bis.org/cpmi/publ/d126.pdf"
+  - id: g11-007
+    label: "CPMI-IOSCO — Guidance on Cyber Resilience for Financial Market Infrastructures (June 2016)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.bis.org/publications/guidance-cyber-resilience-financial-market-infrastructures.pdf"
     type: pdf
-    notes: "BIS CPMI central bank oversight framework for payment and settlement systems"
+    expected_title: "Guidance on cyber resilience for financial market infrastructures"
+    effective_date: "2016-06"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Cyber guidance supplementing PFMI 17: governance, identification, protection, detection, response/recovery (2-hour RTO), testing"
 
-  - id: g11-D6
-    label: "BIS CPMI — Non-Banks in Retail Payments (d109)"
-    source: "Bank for International Settlements"
+  - id: g11-008
+    label: "CPMI-IOSCO — Cyber Resilience Toolkit: Practical Considerations for FMIs (Sept 2026)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: guideline
     tier: "1B"
-    url: "https://www.bis.org/cpmi/publ/d109.pdf"
+    url: "https://www.bis.org/publications/cpmi-iosco-cyber-resilience-toolkit-practical-considerations-fmis.pdf"
     type: pdf
-    notes: "BIS CPMI report on non-bank participation in payment systems — access policy"
+    expected_title: "Cyber resilience toolkit"
+    effective_date: "2026-09"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G10]
+    notes: "Latest practical toolkit for FMIs implementing the 2016 cyber guidance and operational resilience expectations"
 
-  # ── Tier 1C — Regulatory Frameworks ──────────────────────────────────
+  - id: g11-009
+    label: "CPMI-IOSCO — FMIs' Reliance on Third-Party Service Providers: Challenges and Risks (Discussion paper, Sept 2026)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "1B"
+    url: "https://www.bis.org/publications/cpmi-iosco-fmis-reliance-third-party-service-providers-challenges-and-risks.pdf"
+    type: pdf
+    expected_title: "reliance on third- party service providers"
+    effective_date: "2026-09"
+    status: consultation
+    licence: public
+    access: open
+    also_in: []
+    notes: "Operational-resilience discussion paper on cloud/ICT concentration and third-party risk at FMIs; consultation open late 2026"
 
-  - id: g11-D7
-    label: "ECB — Oversight Framework for Electronic Payment Instruments, Schemes and Arrangements (PISA)"
+  - id: g11-010
+    label: "CPMI-IOSCO — Implementation Monitoring of the PFMI: Level 3 Assessment on General Business Risks (Nov 2025)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: report
+    tier: "2"
+    url: "https://www.bis.org/publications/implementation-monitoring-pfmi-level-3-assessment-general-business-risks.pdf"
+    type: pdf
+    expected_title: "Level 3 assessment on general business risks"
+    effective_date: "2025-11"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Outcome review of PFMI Principle 15 across 34 FMIs in 27 jurisdictions — shows how payment systems apply recovery/wind-down capital"
+
+  - id: g11-011
+    label: "CPMI-IOSCO — FMIs' Management of General Business Risks and Losses: Further Guidance to the PFMI (Consultative, Nov 2025)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.bis.org/publications/fmis-management-general-business-risks-and-general-business-losses-further-guidance-pfmi-consultative-report.pdf"
+    type: pdf
+    expected_title: "management of general business risks and general business losses"
+    effective_date: "2025-11"
+    status: consultation
+    licence: public
+    access: open
+    also_in: []
+    notes: "Proposed further PFMI guidance on identifying, capitalising and covering general business losses (Principles 3 and 15)"
+
+  - id: g11-012
+    label: "CPMI-IOSCO — Application of the PFMI to Stablecoin Arrangements (July 2022)"
+    source: "Bank for International Settlements — CPMI / IOSCO"
+    regulator: CPMI-IOSCO
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.bis.org/publications/application-principles-financial-market-infrastructures-stablecoin-arrangements-final-version.pdf"
+    type: pdf
+    expected_title: "Application of the Principles for Financial Market Infrastructures to stablecoin arrangements"
+    effective_date: "2022-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "How PFMI governance, risk management, settlement finality and money settlement apply to systemically important stablecoin arrangements"
+
+  - id: g11-013
+    label: "CPSS — Central Bank Oversight of Payment and Settlement Systems (May 2005)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1B"
+    url: "https://www.bis.org/publications/central-bank-oversight-payment-and-settlement-systems.pdf"
+    type: pdf
+    expected_title: "Central bank oversight of payment and settlement systems"
+    effective_date: "2005-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Foundational principles for central bank oversight (transparency, standards, powers, consistency, cooperation); basis for PFMI Responsibilities"
+
+  - id: g11-014
+    label: "CPMI — Distributed Ledger Technology in Payment, Clearing and Settlement: An Analytical Framework (Feb 2017)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "2"
+    url: "https://www.bis.org/publications/distributed-ledger-technology-payment-clearing-and-settlement-analytical-framework.pdf"
+    type: pdf
+    expected_title: "Distributed ledger technology in payment, clearing and settlement"
+    effective_date: "2017-02"
+    status: reference
+    licence: public
+    access: open
+    also_in: [G13]
+    notes: "CPMI framework for assessing DLT arrangements: functionality, efficiency, safety (finality, operational, legal, governance) and wider implications"
+
+  # ── Tier 1C — Central bank oversight policies (EU, UK, US) ───────────
+
+  - id: g11-015
+    label: "ECB — Eurosystem Oversight Policy Framework (revised July 2016)"
     source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: framework
     tier: "1C"
-    url: "https://www.ecb.europa.eu/pub/pdf/other/ecb.pisoversightframework202110~e4af8b9f6e.en.pdf"
+    url: "https://www.ecb.europa.eu/pub/pdf/other/eurosystemoversightpolicyframework201607.en.pdf"
     type: pdf
-    notes: "ECB PISA framework — oversight of payment schemes and digital wallets in Eurozone"
+    expected_title: "Eurosystem oversight policy framework"
+    effective_date: "2016-07"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Eurosystem's mandate, scope, standards (SIPS Regulation, PFMI) and methods for overseeing payment systems and instruments"
 
-  - id: g11-D8
-    label: "Bank of England — Payment Systems Regulator (PSR) Framework"
+  - id: g11-016
+    label: "ECB — Eurosystem Oversight Framework for Electronic Payment Instruments, Schemes and Arrangements (PISA, Nov 2021)"
+    source: "European Central Bank"
+    regulator: ECB
+    jurisdiction: EU
+    doc_type: framework
+    tier: "1C"
+    url: "https://www.ecb.europa.eu/paym/pdf/consultations/ecb.PISApublicconsultation202111_1.en.pdf"
+    type: pdf
+    expected_title: "Eurosystem oversight framework for electronic payment instruments"
+    effective_date: "2021-11"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "PISA framework for card schemes, credit transfer/direct debit schemes, e-wallets and crypto-asset transfer arrangements"
+
+  - id: g11-017
+    label: "Bank of England — The Bank of England's Approach to Financial Market Infrastructure Supervision (2024)"
+    source: "Bank of England"
+    regulator: BOE
+    jurisdiction: GB
+    doc_type: framework
+    tier: "1C"
+    url: "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability/financial-market-infrastructure-supervision/the-boes-approach-to-fmi-supervision.pdf"
+    type: pdf
+    expected_title: "approach to financial market infrastructure supervision"
+    effective_date: "2024-11"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "How the BoE supervises CCPs, CSDs and recognised payment system operators (incl. FPS, CHAPS, card schemes) — principles and tools"
+
+  - id: g11-018
+    label: "Federal Reserve — Policy on Payment System Risk (as amended July 2023)"
+    source: "Board of Governors of the Federal Reserve System"
+    regulator: FRB
+    jurisdiction: US
+    doc_type: framework
+    tier: "1C"
+    url: "https://www.federalreserve.gov/paymentsystems/files/psr_policy.pdf"
+    type: pdf
+    expected_title: "Federal Reserve Policy on Payment System Risk"
+    effective_date: "2023-07-20"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Fed risk-management expectations for FMIs (Part I, PFMI-based) and intraday credit/daylight overdraft policy (Part II)"
+
+  - id: g11-019
+    label: "UK PSR — Regulatory Framework (legislation, directions, guidance)"
     source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: overview
     tier: "1C"
-    url: "https://www.psr.org.uk/about-us/how-we-work/"
+    url: "https://www.psr.org.uk/how-we-regulate/regulatory-framework/"
     type: html
-    notes: "PSR regulatory framework for UK payment systems — designation, access, governance"
+    expected_title: "Regulatory framework | Payment Systems Regulator"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "PSR powers under FSBRA 2013 over designated payment systems: general/specific directions, access, governance; PSR being folded into the FCA"
 
-  # ── Tier 2 — Academic and Policy References ───────────────────────────
+  # ── Tier 1C — Target-market FMI regimes (SG, AE, SA, IN) ─────────────
 
-  - id: g11-D9
-    label: "BIS CPMI — Distributed Ledger Technology in Payment, Clearing and Settlement (d157)"
-    source: "Bank for International Settlements"
-    tier: "2"
-    url: "https://www.bis.org/cpmi/publ/d157.pdf"
+  - id: g11-020
+    label: "MAS — Supervision of Financial Market Infrastructures in Singapore (monograph, revised Jan 2026)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: framework
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas/news-and-publications/monographs-and-information-papers/monograph---supervision-of-financial-market-infrastructures-in-singapore-2026.pdf"
     type: pdf
-    notes: "BIS CPMI analytical framework for DLT in FMIs — governance, risk, oversight considerations"
+    expected_title: "SUPERVISION OF FINANCIAL MARKET INFRASTRUCTURES IN SINGAPORE"
+    effective_date: "2026-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "MAS's oversight approach for designated payment systems (MEPS+, FAST, GIRO etc.) and other FMIs under the PS Act and SFA; PFMI adoption"
 
-  - id: g11-D10
-    label: "IMF — Financial Sector Assessment Program (FSAP) — Payments Module"
-    source: "International Monetary Fund"
-    tier: "2"
-    url: "https://www.imf.org/en/About/Factsheets/Sheets/2016/08/01/16/14/Financial-Sector-Assessment-Program"
+  - id: g11-021
+    label: "Singapore — Payment Services Act 2019 (Singapore Statutes Online)"
+    source: "Attorney-General's Chambers Singapore"
+    regulator: AGC-SG
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://sso.agc.gov.sg/Act/PSA2019"
     type: html
-    notes: "IMF FSAP overview — payment system assessment methodology used in country reviews"
+    expected_title: "Payment Services Act 2019"
+    effective_date: "2020-01-28"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Part 3 empowers MAS to designate and regulate payment systems (successor to the Payment Systems (Oversight) Act)"
+
+  - id: g11-022
+    label: "Singapore — Payment and Settlement Systems (Finality and Netting) Act 2002"
+    source: "Attorney-General's Chambers Singapore"
+    regulator: AGC-SG
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://sso.agc.gov.sg/Act/PSSFNA2002"
+    type: html
+    expected_title: "Payment and Settlement Systems (Finality and Netting) Act"
+    effective_date: "2002"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G03]
+    notes: "Settlement finality and netting protection for MAS-designated systems against insolvency; SSO returned 403/504 for this Act here"
+
+  - id: g11-023
+    label: "CBUAE — Large Value Payment Systems Regulation (Circular 9/2020)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1627_VER1.pdf"
+    type: pdf
+    expected_title: "Large Value Payment Systems Regulation"
+    effective_date: "2021-02-10"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03]
+    notes: "Licensing, designation and PFMI-based oversight of LVPS in the UAE (bilingual EN/AR)"
+
+  - id: g11-024
+    label: "CBUAE — Retail Payment Systems Regulation"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_1494_VER1.pdf"
+    type: pdf
+    expected_title: "Retail Payment Systems Regulation"
+    effective_date: "2021"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Licensing, designation and oversight of retail payment systems (incl. systemically important ones) in the UAE (bilingual EN/AR)"
+
+  - id: g11-025
+    label: "SAMA — Oversight Framework on Payment Systems and their Operators (2026)"
+    source: "Saudi Central Bank"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: framework
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/en/oversight-framework-payment-systems-and-their-operators"
+    type: html
+    expected_title: "Oversight Framework on Payment Systems and their Operators"
+    effective_date: "2026-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Replaces the Oversight Framework for Payments and Financial Settlement Systems; PFMI baseline applied proportionately (rulebook PDF SAMA_EN_10928 is image-only)"
+
+  - id: g11-026
+    label: "RBI — Payment and Settlement Systems Act, 2007 (as amended up to 2019)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=21042"
+    type: html
+    expected_title: "Official Website of Reserve Bank of India"
+    effective_date: "2008-08-12"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Statutory basis for RBI authorisation, regulation and oversight of payment systems and settlement finality (full text HTML; rbidocs PDF WAF-blocked)"
+
+  # ── Tier 2 — Assessments ─────────────────────────────────────────────
+
+  - id: g11-027
+    label: "IMF — Switzerland FSAP Technical Note on Financial Market Infrastructures and Fintech Oversight (Nov 2025)"
+    source: "International Monetary Fund"
+    regulator: IMF
+    jurisdiction: CH
+    doc_type: report
+    tier: "2"
+    url: "https://www.imf.org/en/publications/cr/issues/2025/11/24/switzerland-financial-sector-assessment-program-technical-note-on-financial-market-572036"
+    type: html
+    expected_title: "Financial Sector Assessment Program"
+    effective_date: "2025-11"
+    status: reference
+    licence: public
+    access: blocked
+    also_in: []
+    notes: "Recent example of an IMF FSAP FMI oversight technical note (PFMI alignment, SIX/SIC, foreign FMIs); imf.org returns 403 here"

@@ -1,119 +1,600 @@
 group: G10
 group_title: "Payment Risk, Fraud, Screening & Compliance"
 folder: G10-risk-fraud-compliance
+last_reviewed: "2026-12-10"
 
 documents:
 
-  # ── Tier 0 — Global AML/CFT Framework ─────────────────────────────────
+  # ── Tier 0 — Global context ──────────────────────────────────────────
 
-  - id: g10-G1
-    label: "FATF — The FATF Recommendations (2012, Updated 2023)"
-    source: "Financial Action Task Force"
+  - id: g10-001
+    label: "Wikipedia — Financial Action Task Force"
+    source: "Wikipedia"
+    regulator: WIKI
+    jurisdiction: GLOBAL
+    doc_type: overview
     tier: "0"
-    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/FATF%20Recommendations%202012.pdf"
-    type: pdf
-    notes: "FATF 40 Recommendations — the global AML/CFT standard — R1-R40 full text"
-
-  - id: g10-G2
-    label: "FATF — Methodology for Assessing Compliance with FATF Recommendations"
-    source: "Financial Action Task Force"
-    tier: "0"
-    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/methodology/FATF-Methodology-2013.pdf"
-    type: pdf
-    notes: "FATF mutual evaluation methodology — immediate outcomes, technical compliance"
-
-  # ── Tier 1A — Wire Transfer and Sanctions Screening ──────────────────
-
-  - id: g10-D1
-    label: "FATF — Guidance on the Travel Rule (Recommendation 16)"
-    source: "Financial Action Task Force"
-    tier: "1A"
-    url: "https://www.fatf-gafi.org/publications/fatfrecommendations/documents/transparency-r16.html"
+    url: "https://en.wikipedia.org/wiki/Financial_Action_Task_Force"
     type: html
-    notes: "FATF R16 wire transfer rules — originator/beneficiary data requirements (Travel Rule)"
+    expected_title: "Financial Action Task Force - Wikipedia"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Background on the FATF, its Recommendations, mutual evaluations and grey/black lists"
 
-  - id: g10-D2
-    label: "Wolfsberg Group — Anti-Money Laundering Principles for Correspondent Banking"
-    source: "Wolfsberg Group"
+  # ── Tier 1A — Global AML/CFT and payment-transparency standards ──────
+
+  - id: g10-002
+    label: "FATF — International Standards on Combating ML/TF/PF: The FATF Recommendations (2012, updated 2025)"
+    source: "Financial Action Task Force"
+    regulator: FATF
+    jurisdiction: GLOBAL
+    doc_type: standard
     tier: "1A"
-    url: "https://www.wolfsberg-principles.com/sites/default/files/wb/pdfs/wolfsberg-standards/Wolfsberg-AML-Principles-for-Correspondent-Banking.pdf"
+    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/fatf-recommendations-2012.pdf"
     type: pdf
-    notes: "Wolfsberg correspondent banking AML principles — due diligence, monitoring, PEPs"
+    expected_title: "The FATF Recommendations"
+    effective_date: "2025-06"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G05]
+    notes: "Consolidated FATF 40 Recommendations with Interpretive Notes; fatf-gafi.org returns 403 here (URL confirmed via Wikipedia citation)"
 
-  - id: g10-D3
-    label: "Wolfsberg Group — Guidance on Payment Messages and Compliance Screening"
-    source: "Wolfsberg Group"
+  - id: g10-003
+    label: "FATF — Update to Recommendation 16 on Payment Transparency (June 2025)"
+    source: "Financial Action Task Force"
+    regulator: FATF
+    jurisdiction: GLOBAL
+    doc_type: standard
     tier: "1A"
-    url: "https://www.wolfsberg-principles.com/sites/default/files/wb/pdfs/wolfsberg-standards/Wolfsberg-Payment-Transparency-Standards.pdf"
-    type: pdf
-    notes: "Wolfsberg payment transparency standards — field population, screening, coverage"
+    url: "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html"
+    type: html
+    expected_title: "Recommendation 16 payment transparency"
+    effective_date: "2025-06"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G05, G09]
+    notes: "Revised R16/INR16 (wire transfers): structured originator/beneficiary data, name-account matching, card and instant payment coverage; G20 cross-border roadmap; 403 here (URL confirmed via Wikipedia citation)"
 
-  - id: g10-D4
-    label: "OFAC — Sanctions Compliance Guidance for the Financial Industry"
-    source: "US Treasury / OFAC"
+  - id: g10-004
+    label: "FATF — Methodology for Assessing Technical Compliance and Effectiveness of AML/CFT Systems"
+    source: "Financial Action Task Force"
+    regulator: FATF
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1A"
+    url: "https://www.fatf-gafi.org/en/publications/Mutualevaluations/Fatf-methodology.html"
+    type: html
+    expected_title: "FATF Methodology"
+    effective_date: "2022"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: []
+    notes: "Mutual-evaluation methodology (technical compliance + immediate outcomes) used for the 5th round; landing page, 403 here"
+
+  # ── Tier 1A — Sanctions screening ────────────────────────────────────
+
+  - id: g10-005
+    label: "OFAC — A Framework for OFAC Compliance Commitments (2019)"
+    source: "US Department of the Treasury — Office of Foreign Assets Control"
+    regulator: OFAC
+    jurisdiction: US
+    doc_type: framework
     tier: "1A"
     url: "https://ofac.treasury.gov/media/16331/download?inline"
     type: pdf
-    notes: "OFAC framework for OFAC compliance programmes — risk assessment, controls, testing"
+    expected_title: "A Framework for OFAC Compliance Commitments"
+    effective_date: "2019-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "OFAC's five components of a sanctions compliance programme: management commitment, risk assessment, internal controls, testing/audit, training"
 
-  # ── Tier 1B — PCI DSS and Fraud Prevention ───────────────────────────
-
-  - id: g10-D5
-    label: "PCI SSC — PCI DSS v4.0 Requirements and Testing Procedures"
-    source: "PCI Security Standards Council"
-    tier: "1B"
-    url: "https://www.pcisecuritystandards.org/document_library/"
+  - id: g10-006
+    label: "HM Treasury OFSI — UK Financial Sanctions General Guidance"
+    source: "HM Treasury — Office of Financial Sanctions Implementation"
+    regulator: OFSI
+    jurisdiction: GB
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.gov.uk/government/publications/financial-sanctions-general-guidance/uk-financial-sanctions-general-guidance"
     type: html
-    notes: "PCI DSS v4.0 full standard — 12 requirements for cardholder data security"
+    expected_title: "UK financial sanctions general guidance"
+    effective_date: "2025-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "OFSI guidance on asset freezes, ownership and control, licensing, reporting obligations and enforcement for UK firms"
 
-  - id: g10-D6
-    label: "UK PSR — APP Scam Reimbursement Policy (PS23/3)"
-    source: "Payment Systems Regulator"
+  - id: g10-007
+    label: "HM Treasury OFSI — Financial Services Threat Assessment (Feb 2025)"
+    source: "HM Treasury — Office of Financial Sanctions Implementation"
+    regulator: OFSI
+    jurisdiction: GB
+    doc_type: report
     tier: "1B"
-    url: "https://www.psr.org.uk/our-work/app-scams/"
-    type: html
-    notes: "PSR mandatory APP fraud reimbursement policy — October 2024 effective date"
+    url: "https://assets.publishing.service.gov.uk/media/6835db1f3dd61280f46c0408/OFSI_Financial_Services_Threat_Assessment_Report.pdf"
+    type: pdf
+    expected_title: "Financial Services Threat Assessment"
+    effective_date: "2025-02"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "OFSI assessment of sanctions-evasion typologies and compliance weaknesses in UK financial services, incl. payments and correspondent banking"
 
-  - id: g10-D7
-    label: "EBA — Guidelines on Internal Governance (AML/CFT Integration)"
+  - id: g10-008
+    label: "UN Security Council — Consolidated Sanctions List"
+    source: "United Nations Security Council"
+    regulator: UNSC
+    jurisdiction: GLOBAL
+    doc_type: overview
+    tier: "1B"
+    url: "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+    type: html
+    expected_title: "United Nations Security Council Consolidated List"
+    effective_date: ""
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Entry point to the UNSC consolidated list (XML/PDF/HTML formats) underpinning targeted financial sanctions screening worldwide"
+
+  - id: g10-009
+    label: "EBA — Guidelines on internal policies, procedures and controls to implement Union and national restrictive measures (EBA/GL/2024/14 and 15)"
     source: "European Banking Authority"
-    tier: "1B"
-    url: "https://www.eba.europa.eu/regulation-and-policy/anti-money-laundering-and-e-money/guidelines-on-internal-governance-under-directive-201336eu"
-    type: html
-    notes: "EBA AML/CFT internal governance guidelines for credit institutions"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1A"
+    url: "https://www.eba.europa.eu/sites/default/files/2024-11/eaeae49d-81a5-4154-8af9-5014f6ee8881/Final%20Report%20Guidelines%20restrictive%20measures%20.pdf"
+    type: pdf
+    expected_title: "Guidelines on internal policies, procedures and controls"
+    effective_date: "2025-12-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "EU sanctions-screening governance and controls for PSPs and CASPs (screening of customers and transfers, incl. instant payments)"
 
-  # ── Tier 1C — SWIFT Customer Security Programme ───────────────────────
-
-  - id: g10-D8
-    label: "SWIFT — Customer Security Programme (CSP) Framework"
-    source: "SWIFT"
+  - id: g10-010
+    label: "UAE — Federal Decree-Law No. 10 of 2025 on AML, CFT and Proliferation Financing"
+    source: "UAE Executive Office for Control & Non-Proliferation (EOCN)"
+    regulator: EOCN
+    jurisdiction: AE
+    doc_type: regulation
     tier: "1C"
+    url: "https://www.uaeiec.gov.ae/API/Upload/DownloadFile?FileID=5670ff38-6fd1-4e35-a5d7-5cff1f273d4b"
+    type: pdf
+    expected_title: "Federal Decree by Law No. (10) of 2025"
+    effective_date: "2025"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "New UAE AML/CFT/CPF law replacing Decree-Law 20/2018; basis for FI obligations and targeted financial sanctions (English translation)"
+
+  - id: g10-011
+    label: "UAE — Cabinet Resolution No. 134 of 2025: Executive Regulations of the AML/CFT/CPF Decree-Law"
+    source: "UAE Executive Office for Control & Non-Proliferation (EOCN)"
+    regulator: EOCN
+    jurisdiction: AE
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.uaeiec.gov.ae/API/Upload/DownloadFile?FileID=3b082c9f-b5b2-4445-a6ec-f9030d05c179"
+    type: pdf
+    expected_title: "Cabinet Resolution No. (134) of 2025"
+    effective_date: "2025"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Implementing regulations: CDD, wire-transfer, STR and targeted financial sanctions (freezing/screening) duties for UAE FIs and payment providers"
+
+  # ── Tier 1A/1B — Wolfsberg industry standards ────────────────────────
+
+  - id: g10-012
+    label: "Wolfsberg Group — Financial Crime Principles for Correspondent Banking (2022)"
+    source: "The Wolfsberg Group"
+    regulator: WOLFSBERG
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://db.wolfsberg-group.org/assets/431f9f38-d56d-426d-b929-620371131654/Wolfsberg%20Correspondent%20Banking%20Principles%202022.pdf"
+    type: pdf
+    expected_title: "Financial Crime Principles for Correspondent Banking"
+    effective_date: "2022"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Industry principles for correspondent banking due diligence, nested relationships and ongoing monitoring"
+
+  - id: g10-013
+    label: "Wolfsberg Group — Payment Transparency Standards (2023)"
+    source: "The Wolfsberg Group"
+    regulator: WOLFSBERG
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1A"
+    url: "https://db.wolfsberg-group.org/assets/13422898-fba1-44b3-9679-a8c7406e9e78/Wolfsberg%20Group%20Payment%20Transparency%20Standards%202023.pdf"
+    type: pdf
+    expected_title: "Wolfsberg Group Payment Transparency Standards"
+    effective_date: "2023"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05, G09]
+    notes: "Standards for complete originator/beneficiary data in payment messages, ISO 20022 usage and screening across the payment chain"
+
+  - id: g10-014
+    label: "Wolfsberg Group — Payment Transparency Roles and Responsibilities (2024)"
+    source: "The Wolfsberg Group"
+    regulator: WOLFSBERG
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://db.wolfsberg-group.org/assets/b60cae63-3a63-46de-983a-cb22a06d14ab/PT_Roles__Responsibilities_forpublication.pdf"
+    type: pdf
+    expected_title: "Payment Transparency Roles and Responsibilities"
+    effective_date: "2024"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Clarifies duties of ordering, intermediary and beneficiary FIs (incl. non-bank PSPs) under the Payment Transparency Standards"
+
+  - id: g10-015
+    label: "Wolfsberg Group — Guidance on Sanctions Screening (2019)"
+    source: "The Wolfsberg Group"
+    regulator: WOLFSBERG
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://db.wolfsberg-group.org/assets/29c751c6-f406-4329-a267-1b05aabdd241/Wolfsberg%20Guidance%20on%20Sanctions%20Screening.pdf"
+    type: pdf
+    expected_title: "Wolfsberg Guidance on Sanctions Screening"
+    effective_date: "2019"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Industry guidance on customer and transaction screening design, list management, fuzzy matching, tuning and testing"
+
+  - id: g10-016
+    label: "Wolfsberg Group — Guidance on the Provision of Banking Services to Non-bank Payment Service Providers (2026)"
+    source: "The Wolfsberg Group"
+    regulator: WOLFSBERG
+    jurisdiction: GLOBAL
+    doc_type: guideline
+    tier: "1B"
+    url: "https://db.wolfsberg-group.org/assets/354d12bd-b2db-4a39-993c-03a14ffd94a9/Wolfsberg_Guidance_NonBankPSP_2026_1.pdf"
+    type: pdf
+    expected_title: "non-bank Payment Service Providers"
+    effective_date: "2026"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "Risk-based framework for banks serving PSPs/EMIs/MTOs: due diligence, nested flows, de-risking avoidance"
+
+  # ── Tier 1B — APP fraud / scam liability ─────────────────────────────
+
+  - id: g10-017
+    label: "UK PSR — PS25/5 APP Scams Reimbursement Requirement: Consolidated Policy Statement (May 2025)"
+    source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: regulation
+    tier: "1B"
+    url: "https://www.psr.org.uk/media/rhelv4op/ps25-5-app-scams-reimbursement-consolidated-policy-statement-may-2025.pdf"
+    type: pdf
+    expected_title: "APP scams reimbursement requirement consolidated policy statement"
+    effective_date: "2025-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Consolidates PS23/3, PS23/4 and later changes: mandatory 50:50 sending/receiving PSP reimbursement of APP fraud on Faster Payments/CHAPS since 7 Oct 2024"
+
+  - id: g10-018
+    label: "UK PSR — 2024 APP Scam Performance Data (Feb 2026)"
+    source: "Payment Systems Regulator"
+    regulator: PSR
+    jurisdiction: GB
+    doc_type: statistics
+    tier: "2"
+    url: "https://www.psr.org.uk/media/b50p3mlm/psr-2024-app-scam-performance-data-february-2026.pdf"
+    type: pdf
+    expected_title: "2024 APP scam performance data"
+    effective_date: "2026-02"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Firm-level APP fraud sent/received and reimbursement rates — baseline before the mandatory reimbursement regime"
+
+  - id: g10-019
+    label: "MAS/IMDA — Guidelines on Shared Responsibility Framework (2024)"
+    source: "Monetary Authority of Singapore / Infocomm Media Development Authority"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/guidelines-on-shared-responsibility-framework/guidelines-on-shared-responsibility-framework.pdf"
+    type: pdf
+    expected_title: "Guidelines on Shared Responsibility Framework"
+    effective_date: "2024-12-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Singapore phishing-scam loss-sharing waterfall between FIs and telcos; duties on cooling-off, alerts, kill switch, fraud surveillance"
+
+  - id: g10-020
+    label: "MAS — E-Payments User Protection Guidelines (effective 16 Dec 2024)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf"
+    type: pdf
+    expected_title: "E-Payments User Protection Guidelines"
+    effective_date: "2024-12-16"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G02]
+    notes: "Liability allocation for unauthorised/erroneous e-payments, transaction notifications and FI duties; companion to the SRF"
+
+  # ── Tier 1C — AML/CFT rules for payment providers (SG, AE, SA, IN) ──
+
+  - id: g10-021
+    label: "MAS — Notice PSN01 AML/CFT: Specified Payment Services (last revised 30 Jun 2025)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/amld-amendments---30-june-2025/mas-notice-psn01.pdf"
+    type: pdf
+    expected_title: "MAS Notice PSN01"
+    effective_date: "2025-06-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "Binding AML/CFT obligations (CDD, wire-transfer/value-transfer rules, screening, STRs) for licensed payment institutions under the PS Act"
+
+  - id: g10-022
+    label: "MAS — Guidelines to Notice PSN01 on Prevention of ML and CFT (last revised 1 Jul 2025)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: guideline
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/amld-amendments---30-june-2025/guidelines-to-mas-notice-psn01.pdf"
+    type: pdf
+    expected_title: "Guidelines to MAS Notice PSN01"
+    effective_date: "2025-07-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "MAS supervisory expectations and examples for applying PSN01 (risk assessment, transaction monitoring, value transfers)"
+
+  - id: g10-023
+    label: "MAS — Notice 626 AML/CFT: Banks (last revised 30 Jun 2025)"
+    source: "Monetary Authority of Singapore"
+    regulator: MAS
+    jurisdiction: SG
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.mas.gov.sg/-/media/amld-amendments---30-june-2025/mas-notice-626.pdf"
+    type: pdf
+    expected_title: "MAS Notice 626"
+    effective_date: "2025-06-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "AML/CFT notice for banks incl. wire-transfer (R16) obligations for ordering, intermediary and beneficiary institutions"
+
+  - id: g10-024
+    label: "CBUAE — AML/CFT Guidance for Licensed Financial Institutions on the Risks Relating to Payments (2022)"
+    source: "Central Bank of the UAE"
+    regulator: CBUAE
+    jurisdiction: AE
+    doc_type: guideline
+    tier: "1C"
+    url: "https://rulebook.centralbank.ae/sites/default/files/en_net_file_store/CBUAE_EN_4368_VER1.pdf"
+    type: pdf
+    expected_title: "RISKS RELATING TO PAYMENTS"
+    effective_date: "2022-08-01"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "CBUAE AML/CFT expectations for banks, SVF issuers, retail PSPs and card schemes: payment ML/TF risks, wire transfers, nested PSPs"
+
+  - id: g10-025
+    label: "SAMA — Counter-Fraud Framework"
+    source: "Saudi Central Bank"
+    regulator: SAMA
+    jurisdiction: SA
+    doc_type: framework
+    tier: "1C"
+    url: "https://rulebook.sama.gov.sa/en/counter-fraud-framework-0"
+    type: html
+    expected_title: "Counter-Fraud Framework"
+    effective_date: "2022"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "SAMA mandatory counter-fraud governance, maturity model, fraud risk assessment, detection technology and reporting for regulated entities (full text HTML)"
+
+  - id: g10-026
+    label: "RBI — Master Directions on Fraud Risk Management in Commercial Banks and AIFIs (July 2024)"
+    source: "Reserve Bank of India"
+    regulator: RBI
+    jurisdiction: IN
+    doc_type: regulation
+    tier: "1C"
+    url: "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12702"
+    type: html
+    expected_title: "Master Directions - Reserve Bank of India"
+    effective_date: "2024-07-15"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "RBI fraud governance, early-warning signals/red-flagged accounts, classification and reporting (full text HTML; rbidocs PDF is WAF-blocked)"
+
+  # ── Tier 1A/1B — EU AML package ──────────────────────────────────────
+
+  - id: g10-027
+    label: "EU — Regulation (EU) 2024/1624 on AML/CFT (AMLR, single rulebook)"
+    source: "European Union — Official Journal (EUR-Lex)"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1A"
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng"
+    type: html
+    expected_title: "Regulation (EU) 2024/1624"
+    effective_date: "2027-07-10"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: []
+    notes: "Directly applicable EU AML rulebook (applies from July 2027) covering PSPs/EMIs/CASPs; EUR-Lex returns 202 bot challenge here"
+
+  - id: g10-028
+    label: "EU — Directive (EU) 2018/1673 on combating money laundering by criminal law (6AMLD)"
+    source: "European Union — Official Journal (EUR-Lex)"
+    regulator: EU
+    jurisdiction: EU
+    doc_type: regulation
+    tier: "1B"
+    url: "https://eur-lex.europa.eu/eli/dir/2018/1673/oj/eng"
+    type: html
+    expected_title: "Directive (EU) 2018/1673"
+    effective_date: "2020-12-03"
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: []
+    notes: "Harmonised ML offence, 22 predicate offences, corporate liability and penalties; EUR-Lex returns 202 bot challenge here"
+
+  - id: g10-029
+    label: "AMLA — Final Report: Guidelines on Ongoing Monitoring of a Business Relationship under Art. 26(5) AMLR (Nov 2026)"
+    source: "Authority for Anti-Money Laundering and Countering the Financing of Terrorism"
+    regulator: AMLA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en?filename=Final%20Report%20-%20Guidelines%20under%2026%285%29%20AMLR.pdf"
+    type: pdf
+    expected_title: "Guidelines on ongoing monitoring of a business relationship"
+    effective_date: "2026-11-27"
+    status: in-force
+    licence: public
+    access: open
+    also_in: []
+    notes: "First AMLA single-rulebook guidelines: transaction monitoring and ongoing CDD expectations under the AMLR, relevant to real-time payment flows"
+
+  - id: g10-030
+    label: "EBA — Travel Rule Guidelines under Regulation (EU) 2023/1113 (EBA/GL/2024/11)"
+    source: "European Banking Authority"
+    regulator: EBA
+    jurisdiction: EU
+    doc_type: guideline
+    tier: "1B"
+    url: "https://www.eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf"
+    type: pdf
+    expected_title: "Travel Rule Guidelines"
+    effective_date: "2024-12-30"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G05]
+    notes: "EU implementation of FATF R16 for funds and crypto transfers: missing/incomplete information detection, intermediary PSP duties"
+
+  # ── Tier 1B/2 — Operational resilience, cyber, payments fraud ────────
+
+  - id: g10-031
+    label: "BCBS — Principles for Operational Resilience (March 2021)"
+    source: "Bank for International Settlements — Basel Committee on Banking Supervision"
+    regulator: BCBS
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.bis.org/publications/202103-guidelines-principles-operational-resilience.pdf"
+    type: pdf
+    expected_title: "Principles for Operational Resilience"
+    effective_date: "2021-03"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G11]
+    notes: "Seven principles: governance, op-risk management, BCP, mapping interconnections, third-party, incident management, ICT/cyber"
+
+  - id: g10-032
+    label: "CPMI — Reducing the Risk of Wholesale Payments Fraud Related to Endpoint Security (2018)"
+    source: "Bank for International Settlements — CPMI"
+    regulator: CPMI
+    jurisdiction: GLOBAL
+    doc_type: standard
+    tier: "1B"
+    url: "https://www.bis.org/publications/reducing-risk-wholesale-payments-fraud-related-endpoint-security.pdf"
+    type: pdf
+    expected_title: "Reducing the risk of wholesale payments fraud"
+    effective_date: "2018-05"
+    status: in-force
+    licence: public
+    access: open
+    also_in: [G03, G11]
+    notes: "CPMI seven-element strategy against endpoint fraud in wholesale payment systems/messaging (post-Bangladesh Bank heist)"
+
+  - id: g10-033
+    label: "SWIFT — Customer Security Programme (CSP) and Customer Security Controls Framework"
+    source: "SWIFT"
+    regulator: SWIFT
+    jurisdiction: GLOBAL
+    doc_type: framework
+    tier: "1B"
     url: "https://www.swift.com/myswift/customer-security-programme-csp"
     type: html
-    notes: "SWIFT CSP mandatory security controls — CSCF v2024, attestation requirements"
+    expected_title: "Customer Security Programme"
+    effective_date: ""
+    status: in-force
+    licence: public
+    access: blocked
+    also_in: [G05]
+    notes: "Public overview of CSP/CSCF mandatory controls and annual attestation; full CSCF is member-only; swift.com returns 403 here"
 
-  - id: g10-D9
-    label: "BIS BCBS — Operational Resilience: Principles (d516)"
-    source: "Bank for International Settlements"
-    tier: "1C"
-    url: "https://www.bis.org/bcbs/publ/d516.pdf"
-    type: pdf
-    notes: "BCBS principles for operational resilience — business services, disruption tolerance"
-
-  # ── Tier 2 — Regulatory References ────────────────────────────────────
-
-  - id: g10-D10
-    label: "FATF — Guidance on Virtual Assets and VASPs (2021)"
-    source: "Financial Action Task Force"
+  - id: g10-034
+    label: "BIS Innovation Hub — Project Aurora: data, technology and collaboration to combat money laundering (2023)"
+    source: "Bank for International Settlements — Innovation Hub"
+    regulator: BIS
+    jurisdiction: GLOBAL
+    doc_type: report
     tier: "2"
-    url: "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Guidance-RBA-Virtual-Assets-2021.pdf"
+    url: "https://www.bis.org/publications/project-aurora-power-data-technology-and-collaboration-combat-money-laundering-across-institutions-and-borders.pdf"
     type: pdf
-    notes: "FATF updated guidance on risk-based approach to virtual assets and service providers"
-
-  - id: g10-D11
-    label: "EU — 6th Anti-Money Laundering Directive (6AMLD)"
-    source: "European Union / EUR-Lex"
-    tier: "2"
-    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018L1673"
-    type: pdf
-    notes: "6AMLD — criminal liability for money laundering, predicate offences, penalties"
+    expected_title: "Project Aurora"
+    effective_date: "2023-05"
+    status: reference
+    licence: public
+    access: open
+    also_in: []
+    notes: "Tests network analytics, ML and privacy-enhancing tech for payment-flow AML monitoring across institutions and borders (instant-payment relevant)"
