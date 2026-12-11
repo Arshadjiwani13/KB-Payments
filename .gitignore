@@ -1,0 +1,7 @@
+# Built KB: commit md/ + indexes only
+kb/**/raw/
+kb/_logs/
+kb/config.yaml
+dist/
+__pycache__/
+*.pyc

@@ -190,8 +190,28 @@ documents:
 
 ## 16-Group Taxonomy
 
+Folder names and titles as defined in `main.py` (the source of truth for the builder).
+
 | Group | Folder | Title |
 |-------|--------|-------|
+| G01 | G01-retail-low-value | Retail Low-Value Payments |
+| G02 | G02-faster-rtp | Faster & Real-Time Payments |
+| G03 | G03-wholesale-lvps | Wholesale & Large-Value Payment Systems (LVPS) |
+| G04 | G04-card-payments | Card Payments |
+| G05 | G05-cross-border | Cross-Border Payments |
+| G06 | G06-trade-finance | Trade Finance Payments |
+| G07 | G07-messaging-standards | Payment Messaging Standards |
+| G08 | G08-digital-emerging | Digital & Emerging Payments |
+| G09 | G09-open-banking-apis | Open Banking & APIs |
+| G10 | G10-risk-fraud-compliance | Payment Risk, Fraud, Screening & Compliance |
+| G11 | G11-fmi-governance | FMI Governance & Regulation |
+| G12 | G12-payment-economics | Payment Economics & Business Models |
+| G13 | G13-technology-stack | Payment Technology Stack |
+| G14 | G14-payment-operations | Payment Operations |
+| G15 | G15-ux-channels | Payment User Experience & Channels |
+| G16 | G16-data-analytics | Payments Data Platform, Analytics & Reporting |
+
+-------|--------|-------|
 | G01 | G01-retail-low-value | Retail Low-Value Payments (ACH/BACS/NACH/GIRO) |
 | G02 | G02-faster-rtp | Faster & Real-Time Payments (RTP) |
 | G03 | G03-swift-wire-hvps | SWIFT / Wire / HVPS |
@@ -246,3 +266,29 @@ Key settings in `config.yaml`:
 - Python 3.11+
 - See `requirements.txt` for all packages
 - Optional: ghostscript (for PDF table extraction via camelot)
+
+---
+
+## Using the KB as a Claude skill
+
+The built knowledge base lives in `kb/` (the `md/` folders, each `group-index.md` and
+`_index/master-index.md`; downloaded `raw/` files and `_logs/` are not committed). The skill at
+`skill/payments-kb/SKILL.md` tells Claude how to find documents through the indexes and how to
+cite them.
+
+To publish a new build:
+
+```bash
+python main.py --group ALL --output ./kb   # or copy ~/Documents/payments-kb into ./kb
+git add kb skill && git commit -m "KB build YYYY-MM-DD" && git push
+```
+
+**Claude Code (any repo):** say "use payments KB". Claude clones this public repo sparsely (indexes
+first, then only the groups it needs) and follows `skill/payments-kb/SKILL.md`.
+
+**claude.ai chats:** run `skill/build-claude-ai-zip.sh` (SKILL.md plus indexes and tier 0/1A
+documents; `--tiers` and `--max-mb` adjust the size) and upload `dist/payments-kb.zip` as a custom
+skill in claude.ai settings. Rebuild and re-upload when the KB changes.
+
+This repository is public: commit only conversions of public sources, never personal or
+employer-confidential material.
